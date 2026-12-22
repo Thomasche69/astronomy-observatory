@@ -1,0 +1,272 @@
+{
+  "72668830": {
+    "tic_id": 72668830,
+    "name": "TOI-4296",
+    "sectors": [
+      3,
+      30,
+      97,
+      105,
+      106,
+      107,
+      108
+    ],
+    "aperture_pixels": {
+      "3": 19,
+      "30": 15,
+      "97": 10,
+      "105": 14,
+      "106": 18,
+      "107": 14,
+      "108": 14
+    },
+    "P_orb": 2.0005447,
+    "tdepth_ppm": 295.8,
+    "n_runs": 5,
+    "N_mc_per_run": 1000000,
+    "fpp_mean": 0.035604,
+    "fpp_std": 0.002262,
+    "nfpp_mean": 0.000974,
+    "nfpp_std": 5.7e-05,
+    "fpp_if_all_neb_cleared": 0.034664,
+    "top_neighbor_only_cleared": {
+      "cleared_ID": 72668829,
+      "remaining_nfpp": 0.0,
+      "remaining_fpp": 0.034664
+    },
+    "fpp_mult10": 0.003678,
+    "fpp_mult25": 0.001475,
+    "fpps_raw": [
+      0.036587,
+      0.033771,
+      0.03436,
+      0.033694,
+      0.039611
+    ],
+    "nfpps_raw": [
+      0.001023,
+      0.000894,
+      0.000947,
+      0.00095,
+      0.001054
+    ],
+    "neighbor_breakdown": [
+      {
+        "ID": 72668829,
+        "prob": 0.000974,
+        "Tmag": 15.21,
+        "sep_arcsec": 35.28,
+        "pa_deg": 93.5,
+        "req_neb_depth": 0.04043
+      }
+    ],
+    "top_scenarios": [
+      {
+        "ID": 72668830,
+        "scenario": "TP",
+        "prob": 0.886981
+      },
+      {
+        "ID": 72668830,
+        "scenario": "PTP",
+        "prob": 0.076196
+      },
+      {
+        "ID": 72668830,
+        "scenario": "STP",
+        "prob": 0.034608
+      },
+      {
+        "ID": 72668830,
+        "scenario": "DTP",
+        "prob": 0.001219
+      },
+      {
+        "ID": 72668829,
+        "scenario": "NEB",
+        "prob": 0.000524
+      },
+      {
+        "ID": 72668829,
+        "scenario": "NTP",
+        "prob": 0.000416
+      },
+      {
+        "ID": 72668829,
+        "scenario": "NEBx2P",
+        "prob": 3.4e-05
+      },
+      {
+        "ID": 72668830,
+        "scenario": "BEB",
+        "prob": 1.7e-05
+      },
+      {
+        "ID": 72668830,
+        "scenario": "BEBx2P",
+        "prob": 3e-06
+      },
+      {
+        "ID": 72668830,
+        "scenario": "BTP",
+        "prob": 2e-06
+      },
+      {
+        "ID": 72668830,
+        "scenario": "SEB",
+        "prob": 1e-06
+      },
+      {
+        "ID": 72668830,
+        "scenario": "SEBx2P",
+        "prob": 0.0
+      }
+    ]
+  },
+  "374908396": {
+    "tic_id": 374908396,
+    "name": "TOI-6621",
+    "sectors": [
+      87,
+      88,
+      89,
+      90,
+      93,
+      97
+    ],
+    "aperture_pixels": {
+      "87": 4,
+      "88": 6,
+      "89": 4,
+      "90": 5,
+      "93": 4,
+      "97": 4
+    },
+    "P_orb": 1.9860758,
+    "tdepth_ppm": 1275.0,
+    "n_runs": 5,
+    "N_mc_per_run": 1000000,
+    "fpp_mean": 0.002877,
+    "fpp_std": 0.000157,
+    "nfpp_mean": 0.001658,
+    "nfpp_std": 3.9e-05,
+    "fpp_if_all_neb_cleared": 0.001221,
+    "top_neighbor_only_cleared": {
+      "cleared_ID": 733419808,
+      "remaining_nfpp": 0.000307,
+      "remaining_fpp": 0.001528
+    },
+    "fpp_mult10": 0.000288,
+    "fpp_mult25": 0.000115,
+    "fpps_raw": [
+      0.002661,
+      0.002953,
+      0.003131,
+      0.002826,
+      0.002813
+    ],
+    "nfpps_raw": [
+      0.001658,
+      0.001596,
+      0.001682,
+      0.00164,
+      0.001711
+    ],
+    "neighbor_breakdown": [
+      {
+        "ID": 733419808,
+        "prob": 0.001351,
+        "Tmag": 16.919,
+        "sep_arcsec": 4.19,
+        "pa_deg": 320.9,
+        "req_neb_depth": 0.05732
+      },
+      {
+        "ID": 733420862,
+        "prob": 0.000155,
+        "Tmag": 18.146,
+        "sep_arcsec": 18.1,
+        "pa_deg": 59.0,
+        "req_neb_depth": 0.2477
+      },
+      {
+        "ID": 374908399,
+        "prob": 0.000131,
+        "Tmag": 16.026,
+        "sep_arcsec": 27.48,
+        "pa_deg": 44.5,
+        "req_neb_depth": 0.05714
+      },
+      {
+        "ID": 733419803,
+        "prob": 1.8e-05,
+        "Tmag": 18.104,
+        "sep_arcsec": 25.86,
+        "pa_deg": 309.8,
+        "req_neb_depth": 0.33008
+      }
+    ],
+    "top_scenarios": [
+      {
+        "ID": 374908396,
+        "scenario": "TP",
+        "prob": 0.928077
+      },
+      {
+        "ID": 374908396,
+        "scenario": "PTP",
+        "prob": 0.060108
+      },
+      {
+        "ID": 374908396,
+        "scenario": "DTP",
+        "prob": 0.008938
+      },
+      {
+        "ID": 374908396,
+        "scenario": "STP",
+        "prob": 0.001214
+      },
+      {
+        "ID": 733419808,
+        "scenario": "NEB",
+        "prob": 0.000858
+      },
+      {
+        "ID": 733419808,
+        "scenario": "NTP",
+        "prob": 0.000394
+      },
+      {
+        "ID": 733420862,
+        "scenario": "NEB",
+        "prob": 0.000152
+      },
+      {
+        "ID": 374908399,
+        "scenario": "NEB",
+        "prob": 0.00013
+      },
+      {
+        "ID": 733419808,
+        "scenario": "NEBx2P",
+        "prob": 9.8e-05
+      },
+      {
+        "ID": 733419803,
+        "scenario": "NEBx2P",
+        "prob": 1.4e-05
+      },
+      {
+        "ID": 733419803,
+        "scenario": "NEB",
+        "prob": 4e-06
+      },
+      {
+        "ID": 733420862,
+        "scenario": "NEBx2P",
+        "prob": 3e-06
+      }
+    ]
+  }
+}

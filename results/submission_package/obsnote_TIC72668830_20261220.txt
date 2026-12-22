@@ -1,0 +1,24 @@
+Uncatalogued Inner Sibling Planet Candidate in TOI-4296 (TIC 72668830)
+=======================================================================
+Discovery Data: TESS SPOC 2-min cadence Sectors 3, 30, 97, 105, 106, 107, 108 (8-year baseline, 79 total transits; 78 full-baseline)
+Known ExoFOP Dispositions: TOI-4296.01 (FA, retired); TOI-4296.02 (P=5.09593 d, PC) & TOI-4296.03 (P=12.49110 d, PC) masked prior to search
+Host Astrometry: Gaia DR3 d = 116.0 pc, RUWE = 1.345 (borderline elevated; warrants checking for <50 mas companion below SOAR diffraction limit)
+
+Canonical Joint 6-Parameter Mandel-Agol MCMC (Claret 2017 TESS LD u=[0.4338, 0.2008], candidate-masked detrending, TIC v8 rho* prior):
+  Period       : 2.000545 +/- 0.000003 days
+  Epoch (T0)   : BJD_TDB 2460985.55178 +/- 0.00135 (BTJD 3985.55178)
+  Depth (LD)   : 295.8 +/- 27.4 ppm (0.321 +/- 0.030 mmag) [box-averaged depth: 277 +/- 23 ppm, 12.1 sigma]
+  Duration T14 : 1.52 +/- 0.06 hours
+  Rp / R*      : 0.01710 +/- 0.00091  ->  Rp = 1.67 +/- 0.14 R_Earth
+  a / R*       : 7.01 +/- 0.51 | b = 0.74 +/- 0.05 | inc = 83.92 +/- 0.85 deg
+  a / S / Teq  : a = 0.0292 AU | S = 525 S_Earth | Teq(A_B=0) = 1332 K
+
+Data Validation & Statistical Validation Summary:
+  - Detection: White MES = 10.95; Pont (2006) red noise = 0.0 ppm (red/white = 0.973); Red-Noise SNR = 11.25 sigma; 0/5,000 bootstrap exceedances (FAP < 2e-4).
+  - Consistency & S105 Check: Positive in 7/7 sectors (PDCSAP & raw SAP); S105 shows elevated depth (~465 ppm), but excluding S105 completely still yields 246 +/- 25 ppm (10.0 sigma) across 6 sectors spanning 8 years. Not a momentum-dump alias (only 1/102 transits within 2.4 hr of a desat).
+  - Null Checks: Odd/Even 1.22 sigma; Phase 0.5 secondary 0.10 sigma; max all-phase secondary 2.41 sigma; ellipsoidal 0.64 sigma; robust median telemetry (SAP_BKG/MOM_CENTR/POS_CORR) all <= 2.5 sigma (< 3 sigma alert); QUALITY ratio = 1.00.
+  - Stellar Density & b-rho* Degeneracy: Unclipped free-density MCMC (no prior) yields rho*=4.12 (-2.41/+1.31) g/cm^3 due to b-a/R* degeneracy on this shallow 296 ppm transit; Multi-start Profile Delta-chi^2 vs TIC v8 (rho*=1.61, b=0.74) is 0.10 (statistically indistinguishable).
+  - Pixel & Blend Vetting: 7-sector WCS-stacked sky-plane difference image peaks on-target (+2.6 sigma; 2D-Gaussian centroid 6.2 +/- 4.6"); aperture test (Tight 2x2 Core +5.1 sigma, SPOC +9.5 sigma vs Brightest Neighbor Px +0.8 sigma) rules out TIC 72668829 (35.3").
+  - TRICERATOPS (5 x 1,000,000 MC draws, ALL 7 SPOC sectors, OOT=0, + ExoFOP SOAR 4.1m HRCam 879nm curve): TP+PTP=96.3%; Raw FPP=3.56 +/- 0.23% ("Likely Planet"), Raw NFPP=0.097% (from ruled-out 35.3" star -> ~0%).
+  - Multiplicity Boost Note: Because TOI-4296.02 and .03 are currently unconfirmed ExoFOP PCs, we conservatively report unboosted FPP=3.56%; conditional 10x-25x boost once a sibling validates/confirms gives 0.15%-0.37%.
+  - Follow-up Note: 0.32 mmag depth is below routine 1m seeing-limited ground capability; best suited for CHEOPS, large-aperture transit, or joint RV monitoring alongside TOI-4296.02 & .03.

@@ -1,0 +1,167 @@
+{
+  "72668830": {
+    "box_dep": 276.9,
+    "box_err": 22.9,
+    "box_snr": 12.1,
+    "oe_sig": 1.22,
+    "sec_snr": 0.48,
+    "ap_sum": {
+      "core_2x2": {
+        "dep": 186.2,
+        "err": 36.8,
+        "snr": 5.1
+      },
+      "spoc_ap": {
+        "dep": 235.4,
+        "err": 24.8,
+        "snr": 9.5
+      },
+      "halo_ring": {
+        "dep": 258.5,
+        "err": 152.2,
+        "snr": 1.7
+      },
+      "neighbor_px": {
+        "dep": 184.2,
+        "err": 217.2,
+        "snr": 0.8
+      }
+    },
+    "stacked_centroid": {
+      "cx": -1.6,
+      "cy": -6.0,
+      "cx_e": 4.2,
+      "cy_e": 4.6,
+      "off": 6.2,
+      "off_e": 4.6,
+      "peak_on_target_snr": 2.6
+    },
+    "rob_tel": {
+      "SAP_BKG": {
+        "med_diff": -0.71759,
+        "rob_snr": -2.02
+      },
+      "MOM_CENTR1": {
+        "med_diff": 0.00011,
+        "rob_snr": 0.47
+      },
+      "MOM_CENTR2": {
+        "med_diff": -0.00142,
+        "rob_snr": -2.52
+      },
+      "POS_CORR1": {
+        "med_diff": -2e-05,
+        "rob_snr": -0.06
+      },
+      "POS_CORR2": {
+        "med_diff": -0.00167,
+        "rob_snr": -2.5
+      }
+    },
+    "leave_s105_out": {
+      "Early (S3/S30/S97, 2018\u201325)": {
+        "dep": 247.6,
+        "err": 32.5,
+        "snr": 7.6
+      },
+      "Late excl. S105 (S106\u2013108)": {
+        "dep": 244.2,
+        "err": 38.0,
+        "snr": 6.4
+      },
+      "Leave-S105-Out (6 sectors)": {
+        "dep": 246.2,
+        "err": 24.7,
+        "snr": 10.0
+      }
+    },
+    "ult_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/submission_package/harmonized_figs/ULTIMATE_HARM_TIC_72668830_TOI-4296.png",
+    "dv_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/submission_package/harmonized_figs/NASA_DV_MCMC_HARM_TIC_72668830_TOI-4296.png",
+    "tri_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/submission_package/harmonized_figs/TRICERATOPS_HARM_TIC_72668830_TOI-4296.png"
+  },
+  "374908396": {
+    "box_dep": 1186.2,
+    "box_err": 80.0,
+    "box_snr": 14.8,
+    "oe_sig": 2.35,
+    "sec_snr": 1.4,
+    "ap_sum": {
+      "core_2x2": {
+        "dep": 921.5,
+        "err": 78.4,
+        "snr": 11.8
+      },
+      "spoc_ap": {
+        "dep": 948.2,
+        "err": 78.2,
+        "snr": 12.1
+      },
+      "halo_ring": {
+        "dep": 771.7,
+        "err": 206.4,
+        "snr": 3.7
+      },
+      "neighbor_px": {
+        "dep": 918.1,
+        "err": 229.9,
+        "snr": 4.0
+      }
+    },
+    "stacked_centroid": {
+      "cx": -1.8,
+      "cy": 3.4,
+      "cx_e": 1.9,
+      "cy_e": 2.0,
+      "off": 3.8,
+      "off_e": 2.0,
+      "peak_on_target_snr": 7.0
+    },
+    "rob_tel": {
+      "SAP_BKG": {
+        "med_diff": 0.27837,
+        "rob_snr": 1.81
+      },
+      "MOM_CENTR1": {
+        "med_diff": -6e-05,
+        "rob_snr": -0.35
+      },
+      "MOM_CENTR2": {
+        "med_diff": 0.00032,
+        "rob_snr": 0.38
+      },
+      "POS_CORR1": {
+        "med_diff": 1e-05,
+        "rob_snr": 0.03
+      },
+      "POS_CORR2": {
+        "med_diff": -1e-05,
+        "rob_snr": -0.0
+      }
+    },
+    "cycles_4yr_proof": {
+      "Cycle 1 QLP (2018\u201319, 7 sec)": {
+        "dep": 1034.4,
+        "err": 176.6,
+        "snr": 5.9
+      },
+      "Cycle 3 QLP (2020\u201321, 7 sec)": {
+        "dep": 900.9,
+        "err": 166.8,
+        "snr": 5.4
+      },
+      "Cycle 5 QLP (2023, 6 sec)": {
+        "dep": 764.7,
+        "err": 142.6,
+        "snr": 5.4
+      },
+      "Cycle 7 SPOC (2025, 6 sec)": {
+        "dep": 1186.2,
+        "err": 80.0,
+        "snr": 14.8
+      }
+    },
+    "ult_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/submission_package/harmonized_figs/ULTIMATE_HARM_TIC_374908396_TOI-6621.png",
+    "dv_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/submission_package/harmonized_figs/NASA_DV_MCMC_HARM_TIC_374908396_TOI-6621.png",
+    "tri_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/submission_package/harmonized_figs/TRICERATOPS_HARM_TIC_374908396_TOI-6621.png"
+  }
+}

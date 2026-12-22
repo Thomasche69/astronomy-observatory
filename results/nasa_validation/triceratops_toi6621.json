@@ -1,0 +1,125 @@
+{
+  "TESS_ONLY_NO_SPECKLE": {
+    "fpp_mean": 0.027336,
+    "fpp_std": 0.0,
+    "nfpp_mean": 0.005745,
+    "nfpp_std": 0.0,
+    "fpp_if_sg1_clears_neb": 0.021716,
+    "fpp_mult10": 0.002803,
+    "fpp_mult25": 0.001123,
+    "top_scenarios": [
+      {
+        "ID": 374908396,
+        "scenario": "TP",
+        "prob": 0.76984
+      },
+      {
+        "ID": 374908396,
+        "scenario": "PTP",
+        "prob": 0.170282
+      },
+      {
+        "ID": 374908396,
+        "scenario": "DTP",
+        "prob": 0.032542
+      },
+      {
+        "ID": 374908396,
+        "scenario": "STP",
+        "prob": 0.020928
+      },
+      {
+        "ID": 733419808,
+        "scenario": "NEB",
+        "prob": 0.002414
+      },
+      {
+        "ID": 733419808,
+        "scenario": "NTP",
+        "prob": 0.001739
+      },
+      {
+        "ID": 733420862,
+        "scenario": "NEB",
+        "prob": 0.000703
+      },
+      {
+        "ID": 374908399,
+        "scenario": "NEB",
+        "prob": 0.000465
+      },
+      {
+        "ID": 374908396,
+        "scenario": "BEB",
+        "prob": 0.000422
+      },
+      {
+        "ID": 733419808,
+        "scenario": "NEBx2P",
+        "prob": 0.000253
+      }
+    ]
+  },
+  "WITH_REAL_EXOFOP_SPECKLE": {
+    "fpp_mean": 0.009997,
+    "fpp_std": 0.00038,
+    "nfpp_mean": 0.006996,
+    "nfpp_std": 0.000269,
+    "fpp_if_sg1_clears_neb": 0.002888,
+    "fpp_mult10": 0.001009,
+    "fpp_mult25": 0.000404,
+    "top_scenarios": [
+      {
+        "ID": 374908396,
+        "scenario": "TP",
+        "prob": 0.921326
+      },
+      {
+        "ID": 374908396,
+        "scenario": "PTP",
+        "prob": 0.060258
+      },
+      {
+        "ID": 374908396,
+        "scenario": "DTP",
+        "prob": 0.00869
+      },
+      {
+        "ID": 374908396,
+        "scenario": "STP",
+        "prob": 0.002854
+      },
+      {
+        "ID": 733419808,
+        "scenario": "NEB",
+        "prob": 0.002802
+      },
+      {
+        "ID": 733419808,
+        "scenario": "NTP",
+        "prob": 0.002124
+      },
+      {
+        "ID": 733420862,
+        "scenario": "NEB",
+        "prob": 0.000835
+      },
+      {
+        "ID": 374908399,
+        "scenario": "NEB",
+        "prob": 0.000583
+      },
+      {
+        "ID": 733419808,
+        "scenario": "NEBx2P",
+        "prob": 0.000309
+      },
+      {
+        "ID": 733419803,
+        "scenario": "NEBx2P",
+        "prob": 8e-05
+      }
+    ]
+  },
+  "plot_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/nasa_validation/TRICERATOPS_TIC_374908396_TOI-6621.png"
+}

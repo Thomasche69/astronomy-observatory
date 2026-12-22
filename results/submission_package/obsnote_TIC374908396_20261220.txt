@@ -1,0 +1,23 @@
+Uncatalogued Inner Sibling Planet Candidate in TOI-6621 (TIC 374908396)
+=======================================================================
+Discovery Data: 26 TESS sectors across 4 Cycles / 7.3 years (2018-2025): Cycle 7 SPOC 2-min S87-S90, S93, S97 (83 total transits; 81 full-baseline) + 20 earlier QLP FFI sectors across Cycle 1 (S1-S13, +5.9 sigma), Cycle 3 (S27-S37, +5.4 sigma), and Cycle 5 (S61-S66, +5.4 sigma)
+Known ExoFOP PC masked prior to search: TOI-6621.01 (P=4.28078 d, PC); no matching SPOC 2-min *_dvt.fits TCE in S87-S97
+Host Astrometry: Gaia DR3 d = 195.2 pc, RUWE = 1.006 (clean single-star astrometry; LMC outskirts field)
+
+Canonical Joint Multi-Cycle Mandel-Agol MCMC (SPOC 2-min shape + QLP Cycles 1/3/5 ephemeris w/ free cycle dilution; Claret 2017 LD u=[0.5096, 0.1654]):
+  Period       : 1.986076 +/- 0.000003 days
+  Epoch (T0)   : BJD_TDB 2460755.38014 +/- 0.00137 (BTJD 3755.38014)
+  Depth (LD)   : 1275.0 +/- 96.4 ppm (1.385 +/- 0.105 mmag) [SPOC box-averaged depth: 1186 +/- 80 ppm, 14.8 sigma]
+  Duration T14 : 1.73 +/- 0.06 hours
+  Rp / R*      : 0.03262 +/- 0.00138  ->  Rp = 2.45 +/- 0.23 R_Earth
+  a / R*       : 8.59 +/- 0.54 | b = 0.33 +/- 0.20 | inc = 87.79 +/- 1.45 deg
+  a / S / Teq  : a = 0.0272 AU | S = 205 S_Earth | Teq(A_B=0) = 1053 K
+
+Data Validation & Statistical Validation Summary:
+  - Detection: SPOC White MES = 12.84; Pont (2006) red noise = 0.0 ppm (red/white = 0.932); Red-Noise SNR = 13.78 sigma; 0/5,000 bootstrap exceedances (FAP < 2e-4); SPOC masked box = 14.8 sigma.
+  - Multi-Cycle Coherence: Independently detected in ALL 4 TESS Cycles spanning 7.3 years (26 sectors), tightening Jan 2027 transit timing uncertainty to +/- 3.0 min (1 sigma).
+  - Null Checks: Odd/Even 2.35 sigma; Phase 0.5 secondary 0.81 sigma; max all-phase secondary 2.18 sigma; ellipsoidal 1.26 sigma; robust median MOM_CENTR/POS_CORR <= 0.5 sigma; median SAP_BKG shift = +0.28 e-/s (robust SNR +1.81 sigma); QUALITY ratio = 0.95.
+  - Same-Star Density Proof (no density prior): Unclipped free-density MCMC yields rho*=2.77 (-1.36/+0.72) g/cm^3 (Multi-start Profile Delta-chi^2 = 0.06 vs TIC v8 2.93 +/- 0.80 g/cm^3), closely matching TOI-6621.01 (2.49 g/cm^3).
+  - Pixel Vetting: 6-sector WCS-stacked sky-plane difference image peaks on-target (+7.0 sigma; 2D-Gaussian centroid 3.8 +/- 2.0"); tight 2x2 core (+11.8 sigma) matches SPOC aperture (+12.1 sigma).
+  - TRICERATOPS (5 x 1,000,000 MC draws, ALL 6 SPOC sectors incl. S88 & S90, OOT=0, + ExoFOP Gemini-South 8m Zorro 832/562nm curves): TP+PTP=98.8%; Raw FPP = 0.29 +/- 0.02% (ZERO multiplicity boost; TOI-6621.01 remains an ExoFOP PC); Raw NFPP = 0.17 +/- 0.00%.
+  - SG1 Follow-up Strategy: Dominant neighbor TIC 733419808 (4.19" PA 320.9 deg, T=16.92, req. NEB depth 5.7%) contributes 0.14% of NFPP; clearing ONLY TIC 733419808 leaves NFPP=0.03% (FPP=0.15%). Note that Watkins (2023-10-25, LCO-CTIO-1m0, 4.14 hr) left T2/T3/T4 (4"/5"/7") uncleared due to host PSF blending. A ~4 hr full-transit + baseline observation under good seeing (<1.0"), PSF photometry, and/or 2m-class aperture clearing TIC 733419808 plus wider FOV neighbors (TIC 733420862 at 18.2", TIC 374908399 at 27.6", TIC 733419803 at 25.8") drops NFPP to 0.00% and on-host FPP to 0.12% with ZERO multiplicity boost. Full astro-dark CTIO windows begin Jan 7-15, 2027 UT (+/- 3.0 min).

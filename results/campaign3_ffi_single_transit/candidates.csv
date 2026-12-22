@@ -1,0 +1,14 @@
+tic_id,mode,verdict,score,period_days,t0_btjd,duration_hr,depth_ppm,rp_earth,sde,snr,n_transits,t23_t14,pixel_status,pixel_offset_arcsec,gaia_ruwe,flags,tmag,r_star,n_sectors,sheet_path
+312947778,ffi_periodic,STRONG CANDIDATE,100.0,0.98818,3340.38159,2.35,476.5,1.59,19.44,28.44,52,0.27,SKIPPED,,1.0,,9.58,0.662,8,/Users/xiaomeiwang/Desktop/Astronomy/results/campaign3_ffi_single_transit/vetting_sheets/FFI_PERIODIC_TIC_312947778_sig1.png
+313868137,ffi_single_transit,STRONG CANDIDATE,100.0,,3082.25204,9.0,1021.5,2.51,,9.63,1,0.0,PASS,8.5,2.03,,9.53,0.692,7,/Users/xiaomeiwang/Desktop/Astronomy/results/campaign3_ffi_single_transit/vetting_sheets/FFI_SINGLE_TIC_313868137_ev1.png
+122687232,ffi_periodic,PROMISING,90.0,13.59274,3935.79785,3.56,5931.0,5.55,15.25,42.61,3,0.22,SKIPPED,,1.04,NEAR_TESS_ORBIT,11.67,0.661,5,/Users/xiaomeiwang/Desktop/Astronomy/results/campaign3_ffi_single_transit/vetting_sheets/FFI_PERIODIC_TIC_122687232_sig1.png
+359573933,ffi_single_transit,STRONG CANDIDATE,88.0,,4095.35628,12.0,1140.1,2.62,,9.8,1,0.06,CAUTION,28.5,0.93,,9.31,0.703,7,/Users/xiaomeiwang/Desktop/Astronomy/results/campaign3_ffi_single_transit/vetting_sheets/FFI_SINGLE_TIC_359573933_ev1.png
+306635397,ffi_periodic,PROMISING,88.0,39.20937,3729.62407,9.93,265.0,1.19,9.6,9.55,7,0.62,SKIPPED,,0.88,LONG_DURATION,9.24,0.666,8,/Users/xiaomeiwang/Desktop/Astronomy/results/campaign3_ffi_single_transit/vetting_sheets/FFI_PERIODIC_TIC_306635397_sig1.png
+152865850,ffi_periodic,PROMISING,75.0,12.96688,3883.0305,6.22,2180.8,3.58,15.19,19.29,4,0.28,SKIPPED,,0.89,OOT_DIP,11.47,0.701,5,/Users/xiaomeiwang/Desktop/Astronomy/results/campaign3_ffi_single_transit/vetting_sheets/FFI_PERIODIC_TIC_152865850_sig1.png
+269032230,ffi_periodic,PROMISING,70.0,6.92394,3318.95321,0.87,897.4,2.63,11.13,8.71,2,0.0,SKIPPED,,0.97,NEAR_TESS_ORBIT;OOT_DIP,9.08,0.797,8,/Users/xiaomeiwang/Desktop/Astronomy/results/campaign3_ffi_single_transit/vetting_sheets/FFI_PERIODIC_TIC_269032230_sig1.png
+115347316,ffi_periodic,LIKELY FALSE POSITIVE,60.0,20.69713,3935.77434,1.66,2276.4,3.59,8.87,9.14,3,0.71,SKIPPED,,1.07,ODD_EVEN_MISMATCH,11.53,0.689,4,
+342194997,ffi_single_transit,LIKELY FALSE POSITIVE,55.0,,4091.04809,3.0,123554.2,26.85,,805.57,1,0.39,SKIPPED,,13.31,OVERSIZED_RADIUS,9.36,0.69,8,
+237185582,ffi_single_transit,LIKELY FALSE POSITIVE,55.0,,3491.70725,12.0,1230.5,2.71,,12.09,1,0.13,FAIL,148.7,0.93,PIXEL_OFF_TARGET,9.39,0.692,8,
+315120840,ffi_periodic,LIKELY FALSE POSITIVE,50.0,7.07151,3718.49984,2.39,5545.8,5.47,9.34,24.15,2,0.37,SKIPPED,,3.48,ODD_EVEN_MISMATCH;HIGH_GAIA_RUWE,11.4,0.665,5,
+206350436,ffi_periodic,LIKELY FALSE POSITIVE,45.0,13.13716,3895.70828,4.68,23316.2,9.0,14.13,67.75,2,0.16,SKIPPED,,1.17,ODD_EVEN_MISMATCH;OOT_DIP,11.93,0.536,6,
+241606913,ffi_periodic,LIKELY FALSE POSITIVE,43.0,1.86282,3041.76893,5.44,469.2,1.31,10.2,12.07,13,0.16,SKIPPED,,1.12,SINUSOIDAL_WAVE;LONG_DURATION,10.53,0.536,3,

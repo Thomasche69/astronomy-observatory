@@ -1,0 +1,42 @@
+# Local raw data & archive caches (~22+ GB — never commit)
+data/
+cache/
+results/nasa_validation/tpf_cache/
+
+# Scientific & ML binary artifacts
+*.fits
+*.fits.gz
+*.fit
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.tmp
+
+# TRICERATOPS auto-generated Gaia background dumps
+*_gaia_background.csv
+
+# Regenerable bulk sweep & campaign figures (keep target dossiers tracked)
+campaigns/**/*.png
+models/**/*.png
+archive/**/*.png
+results/**/*.png
+
+# Python & OS clutter
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.env

@@ -1,0 +1,324 @@
+{
+  "72668830": {
+    "name": "TOI-4296",
+    "r_star": 0.89908099,
+    "m_star": 0.83,
+    "rho_tic_cgs": 1.608,
+    "rho_tic_err": 0.362,
+    "fast_20s_sectors": [],
+    "telemetry": {
+      "QUALITY_bad_rate": {
+        "in_tr": 0.27555,
+        "oot": 0.27603,
+        "ratio": 1.0
+      },
+      "SAP_BKG": {
+        "diff": 7.15865,
+        "err": 4.12984,
+        "snr": 1.73
+      },
+      "MOM_CENTR1": {
+        "diff": 0.00014,
+        "err": 0.00021,
+        "snr": 0.67
+      },
+      "MOM_CENTR2": {
+        "diff": -0.00039,
+        "err": 0.00051,
+        "snr": -0.77
+      },
+      "POS_CORR1": {
+        "diff": 0.00027,
+        "err": 0.00027,
+        "snr": 1.02
+      },
+      "POS_CORR2": {
+        "diff": -0.00053,
+        "err": 0.00061,
+        "snr": -0.88
+      }
+    },
+    "red_noise_bootstrap": {
+      "n_transits": 79,
+      "n_in": 2990,
+      "depth_ppm": 254.1,
+      "sigma_pt_ppm": 1269.0,
+      "sigma_bin_white_ppm": 206.3,
+      "sigma_bin_emp_ppm": 200.8,
+      "sigma_red_ppm": 0.0,
+      "red_to_white_ratio": 0.973,
+      "snr_white_MES": 10.95,
+      "snr_red_corrected": 11.25,
+      "bootstrap_z": 10.9,
+      "bootstrap_exceed_of_5000": 0,
+      "bootstrap_FAP_upper": "<2.00e-04",
+      "max_allphase_secondary_snr": 2.41,
+      "max_allphase_secondary_phase": 0.524
+    },
+    "harmonics": {
+      "beam_refl_1st_harm_ppm": 11.2,
+      "beam_refl_snr": 1.93,
+      "ellipsoidal_2nd_harm_ppm": 3.7,
+      "ellipsoidal_snr": 0.64,
+      "phase_0p5_depth_ppm": 2.4,
+      "phase_0p5_err_ppm": 23.5,
+      "phase_0p5_snr": 0.1
+    },
+    "mcmc_new": {
+      "label": "TOI-4296_new_2.00d",
+      "P": 2.000546,
+      "T0_fit": 3983.5516097853247,
+      "dt0_min": [
+        -0.84,
+        1.75,
+        1.57
+      ],
+      "rp_rs": [
+        0.0163,
+        0.00098,
+        0.00146
+      ],
+      "depth_ppm": [
+        265.8,
+        32.0,
+        47.5
+      ],
+      "a_rs": [
+        9.37,
+        2.73,
+        1.02
+      ],
+      "b": [
+        0.439,
+        0.29,
+        0.339
+      ],
+      "rho_transit_cgs": [
+        3.893,
+        2.504,
+        1.416
+      ],
+      "sigma": 0.0012717080609263914
+    },
+    "mcmc_siblings": [
+      {
+        "label": "TOI-4296.02",
+        "P": 5.0959342,
+        "T0_fit": 3983.1171719007293,
+        "dt0_min": [
+          0.33,
+          1.98,
+          2.2
+        ],
+        "rp_rs": [
+          0.02519,
+          0.00101,
+          0.00216
+        ],
+        "depth_ppm": [
+          634.4,
+          51.1,
+          109.0
+        ],
+        "a_rs": [
+          13.14,
+          4.14,
+          1.67
+        ],
+        "b": [
+          0.487,
+          0.342,
+          0.316
+        ],
+        "rho_transit_cgs": [
+          1.651,
+          1.121,
+          0.712
+        ],
+        "sigma": 0.001245080197541849
+      },
+      {
+        "label": "TOI-4296.03",
+        "P": 12.4911003,
+        "T0_fit": 3967.092212720139,
+        "dt0_min": [
+          0.82,
+          1.82,
+          1.82
+        ],
+        "rp_rs": [
+          0.02978,
+          0.00108,
+          0.00205
+        ],
+        "depth_ppm": [
+          887.0,
+          64.3,
+          122.0
+        ],
+        "a_rs": [
+          28.69,
+          6.98,
+          3.13
+        ],
+        "b": [
+          0.454,
+          0.306,
+          0.286
+        ],
+        "rho_transit_cgs": [
+          2.864,
+          1.624,
+          1.043
+        ],
+        "sigma": 0.0012709569150417051
+      }
+    ],
+    "triceratops_lc_csv": "/Users/xiaomeiwang/Desktop/Astronomy/results/nasa_validation/triceratops_lc_TIC_72668830.csv",
+    "triceratops_apertures_json": "/Users/xiaomeiwang/Desktop/Astronomy/results/nasa_validation/triceratops_apertures_TIC_72668830.json",
+    "plot_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/nasa_validation/NASA_DV_MCMC_TIC_72668830_TOI-4296.png"
+  },
+  "374908396": {
+    "name": "TOI-6621",
+    "r_star": 0.68862599,
+    "m_star": 0.68,
+    "rho_tic_cgs": 2.932,
+    "rho_tic_err": 0.799,
+    "fast_20s_sectors": [],
+    "telemetry": {
+      "QUALITY_bad_rate": {
+        "in_tr": 0.15169,
+        "oot": 0.16029,
+        "ratio": 0.95
+      },
+      "SAP_BKG": {
+        "diff": 7.15816,
+        "err": 1.3009,
+        "snr": 5.5
+      },
+      "MOM_CENTR1": {
+        "diff": -1e-05,
+        "err": 0.00018,
+        "snr": -0.05
+      },
+      "MOM_CENTR2": {
+        "diff": 1e-05,
+        "err": 0.00056,
+        "snr": 0.02
+      },
+      "POS_CORR1": {
+        "diff": -6e-05,
+        "err": 0.00025,
+        "snr": -0.24
+      },
+      "POS_CORR2": {
+        "diff": 4e-05,
+        "err": 0.00088,
+        "snr": 0.04
+      }
+    },
+    "red_noise_bootstrap": {
+      "n_transits": 83,
+      "n_in": 3947,
+      "depth_ppm": 994.7,
+      "sigma_pt_ppm": 4866.8,
+      "sigma_bin_white_ppm": 705.8,
+      "sigma_bin_emp_ppm": 657.8,
+      "sigma_red_ppm": 0.0,
+      "red_to_white_ratio": 0.932,
+      "snr_white_MES": 12.84,
+      "snr_red_corrected": 13.78,
+      "bootstrap_z": 11.84,
+      "bootstrap_exceed_of_5000": 0,
+      "bootstrap_FAP_upper": "<2.00e-04",
+      "max_allphase_secondary_snr": 2.18,
+      "max_allphase_secondary_phase": 0.475
+    },
+    "harmonics": {
+      "beam_refl_1st_harm_ppm": 61.2,
+      "beam_refl_snr": 2.72,
+      "ellipsoidal_2nd_harm_ppm": 28.3,
+      "ellipsoidal_snr": 1.26,
+      "phase_0p5_depth_ppm": 64.6,
+      "phase_0p5_err_ppm": 80.0,
+      "phase_0p5_snr": 0.81
+    },
+    "mcmc_new": {
+      "label": "TOI-6621_new_1.99d",
+      "P": 1.986043,
+      "T0_fit": 3755.3808818509774,
+      "dt0_min": [
+        -1.35,
+        1.55,
+        2.56
+      ],
+      "rp_rs": [
+        0.03261,
+        0.00162,
+        0.00219
+      ],
+      "depth_ppm": [
+        1063.3,
+        105.4,
+        142.9
+      ],
+      "a_rs": [
+        8.32,
+        1.97,
+        0.85
+      ],
+      "b": [
+        0.42,
+        0.283,
+        0.306
+      ],
+      "rho_transit_cgs": [
+        2.758,
+        1.531,
+        0.929
+      ],
+      "sigma": 0.004900241729405737
+    },
+    "mcmc_siblings": [
+      {
+        "label": "TOI-6621.01",
+        "P": 4.2807848,
+        "T0_fit": 3118.6026448129996,
+        "dt0_min": [
+          -9.56,
+          2.64,
+          2.29
+        ],
+        "rp_rs": [
+          0.0378,
+          0.00188,
+          0.00296
+        ],
+        "depth_ppm": [
+          1428.9,
+          142.4,
+          224.0
+        ],
+        "a_rs": [
+          13.77,
+          3.54,
+          1.46
+        ],
+        "b": [
+          0.413,
+          0.297,
+          0.333
+        ],
+        "rho_transit_cgs": [
+          2.696,
+          1.589,
+          0.951
+        ],
+        "sigma": 0.004908140783797491
+      }
+    ],
+    "triceratops_lc_csv": "/Users/xiaomeiwang/Desktop/Astronomy/results/nasa_validation/triceratops_lc_TIC_374908396.csv",
+    "triceratops_apertures_json": "/Users/xiaomeiwang/Desktop/Astronomy/results/nasa_validation/triceratops_apertures_TIC_374908396.json",
+    "plot_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/nasa_validation/NASA_DV_MCMC_TIC_374908396_TOI-6621.png"
+  }
+}

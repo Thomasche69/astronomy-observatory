@@ -1,0 +1,119 @@
+                       TFOP NEB Search Table for:
+
+/Users/cristilynwatkins/Desktop/lco/TIC374908396-01_20231025_LCO-CTIO-1m0_ip_131/TIC374908396-01_20231025_LCO-CTIO-1m0_ip_5px_measurements.tbl
+
+                 Created by AIJ macro Revision 3.15
+                          on 2023-10-26
+          ------------------------------------------------
+                    Pixel Scale (arc-seconds/pixel): 0.39
+                    Predicted ingress time: 0.70890001
+                    Predicted egress time:  0.79520000
+                    Target predicted depth: 2
+                    Target Star: T1
+                    Search Radius: 2.5
+                    Duration of Observation (min.): 248.2
+                    Number of Images: 131
+                    Average Exposure Plus Delay Time (sec.): 113.7
+                    Cadence Requested When Calculating RMS (sec.): 300.0
+                    Binning Used When Calculating RMS: 2
+                    Average Aperture Radius: 5.0 (pixels); 1.9 (arc-seconds)
+                    Dmag correction factor to account for difference with TESS band:-0.5
+
+      Separation             Uncorr.
+Star  from target  PA (deg.)  dmag   RMS(ppt)  NEBdepth(ppt)  NEBdepth/RMS    Disposition
+ T2      0'04"       NA      3.276     60.41           25.8       0.4         ***Not Cleared***
+ T3      0'05"       NA      4.065     36.77           53.3       1.5         ***Not Cleared***
+ T4      0'07"       NA      5.378     72.43          178.8       2.5         ***Not Cleared***
+ T5      0'18"       NA      5.412     24.86          184.4       7.4         Cleared
+ T6      0'18"       NA      4.817     14.92          106.6       7.1         Cleared
+ T7      0'20"       NA      6.101     48.78          348.0       7.1         Cleared
+ T8      0'24"       NA      6.031     55.01          326.0       5.9         Cleared
+ T9      0'25"       NA      3.410      5.24           29.2       5.6         Cleared
+T10      0'25"       NA      6.994    113.50          791.8       7.0         Cleared
+T11      0'26"       NA      5.316     24.95          168.9       6.8         Cleared
+T12      0'28"       NA      3.204      4.95           24.1       4.9         Likely cleared
+T13      0'30"       NA      3.804      7.18           42.0       5.8         Cleared
+T14      0'30"       NA      7.614    202.50         1401.7       6.9         Cleared-too faint
+T15      0'32"       NA      5.656     39.65          231.0       5.8         Cleared
+T16      0'32"       NA      6.001     43.78          317.1       7.2         Cleared
+T17      0'32"       NA      6.780     84.96          650.0       7.7         Cleared
+T18      0'36"       NA      6.989    100.04          788.0       7.9         Cleared
+T19      0'37"       NA      7.407    158.32         1158.1       7.3         Cleared-too faint
+T20      0'37"       NA      6.315     58.76          423.6       7.2         Cleared
+T21      0'37"       NA      6.342     56.67          434.5       7.7         Cleared
+T22      0'39"       NA      7.809    237.57         1677.2       7.1         Cleared-too faint
+T23      0'40"       NA      5.802     37.77          264.0       7.0         Cleared
+T24      0'41"       NA      5.669     32.17          233.6       7.3         Cleared
+T25      0'41"       NA      5.374     29.25          178.0       6.1         Cleared
+T26      0'41"       NA      6.314     58.56          423.2       7.2         Cleared
+T27      0'42"       NA      5.938     42.48          299.2       7.0         Cleared
+T28      0'43"       NA      7.755    275.47         1595.5       5.8         Cleared-too faint
+T29      0'43"       NA      6.084     46.48          342.5       7.4         Cleared
+T30      0'45"       NA      6.875     84.31          709.4       8.4         Cleared
+T31      0'45"       NA      7.020    117.70          811.3       6.9         Cleared
+T32      0'46"       NA      6.693     82.74          600.1       7.3         Cleared
+T33      0'48"       NA      7.033    111.63          820.6       7.4         Cleared
+T34      0'48"       NA      6.995     98.04          792.4       8.1         Cleared
+T35      0'50"       NA      6.756     94.94          636.0       6.7         Cleared
+T36      0'51"       NA      3.523      6.03           32.4       5.4         Cleared
+T37      0'51"       NA      3.943      7.83           47.7       6.1         Cleared
+T38      0'53"       NA      6.850     97.60          693.6       7.1         Cleared
+T39      0'54"       NA      5.294     21.75          165.4       7.6         Cleared
+T40      0'55"       NA     -0.132      1.32            1.1       0.8         ***Not Cleared***
+T41      0'54"       NA      6.532     60.00          517.5       8.6         Cleared
+T42      0'54"       NA      6.702     78.33          604.9       7.7         Cleared
+T43      0'55"       NA      4.456     12.69           76.5       6.0         Cleared
+T44      0'55"       NA      3.213      4.59           24.3       5.3         Cleared
+T45      0'56"       NA      5.130     19.96          142.2       7.1         Cleared
+T46      0'56"       NA      5.150     21.28          144.9       6.8         Cleared
+T47      0'56"       NA      7.381    149.40         1130.9       7.6         Cleared-too faint
+T48      0'57"       NA      6.317     51.64          424.5       8.2         Cleared
+T49      0'57"       NA      4.871    108.04          112.1       1.0         ***Not Cleared***
+T50      0'57"       NA      7.213    122.25          968.9       7.9         Cleared
+T51      0'58"       NA      6.288     60.38          413.2       6.8         Cleared
+T52      0'58"       NA      2.962    103.02           19.3       0.2         ***Not Cleared***
+T53      0'58"       NA      6.221     51.65          388.6       7.5         Cleared
+T54      0'59"       NA      5.811     33.95          266.2       7.8         Cleared
+T55      0'59"       NA      4.731     15.50           98.5       6.4         Cleared
+T56      1'00"       NA      5.893     40.19          287.1       7.1         Cleared
+T57      1'00"       NA      5.387     29.23          180.3       6.2         Cleared
+T58      1'01"       NA      5.015     19.39          128.0       6.6         Cleared
+T59      1'01"       NA      4.298     10.89           66.1       6.1         Cleared
+T60      1'02"       NA      5.720     38.06          244.9       6.4         Cleared
+T61      1'03"       NA      5.148     21.73          144.6       6.7         Cleared
+T62      1'03"       NA      6.877     89.12          710.6       8.0         Cleared
+T63      1'04"       NA      5.510     30.70          201.9       6.6         Cleared
+T64      1'04"       NA      5.199     23.19          151.5       6.5         Cleared
+T65      1'05"       NA      4.040      9.00           52.1       5.8         Cleared
+T66      1'05"       NA      7.068    107.00          847.7       7.9         Cleared
+T67      1'06"       NA      5.351     34.54          174.3       5.0         Cleared
+T68      1'07"       NA      5.467     29.48          194.1       6.6         Cleared
+T69      1'07"       NA      6.073     54.41          338.9       6.2         Cleared
+T70      1'07"       NA      5.454     27.29          191.7       7.0         Cleared
+T71      1'07"       NA      5.593     25.47          217.9       8.6         Cleared
+T72      1'08"       NA      4.370     11.23           70.6       6.3         Cleared
+T73      1'09"       NA      5.218     23.17          154.3       6.7         Cleared
+T74      1'11"       NA      6.560     86.77          531.1       6.1         Cleared
+T75      1'11"       NA      4.152     18.75           57.8       3.1         Likely cleared
+T76      1'11"       NA      5.850     54.44          276.1       5.1         Cleared
+T77      1'11"       NA      7.156    118.80          918.9       7.7         Cleared
+T78      1'12"       NA      4.218      8.81           61.4       7.0         Cleared
+T79      1'12"       NA      4.649     18.02           91.3       5.1         Cleared
+C80      1'59"       NA      2.681      3.49           14.9       4.3         Likely cleared
+C81      1'51"       NA      2.527      3.11           12.9       4.2         Likely cleared
+C90      2'21"       NA      2.403      2.79           11.5       4.1         Likely cleared
+
+Possible dispositions of the star being the source of the target predicted depth:
+   Likely cleared (NEBdepth/RMS is between 3 and 5)
+   Cleared (NEBdepth/RMS is >= 5)
+   Cleared-too faint (NEBdepth >= 1000ppt)
+   ***Not Cleared-flux too low*** (weighted average of Source-Sky counts per aperture pixel < 2)
+   ***Not Cleared*** (none of the above conditions are met)
+
+Summary count of dispositions:
+         5 Likely cleared
+        65 Cleared
+         5 Cleared-too faint
+         0 ***Not Cleared-flux too low***
+         6 ***Not Cleared***
+

@@ -1,0 +1,45 @@
+TIC 726688830.01 (TOI-4296.01) on UT2023.12.18 from LCO-McD-1m0 in ip
+
+Roberto Zambelli/LCO-McD-1m0 analyzed a possibly ingress on 20231218 in ip and detected 53 min late ~1 ppt transit in an uncontaminated 6.6" target aperture. 
+
+APERTURE RADIUS: 6.6" (1px) 
+TYPICAL FWHM: NA 
+PREDICTED Tc: 10296.702
+MEASURED Tc: 10296.732  
+NEBCHECK STAR CLEARED: NA 
+COMMENTS: NA
+
+GOAL(S): extreme precision (<0.5 ppt/10 min) full transit in a red (r', R, i', I, z, Y) filter to attempt a detection of the event on target at the revised ephemeris.
+
+PREDICTED DEPTH: ~1.030 ppt 
+MEASURED DEPTH: ~1.00 ppt 
+RMS OF MODEL FIT: 2.213 ppt 
+PREDICTED DURATION:  113 min 
+MEASURED DURATION: 00 min
+ 
+DETRENDING PARAMETER(S): AIRMASS - BJD-TDB
+
+USER-SPECIFIED PARAMETERS 
+Source: ExoFOP-TESS Data (TESS Project 20211029) 
+P:  19.97 
+(Rp/R*)^2=  0.0008
+
+PRIORS FOR TRANSIT PARAMETERS 
+Source: EXOFAST 
+LDu1: 0.439 
+LDu2: 0.199 
+
+PRIORS FOR ORBITAL PARAMETERS 
+Source: Assumed a/R*: Fitted at 83.634 
+b: 0.00 
+i: 89.609 deg 
+
+OBSERVATION COVERAGE: e-189/i+113; -11/+7σ 
+
+ExoFOP-TESS STATUS: All files have been uploaded to ExoFOP-TESS. 
+
+OBSERVING NOTES: Final sequence = 236 images. 
+
+
+PREVIOUS TTF COMMENTS: VPC? VPC? CRV spoc-s01-s36-b0H Sectors:[3, 30] SG2:[CHIRON(1, vsini=5), TRES(2), Vrot=4]: [P=19.9706570] Bad transit shape; low SNR; Dennis Conti analyzed a full (e-182/i+180 min; -16.5/+16.4σ) on 20210920 in zs 1m0 using apertures ranging from 6px (2.3") to 12px (4.7") and did not detect an obvious event on-target and was able to clear only 1 of 7 near-by stars. SPOC centroids limit event to on-target (if real). Rick Schwarz/ LCO-CTIO-1m0-fa03 analyzed a full on 20231019 in ip and probably detected a ~13 min (0.8σ) late ~0.8 ppt event using an uncontaminated 6.6" target aperture. [P=19.970755] KarenC/ LCO-CTIO-1m0 observed a (somewhat weather affected) full on 20231019 in ip and apparently ruled out a 1 ppt event on-target. Back to nominal [P=19.9706570]. The next observation should be an extreme precision (<0.5 ppt/10 min) full transit in a red (r', R, i', I, z, Y) filter to attempt a detection of the event on target at the revised ephemeris.
+

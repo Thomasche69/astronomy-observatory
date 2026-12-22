@@ -1,0 +1,524 @@
+{
+  "72668830": {
+    "tic_id": 72668830,
+    "name": "TOI-4296",
+    "ra": 33.4499974,
+    "dec": -27.8676792,
+    "tmag": 10.422,
+    "r_star": 0.899,
+    "r_star_err": 0.056,
+    "m_star": 0.83,
+    "m_star_err": 0.1,
+    "teff": 4985.0,
+    "logg": 4.45,
+    "dist_pc": 116.0,
+    "ruwe": 1.345,
+    "u_ld": [
+      0.4338,
+      0.2008
+    ],
+    "ld_source": "Claret (2017) TESS quadratic",
+    "sectors": [
+      3,
+      30,
+      97,
+      105,
+      106,
+      107,
+      108
+    ],
+    "qlp_early_sectors": [],
+    "n_transits_total": 79,
+    "n_transits_full_baseline": 78,
+    "n_transits": 79,
+    "period_d": {
+      "med": 2.0005447,
+      "err": 2.7e-06,
+      "lo": 2.7e-06,
+      "hi": 2.6e-06
+    },
+    "t0_btjd": {
+      "med": 3985.55178,
+      "err": 0.00135,
+      "lo": 0.00147,
+      "hi": 0.00123
+    },
+    "t0_bjd": {
+      "med": 2460985.55178,
+      "err": 0.00135,
+      "lo": 0.00147,
+      "hi": 0.00123
+    },
+    "rp_rs": {
+      "med": 0.0171,
+      "err": 0.00091,
+      "lo": 0.00093,
+      "hi": 0.00089
+    },
+    "depth_ppm": {
+      "med": 295.8,
+      "err": 27.4,
+      "lo": 27.3,
+      "hi": 27.5
+    },
+    "depth_mmag": {
+      "med": 0.321,
+      "err": 0.03,
+      "lo": 0.03,
+      "hi": 0.03
+    },
+    "box_depth_ppm": 276.8,
+    "box_depth_err": 22.9,
+    "box_snr": 12.07,
+    "duration_hr": {
+      "med": 1.524,
+      "err": 0.064,
+      "lo": 0.06,
+      "hi": 0.067
+    },
+    "a_rs": {
+      "med": 7.01,
+      "err": 0.51,
+      "lo": 0.56,
+      "hi": 0.47
+    },
+    "b": {
+      "med": 0.744,
+      "err": 0.052,
+      "lo": 0.054,
+      "hi": 0.05
+    },
+    "inc_deg": {
+      "med": 83.92,
+      "err": 0.85,
+      "lo": 0.95,
+      "hi": 0.75
+    },
+    "rp_rearth": {
+      "med": 1.67,
+      "err": 0.14,
+      "lo": 0.13,
+      "hi": 0.14
+    },
+    "a_au": {
+      "med": 0.02917,
+      "err": 0.00282,
+      "lo": 0.00286,
+      "hi": 0.00278
+    },
+    "rho_star_cgs": {
+      "med": 1.63,
+      "err": 0.35,
+      "lo": 0.36,
+      "hi": 0.35
+    },
+    "rho_tic_cgs": 1.61,
+    "rho_tic_err": 0.36,
+    "insol_earth": {
+      "med": 525.0,
+      "err": 96.0,
+      "lo": 80.0,
+      "hi": 112.0
+    },
+    "teq_ab0_k": {
+      "med": 1332.0,
+      "err": 60.0,
+      "lo": 54.0,
+      "hi": 66.0
+    },
+    "qlp_scales": {},
+    "free_density": {
+      "rho_med": 4.12,
+      "rho_lo": 2.41,
+      "rho_hi": 1.31,
+      "delta_chi2": 0.1,
+      "chi2_tic": 23972.727,
+      "chi2_free": 23972.628,
+      "b_best_tic": 0.75,
+      "f0_best_tic": 3.3147953435778723e-06,
+      "siblings": {
+        "TOI-4296.02": {
+          "rho_med": 1.11,
+          "rho_lo": 0.8,
+          "rho_hi": 1.05
+        },
+        "TOI-4296.03": {
+          "rho_med": 2.25,
+          "rho_lo": 1.44,
+          "rho_hi": 1.45
+        }
+      }
+    },
+    "upcoming_transits": [
+      {
+        "epoch_k": 205,
+        "site": "CTIO",
+        "bjd_tdb": 2461395.66347,
+        "ltt_min": 2.24,
+        "utc_mid": "2026-12-21 03:52",
+        "utc_window": "03:06\u201304:37 UT",
+        "unc_min": 2.55,
+        "min_alt_deg": 33.1,
+        "max_sun_deg": -26.8,
+        "darkness": "Astro",
+        "baseline_hr": 0.75
+      },
+      {
+        "epoch_k": 206,
+        "site": "CTIO",
+        "bjd_tdb": 2461397.66402,
+        "ltt_min": 2.02,
+        "utc_mid": "2026-12-23 03:53",
+        "utc_window": "03:07\u201304:38 UT",
+        "unc_min": 2.56,
+        "min_alt_deg": 31.2,
+        "max_sun_deg": -26.8,
+        "darkness": "Astro",
+        "baseline_hr": 0.75
+      },
+      {
+        "epoch_k": 207,
+        "site": "CTIO",
+        "bjd_tdb": 2461399.66456,
+        "ltt_min": 1.8,
+        "utc_mid": "2026-12-25 03:54",
+        "utc_window": "03:08\u201304:39 UT",
+        "unc_min": 2.56,
+        "min_alt_deg": 29.4,
+        "max_sun_deg": -26.8,
+        "darkness": "Astro",
+        "baseline_hr": 0.75
+      },
+      {
+        "epoch_k": 208,
+        "site": "CTIO",
+        "bjd_tdb": 2461401.66511,
+        "ltt_min": 1.58,
+        "utc_mid": "2026-12-27 03:55",
+        "utc_window": "03:09\u201304:40 UT",
+        "unc_min": 2.56,
+        "min_alt_deg": 27.6,
+        "max_sun_deg": -26.9,
+        "darkness": "Astro",
+        "baseline_hr": 0.75
+      },
+      {
+        "epoch_k": 209,
+        "site": "CTIO",
+        "bjd_tdb": 2461403.66565,
+        "ltt_min": 1.36,
+        "utc_mid": "2026-12-29 03:56",
+        "utc_window": "03:10\u201304:41 UT",
+        "unc_min": 2.57,
+        "min_alt_deg": 25.7,
+        "max_sun_deg": -26.9,
+        "darkness": "Astro",
+        "baseline_hr": 0.75
+      },
+      {
+        "epoch_k": 210,
+        "site": "CTIO",
+        "bjd_tdb": 2461405.6662,
+        "ltt_min": 1.14,
+        "utc_mid": "2026-12-31 03:57",
+        "utc_window": "03:11\u201304:42 UT",
+        "unc_min": 2.57,
+        "min_alt_deg": 23.9,
+        "max_sun_deg": -27.1,
+        "darkness": "Astro",
+        "baseline_hr": 0.75
+      }
+    ]
+  },
+  "374908396": {
+    "tic_id": 374908396,
+    "name": "TOI-6621",
+    "ra": 88.9635675,
+    "dec": -65.5074961,
+    "tmag": 12.814,
+    "r_star": 0.689,
+    "r_star_err": 0.058,
+    "m_star": 0.68,
+    "m_star_err": 0.08,
+    "teff": 4354.0,
+    "logg": 4.59,
+    "dist_pc": 195.2,
+    "ruwe": 1.006,
+    "u_ld": [
+      0.5096,
+      0.1654
+    ],
+    "ld_source": "Claret (2017) TESS quadratic",
+    "sectors": [
+      87,
+      88,
+      89,
+      90,
+      93,
+      97
+    ],
+    "qlp_early_sectors": [
+      1,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      27,
+      30,
+      31,
+      33,
+      34,
+      36,
+      37,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+    ],
+    "n_transits_total": 83,
+    "n_transits_full_baseline": 81,
+    "n_transits": 83,
+    "period_d": {
+      "med": 1.9860758,
+      "err": 2.7e-06,
+      "lo": 2.6e-06,
+      "hi": 2.9e-06
+    },
+    "t0_btjd": {
+      "med": 3755.38014,
+      "err": 0.00137,
+      "lo": 0.00111,
+      "hi": 0.00163
+    },
+    "t0_bjd": {
+      "med": 2460755.38014,
+      "err": 0.00137,
+      "lo": 0.00111,
+      "hi": 0.00163
+    },
+    "rp_rs": {
+      "med": 0.03262,
+      "err": 0.00138,
+      "lo": 0.00135,
+      "hi": 0.00141
+    },
+    "depth_ppm": {
+      "med": 1275.0,
+      "err": 96.4,
+      "lo": 94.3,
+      "hi": 98.5
+    },
+    "depth_mmag": {
+      "med": 1.385,
+      "err": 0.105,
+      "lo": 0.103,
+      "hi": 0.107
+    },
+    "box_depth_ppm": 1187.1,
+    "box_depth_err": 80.0,
+    "box_snr": 14.84,
+    "duration_hr": {
+      "med": 1.734,
+      "err": 0.061,
+      "lo": 0.07,
+      "hi": 0.052
+    },
+    "a_rs": {
+      "med": 8.59,
+      "err": 0.54,
+      "lo": 0.66,
+      "hi": 0.43
+    },
+    "b": {
+      "med": 0.333,
+      "err": 0.196,
+      "lo": 0.211,
+      "hi": 0.181
+    },
+    "inc_deg": {
+      "med": 87.79,
+      "err": 1.45,
+      "lo": 1.46,
+      "hi": 1.43
+    },
+    "rp_rearth": {
+      "med": 2.45,
+      "err": 0.23,
+      "lo": 0.23,
+      "hi": 0.23
+    },
+    "a_au": {
+      "med": 0.02725,
+      "err": 0.00296,
+      "lo": 0.00301,
+      "hi": 0.0029
+    },
+    "rho_star_cgs": {
+      "med": 3.04,
+      "err": 0.56,
+      "lo": 0.65,
+      "hi": 0.48
+    },
+    "rho_tic_cgs": 2.93,
+    "rho_tic_err": 0.82,
+    "insol_earth": {
+      "med": 205.0,
+      "err": 37.0,
+      "lo": 30.0,
+      "hi": 43.0
+    },
+    "teq_ab0_k": {
+      "med": 1053.0,
+      "err": 46.0,
+      "lo": 41.0,
+      "hi": 51.0
+    },
+    "qlp_scales": {
+      "Cycle 1 (30m)": {
+        "med": 0.99,
+        "err": 0.14,
+        "lo": 0.14,
+        "hi": 0.15
+      },
+      "Cycle 3 (10m)": {
+        "med": 0.91,
+        "err": 0.15,
+        "lo": 0.14,
+        "hi": 0.15
+      },
+      "Cycle 5 (3.3m)": {
+        "med": 0.7,
+        "err": 0.14,
+        "lo": 0.13,
+        "hi": 0.14
+      }
+    },
+    "free_density": {
+      "rho_med": 2.77,
+      "rho_lo": 1.36,
+      "rho_hi": 0.72,
+      "delta_chi2": 0.06,
+      "chi2_tic": 28740.758,
+      "chi2_free": 28740.7,
+      "b_best_tic": 0.281,
+      "f0_best_tic": -2.0056901138001786e-05,
+      "siblings": {
+        "TOI-6621.01": {
+          "rho_med": 2.49,
+          "rho_lo": 1.5,
+          "rho_hi": 0.98
+        }
+      }
+    },
+    "upcoming_transits": [
+      {
+        "epoch_k": 330,
+        "site": "CTIO",
+        "bjd_tdb": 2461410.7852,
+        "ltt_min": 0.13,
+        "utc_mid": "2027-01-05 06:49",
+        "utc_window": "05:57\u201307:41 UT",
+        "unc_min": 3.02,
+        "min_alt_deg": 33.3,
+        "max_sun_deg": -13.1,
+        "darkness": "Naut",
+        "baseline_hr": 1.0
+      },
+      {
+        "epoch_k": 331,
+        "site": "CTIO",
+        "bjd_tdb": 2461412.77127,
+        "ltt_min": 0.13,
+        "utc_mid": "2027-01-07 06:29",
+        "utc_window": "05:37\u201307:21 UT",
+        "unc_min": 3.03,
+        "min_alt_deg": 34.5,
+        "max_sun_deg": -16.8,
+        "darkness": "Naut",
+        "baseline_hr": 1.0
+      },
+      {
+        "epoch_k": 332,
+        "site": "CTIO",
+        "bjd_tdb": 2461414.75735,
+        "ltt_min": 0.12,
+        "utc_mid": "2027-01-09 06:09",
+        "utc_window": "05:17\u201307:01 UT",
+        "unc_min": 3.03,
+        "min_alt_deg": 35.8,
+        "max_sun_deg": -20.4,
+        "darkness": "Astro",
+        "baseline_hr": 1.0
+      },
+      {
+        "epoch_k": 333,
+        "site": "CTIO",
+        "bjd_tdb": 2461416.74343,
+        "ltt_min": 0.12,
+        "utc_mid": "2027-01-11 05:49",
+        "utc_window": "04:57\u201306:41 UT",
+        "unc_min": 3.03,
+        "min_alt_deg": 37.0,
+        "max_sun_deg": -23.8,
+        "darkness": "Astro",
+        "baseline_hr": 1.0
+      },
+      {
+        "epoch_k": 334,
+        "site": "CTIO",
+        "bjd_tdb": 2461418.7295,
+        "ltt_min": 0.11,
+        "utc_mid": "2027-01-13 05:29",
+        "utc_window": "04:37\u201306:21 UT",
+        "unc_min": 3.04,
+        "min_alt_deg": 38.3,
+        "max_sun_deg": -27.1,
+        "darkness": "Astro",
+        "baseline_hr": 1.0
+      },
+      {
+        "epoch_k": 335,
+        "site": "CTIO",
+        "bjd_tdb": 2461420.71558,
+        "ltt_min": 0.11,
+        "utc_mid": "2027-01-15 05:09",
+        "utc_window": "04:17\u201306:01 UT",
+        "unc_min": 3.04,
+        "min_alt_deg": 39.5,
+        "max_sun_deg": -30.1,
+        "darkness": "Astro",
+        "baseline_hr": 1.0
+      },
+      {
+        "epoch_k": 336,
+        "site": "CTIO",
+        "bjd_tdb": 2461422.70165,
+        "ltt_min": 0.11,
+        "utc_mid": "2027-01-17 04:49",
+        "utc_window": "03:57\u201305:41 UT",
+        "unc_min": 3.04,
+        "min_alt_deg": 40.8,
+        "max_sun_deg": -31.9,
+        "darkness": "Astro",
+        "baseline_hr": 1.0
+      },
+      {
+        "epoch_k": 337,
+        "site": "CTIO",
+        "bjd_tdb": 2461424.68773,
+        "ltt_min": 0.1,
+        "utc_mid": "2027-01-19 04:29",
+        "utc_window": "03:37\u201305:21 UT",
+        "unc_min": 3.05,
+        "min_alt_deg": 42.0,
+        "max_sun_deg": -29.7,
+        "darkness": "Astro",
+        "baseline_hr": 1.0
+      }
+    ]
+  }
+}

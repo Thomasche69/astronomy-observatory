@@ -1,0 +1,124 @@
+{
+  "n_hosts_audited": 45,
+  "total_flares_detected": 643,
+  "tier_breakdown": {
+    "LOW_ACTIVITY": 22,
+    "QUIET_BENIGN": 15,
+    "ACTIVE_MODERATE": 6,
+    "EXTREME_STRIPPING": 2
+  },
+  "most_active_hosts": [
+    {
+      "hostname": "GJ 896 A",
+      "tic_id": 247985094,
+      "n_flares": 126,
+      "flare_rate_per_day": 2.6899,
+      "max_log10_eb_erg": 33.99,
+      "space_weather_tier": "EXTREME_STRIPPING",
+      "phase_rayleigh_p": 0.0001132
+    },
+    {
+      "hostname": "Proxima Cen",
+      "tic_id": 388857263,
+      "n_flares": 235,
+      "flare_rate_per_day": 1.2398,
+      "max_log10_eb_erg": 32.3,
+      "space_weather_tier": "EXTREME_STRIPPING",
+      "phase_rayleigh_p": 0.04931
+    },
+    {
+      "hostname": "YZ Cet",
+      "tic_id": 439403362,
+      "n_flares": 106,
+      "flare_rate_per_day": 0.9189,
+      "max_log10_eb_erg": 32.81,
+      "space_weather_tier": "ACTIVE_MODERATE",
+      "phase_rayleigh_p": 0.205
+    },
+    {
+      "hostname": "GJ 4274",
+      "tic_id": 12652442,
+      "n_flares": 27,
+      "flare_rate_per_day": 0.4867,
+      "max_log10_eb_erg": 33.33,
+      "space_weather_tier": "ACTIVE_MODERATE",
+      "phase_rayleigh_p": 0.004853
+    },
+    {
+      "hostname": "LTT 1445 A",
+      "tic_id": 98796344,
+      "n_flares": 29,
+      "flare_rate_per_day": 0.3762,
+      "max_log10_eb_erg": 32.58,
+      "space_weather_tier": "ACTIVE_MODERATE",
+      "phase_rayleigh_p": 0.5957
+    },
+    {
+      "hostname": "GJ 9066",
+      "tic_id": 404715018,
+      "n_flares": 13,
+      "flare_rate_per_day": 0.3052,
+      "max_log10_eb_erg": 32.3,
+      "space_weather_tier": "ACTIVE_MODERATE",
+      "phase_rayleigh_p": 1.283e-06
+    }
+  ],
+  "quietest_hosts": [
+    {
+      "hostname": "Barnard's star",
+      "tic_id": 325554331,
+      "dist_pc": 1.83,
+      "monitored_days": 16.1,
+      "pl_insol_searth": 6.76
+    },
+    {
+      "hostname": "Ross 128",
+      "tic_id": 325275315,
+      "dist_pc": 3.37,
+      "monitored_days": 23.5,
+      "pl_insol_searth": 1.38
+    },
+    {
+      "hostname": "GJ 15 A",
+      "tic_id": 440109725,
+      "dist_pc": 3.56,
+      "monitored_days": 66.2,
+      "pl_insol_searth": 4.27
+    },
+    {
+      "hostname": "Wolf 1061",
+      "tic_id": 413948621,
+      "dist_pc": 4.31,
+      "monitored_days": 17.7,
+      "pl_insol_searth": 1.3
+    },
+    {
+      "hostname": "GJ 876",
+      "tic_id": 188580272,
+      "dist_pc": 4.68,
+      "monitored_days": 100.7,
+      "pl_insol_searth": 0.74
+    },
+    {
+      "hostname": "GJ 682",
+      "tic_id": 16909043,
+      "dist_pc": 5.01,
+      "monitored_days": 68.1,
+      "pl_insol_searth": 0.31
+    },
+    {
+      "hostname": "GJ 411",
+      "tic_id": 166646191,
+      "dist_pc": 5.68,
+      "monitored_days": 43.5,
+      "pl_insol_searth": 3.13
+    },
+    {
+      "hostname": "HN Lib",
+      "tic_id": 294401924,
+      "dist_pc": 6.24,
+      "monitored_days": 16.3,
+      "pl_insol_searth": 0.5
+    }
+  ]
+}

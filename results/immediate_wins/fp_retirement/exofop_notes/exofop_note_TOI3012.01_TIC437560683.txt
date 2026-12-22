@@ -1,0 +1,15 @@
+Automated Forensic TESS SPOC Vetting Note — TOI-3012.01 (TIC 437560683)
+=====================================================================
+Recommended Disposition: RETIRE_EB_SEC
+Ephemeris Tested: P = 3.092030 d, T0 = 2459991.45972 BJD, Tmag = 13.76
+Sectors Analyzed: 4 SPOC 2-min LC sectors; 2 TPF sectors
+
+Key Evidence:
+  - Primary transit depth : 49238.9 ppm (SNR = 97.4 sigma)
+  - Odd vs Even depth     : 49606.9 vs 48860.8 ppm (mismatch = 0.74 sigma)
+  - Max Secondary Eclipse : 4196.5 ppm (SNR = 8.15 sigma at phase 0.482)
+  - WCS Difference Offset : 2.8" (peak pixel SNR = 28.2 sigma)
+  - Aperture Depth Ratio  : Tight 2x2 Core = 15603.5 ppm vs Peak Pixel = 22647.1 ppm (ratio = 1.45x)
+  - Matched Gaia Neighbor : Gaia DR3 5310465759993629696 at 4.52" (dG = 5.18, max blended depth = 8368.0 ppm)
+
+Summary: SECONDARY_ECLIPSE=4197ppm(8.2σ)

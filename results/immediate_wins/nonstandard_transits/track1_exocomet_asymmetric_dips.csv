@@ -1,0 +1,5 @@
+tic_id,star,sector,note,btjd,bjd,depth_ppm,tau_in_hr,tau_out_hr,asym_ratio,snr,delta_chi2_asym
+270577175,Beta Pictoris,6,Zieba+2019 Benchmark Exocomet #1 (S06),1486.3969,2458486.3969,1811.6,6.69,7.63,1.14,131.0,149.8
+270577175,Beta Pictoris,33,Cycle 3 Exocomet Candidate (S33),2221.2043,2459221.2043,570.2,2.31,19.39,8.39,44.5,324.3
+270577175,Beta Pictoris,95,NEW 2025 Cycle 7 Dip Candidate (S95),3883.0393,2460883.0393,635.0,7.75,13.54,1.75,27.2,2.3
+270577175,Beta Pictoris,4,Cycle 1 Dip Candidate (S04),1413.248,2458413.248,332.2,9.93,1.12,0.11,23.4,43.7

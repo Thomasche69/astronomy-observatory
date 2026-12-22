@@ -1,0 +1,115 @@
+{
+  "n_analyzed": 47,
+  "n_decay_or_quad_dbic_ge_6": 5,
+  "n_drift_ge_10min_2027": 12,
+  "n_drift_ge_5min_2027": 20,
+  "n_ttv_excess_chi2_ge_2": 2,
+  "top_quad": [
+    {
+      "pl_name": "TOI-270 c",
+      "tic_id": 259377017,
+      "dp_dt_ms_yr": -2117.95,
+      "dp_dt_err_ms_yr": 223.75,
+      "delta_bic_quad": 86.1,
+      "baseline_yr": 7.27
+    },
+    {
+      "pl_name": "KELT-1 b",
+      "tic_id": 432549364,
+      "dp_dt_ms_yr": 223.74,
+      "dp_dt_err_ms_yr": 37.11,
+      "delta_bic_quad": 32.4,
+      "baseline_yr": 5.05
+    },
+    {
+      "pl_name": "HAT-P-11 b",
+      "tic_id": 28230919,
+      "dp_dt_ms_yr": 2892.66,
+      "dp_dt_err_ms_yr": 540.44,
+      "delta_bic_quad": 24.76,
+      "baseline_yr": 3.18
+    },
+    {
+      "pl_name": "WASP-46 b",
+      "tic_id": 231663901,
+      "dp_dt_ms_yr": 62.01,
+      "dp_dt_err_ms_yr": 14.37,
+      "delta_bic_quad": 13.68,
+      "baseline_yr": 7.95
+    },
+    {
+      "pl_name": "HAT-P-2 b",
+      "tic_id": 39903405,
+      "dp_dt_ms_yr": 563.55,
+      "dp_dt_err_ms_yr": 185.95,
+      "delta_bic_quad": 6.05,
+      "baseline_yr": 4.16
+    }
+  ],
+  "top_drift": [
+    {
+      "pl_name": "HAT-P-11 b",
+      "tic_id": 28230919,
+      "drift_2027_min": -343.78,
+      "err_2027_new_min": 1.22,
+      "p_new_d": 4.887892218552628,
+      "t0_new_bjd": 2460324.6262780013
+    },
+    {
+      "pl_name": "TOI-1130 b",
+      "tic_id": 254113311,
+      "drift_2027_min": 334.42,
+      "err_2027_new_min": 19.73,
+      "p_new_d": 4.07458415213049,
+      "t0_new_bjd": 2460863.306855565
+    },
+    {
+      "pl_name": "KELT-1 b",
+      "tic_id": 432549364,
+      "drift_2027_min": -117.41,
+      "err_2027_new_min": 0.77,
+      "p_new_d": 1.217501956633397,
+      "t0_new_bjd": 2459873.453748664
+    },
+    {
+      "pl_name": "TOI-1266 b",
+      "tic_id": 467179528,
+      "drift_2027_min": 72.58,
+      "err_2027_new_min": 6.39,
+      "p_new_d": 10.894650969981447,
+      "t0_new_bjd": 2459431.853313318
+    },
+    {
+      "pl_name": "WASP-46 b",
+      "tic_id": 231663901,
+      "drift_2027_min": 25.9,
+      "err_2027_new_min": 0.21,
+      "p_new_d": 1.4303699438446138,
+      "t0_new_bjd": 2460893.5273590186
+    },
+    {
+      "pl_name": "TOI-663 c",
+      "tic_id": 54962195,
+      "drift_2027_min": 25.64,
+      "err_2027_new_min": 4.63,
+      "p_new_d": 4.695566524174544,
+      "t0_new_bjd": 2460008.430237397
+    },
+    {
+      "pl_name": "HAT-P-2 b",
+      "tic_id": 39903405,
+      "drift_2027_min": -24.87,
+      "err_2027_new_min": 0.69,
+      "p_new_d": 5.633486137139603,
+      "t0_new_bjd": 2459716.7564653945
+    },
+    {
+      "pl_name": "TOI-270 d",
+      "tic_id": 259377017,
+      "drift_2027_min": 19.18,
+      "err_2027_new_min": 6.69,
+      "p_new_d": 11.38202942116313,
+      "t0_new_bjd": 2460950.609463267
+    }
+  ]
+}
