@@ -1,6 +1,6 @@
 # Local raw data & archive caches (~22+ GB — never commit)
-data/
-cache/
+/data/
+/cache/
 results/nasa_validation/tpf_cache/
 
 # Scientific & ML binary artifacts
@@ -30,6 +30,7 @@ results/**/*.png
 # Web showcase dependencies & build output
 web/node_modules/
 web/dist/
+web/.vite/
 
 # Python & OS clutter
 __pycache__/
