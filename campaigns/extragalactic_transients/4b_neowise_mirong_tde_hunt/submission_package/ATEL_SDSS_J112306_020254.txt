@@ -1,0 +1,69 @@
+==============================================================================
+THE ASTRONOMER'S TELEGRAM — SUBMISSION DRAFT (READY TO POST)
+==============================================================================
+Title: Discovery of an Optically and Radio-Silent 2023 Nuclear Mid-IR Dust Echo
+       (14.4-sigma Pixel Diff) in the Quiescent Merging Post-Starburst (E+A)
+       Galaxy SDSS J112306.14+020254.8: A Candidate Obscured TDE
+
+Authors: Thomas L. Chen (Independent Archival Astrophysics Observatory)
+Subjects: Infrared, Optical, Radio, Tidal Disruption Events, Transients
+==============================================================================
+
+During a blind 10.5-year (2014-2024) NASA NEOWISE-R infrared-first nuclear
+outburst survey of 800 quiescent SDSS DR17 post-starburst (E+A) galaxies
+(757 analyzed; 7,949 effective galaxy-years; which independently blindly
+recovered the canonical E+A TDE 2018hyz at 8.46-sigma), we discovered a
+previously unreported, coherent May-Dec 2023 nuclear mid-infrared outburst
+in the merging E+A galaxy SDSS J112306.14+020254.8 (RA = 11:23:06.14,
+Dec = +02:02:54.8 J2000; z = 0.13783, d_L = 650.3 Mpc).
+
+1. Textbook Quiescent Merging E+A Host (SDSS DR17 & DESI Legacy DR10):
+DESI Legacy DR10 imaging reveals a tidally disturbed spiral host with a
+companion galaxy ~10" SE. Archival SDSS DR17 spectroscopy (Plate 511,
+MJD 52636, Fiber 109; S/N = 24.3) displays strong A-star Balmer absorption
+(Lick Hdelta_A = +6.54 A; measured EW(Hdelta) = +6.59 A, EW(Hbeta) = +6.00 A)
+with completely absent [O III] 5007 (EW = +0.22 A) and Halpha in pure
+absorption (EW = +2.69 A), excluding any pre-existing optical AGN. The stellar
+velocity dispersion sigma_* = 147.9 km/s implies log10(M_BH/M_sun) = 7.58,
+within the tidal disruption regime.
+
+2. May-Dec 2023 Mid-IR Outburst & 14.4-sigma Direct NASA Pixel Diff Proof:
+Following 9.5 years of flat pre-flare NEOWISE-R stability (2014-2022:
+W1 = 14.089 +/- 0.014, W2 = 13.763 +/- 0.018, W1-W2 = +0.250), the nucleus
+brightened simultaneously in both bands at MJD 60083.7 (2023 May 19) across
+12 unflagged single exposures (cc_flags=0000, ph_qual=AA/AB, offsets 0.07"-0.47")
+to W1 = 13.964, W2 = 13.548 (W1-W2 = +0.416; 5.57-sigma catalog dual-band),
+remained elevated 208 days later at MJD 60292.0 (2023 Dec 04; 11 clean frames),
+and returned to its quiescent floor by MJD 60450.9 (2024 May 11). Blackbody
+fitting of host-subtracted excess fluxes yields T_dust = 949 K, R_dust = 0.038 pc,
+L_dust = 7.8e42 erg/s, and radiated mid-IR energy E_IR = 1.2e50 erg.
+
+Direct WCS-registered NASA NEOWISE-R Level-1b pixel difference imaging
+(May 2023 minus 2018-2022 pre-flare reference) confirms a +7.51-sigma W2
+residual (Delta W2 = 0.351 mag, nuclear centroid 1.19") and a +12.29-sigma W1
+residual (Delta W1 = 0.202 mag, nuclear centroid 0.91"; 14.4-sigma combined)
+dead-center on the E+A nucleus, while the 10" SE companion subtracts cleanly
+to noise (+0.61-sigma W1, +1.63-sigma W2). The Dec 2023 decay epoch remains
+detected at +6.38-sigma in W1 pixel differencing, and the May 2024 post-flare
+null control returns cleanly to zero (-0.80-sigma W2, +1.13-sigma W1).
+
+3. Optical Silence (602 ZTF DR Epochs), 4-Epoch VLASS Limits & Novelty:
+Direct IRSA ZTF DR photometry (602 epochs across 2018-2025, including dense
+2022-2023 monitoring across MJD 59872-60105 directly preceding and overlapping
+the May 2023 IR peak) reveals complete optical silence (2022-23 median g=18.01,
+r=17.38 vs 2018-22 g=18.04-18.06, r=17.37; zero ALeRCE alerts), pointing to
+either an optically dust-obscured TDE or an optical peak concealed inside the
+Aug-Oct 2022 solar conjunction window (~7-9 months before the IR echo).
+Four-epoch CADC VLASS 3 GHz cutouts spanning 2018-2025 (including post-flare
+VLASS 4.1 on 2025-11-10 at +2.5 yr post-IR peak) yield strict radio non-detections
+(3-sigma nuclear limits <0.47, <0.62, <0.38, and <0.48 mJy/bm; VLASS 4.1 5"
+integrated flux +0.04 +/- 0.60 mJy, constraining nu*L_nu(3 GHz) < 7.3e38 erg/s).
+No counterparts exist in FIRST, NVSS, eRASS1, 4XMM-DR13, 2SXPS, 2RXS,
+Milliquas v8, Jiang+21 MirONG, Masterson+24 WTP, or live IAU TNS.
+
+Deep late-time radio monitoring (VLA / MeerKAT, motivated by delayed outflows
+in E+A TDEs such as TDE 2018hyz) and optical/NIR spectroscopy (to search for
+transient extreme coronal or Balmer emission lines) are encouraged. Full
+analysis, pixel-diff stamps, SDSS DR17 spectrum, and machine-readable tables
+are archived at https://doi.org/10.5281/zenodo.25516086.
+==============================================================================

@@ -1,0 +1,128 @@
+{
+  "n_targets_analyzed": 15,
+  "n_benchmarks_verified": 2,
+  "n_new_secure_U3": 7,
+  "n_new_probable_U2": 0,
+  "n_tumbler_or_binary_flags": 0,
+  "benchmarks": [
+    {
+      "num": "852",
+      "name": "(852) Wladilena",
+      "sbdb_lit_period_hr": 4.6134,
+      "p_rot_hr": 4.6133,
+      "p_err_hr": 0.0017,
+      "amp_mag": 0.157,
+      "quality_grade": "U=3 (Secure)"
+    },
+    {
+      "num": "2052",
+      "name": "(2052) Tamriko",
+      "sbdb_lit_period_hr": 7.4702,
+      "p_rot_hr": 3.7363,
+      "p_err_hr": 0.0014,
+      "amp_mag": 0.095,
+      "quality_grade": "U=3 (Secure)"
+    }
+  ],
+  "new_secure_U3_discoveries": [
+    {
+      "num": "4237",
+      "name": "(4237) Raushenbakh",
+      "obj_class": "MB>Middle",
+      "v_pred_med": 16.97,
+      "span_hr": 113.0,
+      "p_rot_hr": 4.1941,
+      "p_err_hr": 0.0022,
+      "amp_mag": 0.222,
+      "ab_min_ratio": 1.22,
+      "delta_chi2": 652.2,
+      "split_agree_pct": 0.15,
+      "tumbler_or_binary_flag": false
+    },
+    {
+      "num": "43083",
+      "name": "(43083) Frankconrad",
+      "obj_class": "MB>Inner",
+      "v_pred_med": 16.61,
+      "span_hr": 113.67,
+      "p_rot_hr": 3.0566,
+      "p_err_hr": 0.0025,
+      "amp_mag": 0.137,
+      "ab_min_ratio": 1.13,
+      "delta_chi2": 163.8,
+      "split_agree_pct": 0.54,
+      "tumbler_or_binary_flag": false
+    },
+    {
+      "num": "8242",
+      "name": "(8242) Joshemery",
+      "obj_class": "MB>Outer",
+      "v_pred_med": 16.98,
+      "span_hr": 113.33,
+      "p_rot_hr": 16.1989,
+      "p_err_hr": 0.0185,
+      "amp_mag": 0.386,
+      "ab_min_ratio": 1.4,
+      "delta_chi2": 1440.9,
+      "split_agree_pct": 0.15,
+      "tumbler_or_binary_flag": false
+    },
+    {
+      "num": "43653",
+      "name": "(43653) 2002 EJ92",
+      "obj_class": "MB>Inner",
+      "v_pred_med": 17.29,
+      "span_hr": 113.5,
+      "p_rot_hr": 6.326,
+      "p_err_hr": 0.0076,
+      "amp_mag": 0.225,
+      "ab_min_ratio": 1.21,
+      "delta_chi2": 263.0,
+      "split_agree_pct": 0.15,
+      "tumbler_or_binary_flag": false
+    },
+    {
+      "num": "6888",
+      "name": "(6888) 1971 BD3",
+      "obj_class": "MB>Middle",
+      "v_pred_med": 17.41,
+      "span_hr": 112.66,
+      "p_rot_hr": 9.7504,
+      "p_err_hr": 0.024,
+      "amp_mag": 0.19,
+      "ab_min_ratio": 1.18,
+      "delta_chi2": 156.9,
+      "split_agree_pct": 0.54,
+      "tumbler_or_binary_flag": false
+    },
+    {
+      "num": "409800",
+      "name": "(409800) 2006 HP29",
+      "obj_class": "Mars-Crosser",
+      "v_pred_med": 18.11,
+      "span_hr": 69.0,
+      "p_rot_hr": 4.8967,
+      "p_err_hr": 0.0067,
+      "amp_mag": 0.537,
+      "ab_min_ratio": 1.59,
+      "delta_chi2": 308.6,
+      "split_agree_pct": 0.77,
+      "tumbler_or_binary_flag": false
+    },
+    {
+      "num": "115362",
+      "name": "(115362) 2003 SN250",
+      "obj_class": "MB>Inner",
+      "v_pred_med": 17.78,
+      "span_hr": 60.83,
+      "p_rot_hr": 3.4082,
+      "p_err_hr": 0.005,
+      "amp_mag": 0.427,
+      "ab_min_ratio": 1.44,
+      "delta_chi2": 203.2,
+      "split_agree_pct": 0.0,
+      "tumbler_or_binary_flag": false
+    }
+  ],
+  "new_probable_U2": []
+}

@@ -1,0 +1,123 @@
+{
+  "target_name": "SDSS J112306.14+020254.8",
+  "ra": 170.7756,
+  "dec": 2.048548,
+  "z_spec": 0.13782767951488495,
+  "vel_disp_kms": 147.94911193847656,
+  "sdss_spec_plate_mjd_fiber": [
+    511,
+    52636,
+    109
+  ],
+  "sdss_line_ew_approx_A": {
+    "hdelta_abs": 6.59,
+    "hbeta_abs": 6.0,
+    "oiii5007": 0.22,
+    "halpha": 2.69
+  },
+  "neowise_pixel_diff_metrics": {
+    "w1": {
+      "peak": {
+        "flux_ref_dn": 1036.79,
+        "flux_diff_dn": 212.19,
+        "flux_err_dn": 17.26,
+        "snr_pixel": 12.29,
+        "delta_mag_pixel": 0.202,
+        "centroid_dra_arcsec": 0.86,
+        "centroid_ddec_arcsec": -0.3,
+        "centroid_sep_arcsec": 0.91,
+        "companion_se_snr": 0.61
+      },
+      "decay": {
+        "flux_ref_dn": 1036.79,
+        "flux_diff_dn": 99.61,
+        "flux_err_dn": 15.6,
+        "snr_pixel": 6.38,
+        "delta_mag_pixel": 0.1,
+        "centroid_dra_arcsec": -1.44,
+        "centroid_ddec_arcsec": 1.41,
+        "centroid_sep_arcsec": 2.01,
+        "companion_se_snr": 0.82
+      },
+      "null": {
+        "flux_ref_dn": 1036.79,
+        "flux_diff_dn": 18.67,
+        "flux_err_dn": 16.55,
+        "snr_pixel": 1.13,
+        "delta_mag_pixel": 0.019,
+        "centroid_dra_arcsec": null,
+        "centroid_ddec_arcsec": null,
+        "centroid_sep_arcsec": null,
+        "companion_se_snr": 2.03
+      }
+    },
+    "w2": {
+      "peak": {
+        "flux_ref_dn": 1149.61,
+        "flux_diff_dn": 438.64,
+        "flux_err_dn": 58.42,
+        "snr_pixel": 7.51,
+        "delta_mag_pixel": 0.351,
+        "centroid_dra_arcsec": -0.42,
+        "centroid_ddec_arcsec": 1.11,
+        "centroid_sep_arcsec": 1.19,
+        "companion_se_snr": 1.63
+      },
+      "decay": {
+        "flux_ref_dn": 1149.61,
+        "flux_diff_dn": 117.05,
+        "flux_err_dn": 65.5,
+        "snr_pixel": 1.79,
+        "delta_mag_pixel": 0.105,
+        "centroid_dra_arcsec": null,
+        "centroid_ddec_arcsec": null,
+        "centroid_sep_arcsec": null,
+        "companion_se_snr": 1.06
+      },
+      "null": {
+        "flux_ref_dn": 1149.61,
+        "flux_diff_dn": -51.21,
+        "flux_err_dn": 63.7,
+        "snr_pixel": -0.8,
+        "delta_mag_pixel": -0.049,
+        "centroid_dra_arcsec": null,
+        "centroid_ddec_arcsec": null,
+        "centroid_sep_arcsec": null,
+        "companion_se_snr": 0.92
+      }
+    }
+  },
+  "ztf_dr_seasonal_coverage": [
+    {
+      "season": "2021-22",
+      "mjd_start": 59509.5,
+      "mjd_end": 59742.2,
+      "n_g": 24,
+      "med_g": 18.065,
+      "n_r": 56,
+      "med_r": 17.383
+    },
+    {
+      "season": "2022-23 (pre-IR-peak)",
+      "mjd_start": 59872.5,
+      "mjd_end": 60105.2,
+      "n_g": 29,
+      "med_g": 18.013,
+      "n_r": 51,
+      "med_r": 17.378
+    },
+    {
+      "season": "2023-24 (decay)",
+      "mjd_start": 60241.5,
+      "mjd_end": 60458.2,
+      "n_g": 27,
+      "med_g": 18.042,
+      "n_r": 19,
+      "med_r": 17.312
+    }
+  ],
+  "plots": [
+    "neowise_pixel_difference_imaging.png",
+    "sdss_dr17_ea_host_spectrum.png"
+  ]
+}

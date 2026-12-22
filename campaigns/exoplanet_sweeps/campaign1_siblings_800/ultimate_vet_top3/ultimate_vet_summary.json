@@ -388,7 +388,7 @@
         "mes": 7.55
       }
     ],
-    "png": "/Users/xiaomeiwang/Desktop/Astronomy/results/campaign1_siblings_800/ultimate_vet_top3/ULTIMATE_VET_TIC_72668830_TOI-4296.png"
+    "png": "results/campaign1_siblings_800/ultimate_vet_top3/ULTIMATE_VET_TIC_72668830_TOI-4296.png"
   },
   "306990399": {
     "name": "TOI-5034",
@@ -688,7 +688,7 @@
         "mes": 7.88
       }
     ],
-    "png": "/Users/xiaomeiwang/Desktop/Astronomy/results/campaign1_siblings_800/ultimate_vet_top3/ULTIMATE_VET_TIC_306990399_TOI-5034.png"
+    "png": "results/campaign1_siblings_800/ultimate_vet_top3/ULTIMATE_VET_TIC_306990399_TOI-5034.png"
   },
   "374908396": {
     "name": "TOI-6621",
@@ -977,6 +977,6 @@
       }
     ],
     "mast_dvs": [],
-    "png": "/Users/xiaomeiwang/Desktop/Astronomy/results/campaign1_siblings_800/ultimate_vet_top3/ULTIMATE_VET_TIC_374908396_TOI-6621.png"
+    "png": "results/campaign1_siblings_800/ultimate_vet_top3/ULTIMATE_VET_TIC_374908396_TOI-6621.png"
   }
 }

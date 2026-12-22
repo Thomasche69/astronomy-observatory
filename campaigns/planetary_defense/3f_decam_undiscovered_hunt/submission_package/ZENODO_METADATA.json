@@ -1,0 +1,34 @@
+{
+  "title": "Blind GPU Shift-and-Stack Discovery, Multi-Night Newtonian Linkage, and 14-Day Multiband Orbit Determination of 19 Uncatalogued Asteroids with CTIO-4m/DECam",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-22",
+  "creators": [
+    {
+      "name": "Chen, Thomas L.",
+      "affiliation": "Independent Archival Astrophysics Observatory",
+      "orcid": "0009-0003-6797-0618"
+    }
+  ],
+  "description": "We report the blind GPU-accelerated difference-imaging shift-and-stack discovery and multi-night Newtonian orbit verification of 19 previously uncatalogued sub-kilometer Main-Belt asteroids (VR = 22.70–25.50 mag; estimated diameters D ~ 90–890 m) in public October 2025 CTIO Blanco 4.0-m / Dark Energy Camera (DECam; MPC code W84; NOIRLab Proposal 2025B-213846) exposures. Calibrated blindly to 0.01\"–0.08\" (10–80 mas) against five known JPL Horizons benchmarks on Night 1 (and 0.016\" 2-body fit RMS on linked benchmark 2021 RM110), independent searches across two nights (46.5 hr baseline) link 19 bound topocentric ICRF 2-body Newtonian orbits (0.021\"–0.168\" RMS; unphysical hyperbolic candidate D25U38 rejected) that cleanly trace the Main-Belt Kirkwood resonance gaps (3:1, 5:2, 2:1). Forward propagation by 12 days to 2025 October 26 UT (g, r, i bands) independently recovers flagship outer-belt discovery D25U27 on CCD N1 across all three filters, securing a 9-epoch, 14.10-day 6-element Keplerian orbit (a = 3.1040 AU, e = 0.1435, i = 1.359 deg, P = 5.47 yr, RMS = 0.139\") and Pan-STARRS-calibrated colors (g-r = +0.40 +/- 0.13, r-i = -0.29 +/- 0.17) identifying a primitive carbonaceous C/B-type Themis-family body (D ~ 450 m). All 19 discoveries passed multi-night novelty checks against >17,500 NASA/JPL sb_ident records, >1,450 exact Horizons W84@399 ephemerides, and IMCCE SkyBoT. Includes the full manuscript PDF, LaTeX source, 117 Gaia DR3 astrometry records in official ADES v2017 PSV and MPC 80-column formats, and the machine-readable orbital catalog.",
+  "keywords": [
+    "Asteroids",
+    "Main-Belt Asteroids",
+    "Shift-and-Stack",
+    "Synthetic Tracking",
+    "DECam",
+    "Orbit Determination",
+    "Planetary Defense",
+    "Minor Planet Center",
+    "Astrophysics - Earth and Planetary Astrophysics"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "files_to_upload": [
+    "decam_19_undiscovered_asteroids.pdf",
+    "decam_19_undiscovered_asteroids.tex",
+    "linked_multinight_19_discoveries.csv",
+    "ades_19_multinight_discoveries.psv",
+    "mpc80_19_multinight_discoveries.txt"
+  ]
+}

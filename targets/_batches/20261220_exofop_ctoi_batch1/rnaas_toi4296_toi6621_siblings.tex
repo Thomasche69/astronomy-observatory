@@ -1,0 +1,108 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.70in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\usepackage[scaled=0.92]{helvet}
+\usepackage{courier}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{caption}
+\setlength{\emergencystretch}{2.5em}
+
+\definecolor{navy}{HTML}{1B365D}
+\definecolor{slate}{HTML}{334E68}
+\definecolor{accent}{HTML}{0B6E99}
+\definecolor{rulegray}{HTML}{D9E2EC}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=navy,
+  citecolor=accent,
+  urlcolor=accent,
+  pdftitle={Two Uncatalogued Short-Period Inner Planet Candidates in Multi-Planet TESS Systems TOI-4296 and TOI-6621},
+  pdfauthor={Thomas L. Chen}
+}
+
+\titleformat{\section}{\normalsize\sffamily\bfseries\color{navy}}{\thesection.}{0.5em}{}[\color{rulegray}\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\captionsetup{font=small,labelfont={bf,sf,color=navy},margin=0.10cm}
+
+\begin{document}
+\thispagestyle{plain}
+
+\begin{center}
+  {\Large\sffamily\bfseries\color{navy} Two Uncatalogued Short-Period Inner Planet Candidates in Multi-Planet\\[3pt]
+  TESS Systems TOI-4296 (TIC~72668830) and TOI-6621 (TIC~374908396)}\\[9pt]
+  {\large\sffamily Thomas L. Chen$^{1}$ \quad{\small(\href{https://orcid.org/0009-0003-6797-0618}{\texttt{ORCID: 0009-0003-6797-0618}})}}\\[3pt]
+  {\small\sffamily $^{1}$Independent Archival Astrophysics Observatory \quad$\cdot$\quad NASA TESS SPOC, QLP \& ExoFOP-TESS}\\[2pt]
+  {\small\sffamily\color{slate} Research Note Format ($\le 1{,}500$ words, 1 table) \quad$\cdot$\quad Prepared for RNAAS \& Zenodo \quad$\cdot$\quad \today}
+\end{center}
+
+\begin{abstract}
+\noindent Automated mission transit searches occasionally miss shallow, short-period inner planets around stars already hosting deeper outer TESS Objects of Interest (TOIs). Masking known ExoFOP candidates and searching multi-year NASA TESS photometry across 676 known multi-planet hosts, we identify two uncatalogued two-day inner sibling candidates: \texttt{TIC~374908396.01} in \texttt{TOI-6621} ($P = 1.986076 \pm 0.000003$\,d, $R_p = 2.45 \pm 0.23\,R_\oplus$, independently recovered across all four TESS Cycles / 26 sectors spanning 7.3\,yr; conservative unboosted \textsc{TRICERATOPS} $\mathrm{FPP} = 0.29 \pm 0.02\%$) and \texttt{TIC~72668830.01} in \texttt{TOI-4296} ($P = 2.000545 \pm 0.000003$\,d, $R_p = 1.67 \pm 0.14\,R_\oplus$, 79 transits across 7 SPOC 2-minute sectors spanning 8\,yr; unboosted $\mathrm{FPP} = 3.56 \pm 0.23\%$). Both pass multi-layer telemetry, secondary-eclipse, WCS pixel-difference, and free-density consistency checks, and are packaged for ExoFOP-TESS CTOI submission with actionable ground- and space-based follow-up recommendations.
+\end{abstract}
+
+\section{Introduction}
+Compact multi-planet systems discovered by NASA's Transiting Exoplanet Survey Satellite (TESS; Ricker et al.\ 2015) provide key benchmarks for planet formation, atmospheric photoevaporation, and dynamical architecture. Because transit search pipelines allocate finite multi-planet search iterations per star and may stop before isolating shallow inner signals, targeted post-masking re-searches of known TOI hosts remain a productive source of missed inner worlds. Here we report the detection, five-layer archival vetting, canonical transit modeling, and statistical validation of two previously uncatalogued inner sibling candidates in \texttt{TOI-6621} (\texttt{TIC~374908396}) and \texttt{TOI-4296} (\texttt{TIC~72668830}), neither of which appears in the NASA Exoplanet Archive TOI list, ExoFOP CTOI catalog, or SPOC two-minute \texttt{*\_dvt.fits} Threshold Crossing Events as of December 2026.
+
+\section{Observations, Modeling, and Vetting Pipeline}
+We analyzed public TESS Science Processing Operations Center (SPOC) two-minute PDCSAP and SAP light curves alongside MIT Quick-Look Pipeline (QLP) Full-Frame Image (FFI) light curves where earlier mission cycles were not observed at two-minute cadence. Prior to Box Least Squares (BLS) periodogram searches, we masked in-transit windows of all known ExoFOP candidates in each system (\texttt{TOI-6621.01} at $P = 4.28078$\,d; \texttt{TOI-4296.02} at $5.09593$\,d and \texttt{TOI-4296.03} at $12.49110$\,d, with \texttt{TOI-4296.01} previously retired as a false alarm).
+
+For each candidate we fit a canonical six-parameter Mandel--Agol (2002) transit model ($P$, $T_0$, $R_p/R_\star$, $a/R_\star$, $b$, and baseline $f_0$) via Markov Chain Monte Carlo (MCMC) on candidate-masked biweight-detrended photometry, fixing Claret (2017) TESS quadratic limb-darkening coefficients to TIC~v8 stellar parameters and applying a TIC~v8 mean stellar density ($\rho_\star$) prior. To test whether the transit duration independently matches the host star, we also ran unclipped free-density MCMC (zero density prior) and multi-start profile $\Delta\chi^2$ comparisons against TIC~v8 and known sibling transits.
+
+Every candidate underwent five automated and pixel-level checks: (1) Pont et al.\ (2006) red-noise-corrected SNR and 5,000-trial circular-shift bootstrap false-alarm probability (FAP); (2) odd/even depth equality, phase-0.5 and all-phase secondary-eclipse limits, and ellipsoidal/beaming harmonic checks; (3) robust median in-transit versus out-of-transit nulls on \texttt{SAP\_BKG}, \texttt{MOM\_CENTR1/2}, \texttt{POS\_CORR1/2}, and \texttt{QUALITY} flags; (4) per-transit locally detrended Target Pixel File (TPF) difference images stacked in sky coordinates $(\Delta\mathrm{RA}, \Delta\mathrm{Dec})$ alongside aperture-size depth comparisons (tight $2\times2$ core, SPOC aperture, halo ring, and brightest neighbor pixel); and (5) \textsc{TRICERATOPS} (Giacalone et al.\ 2021) statistical validation averaged across five independent $10^6$-draw runs using all SPOC sector apertures, 100\% out-of-transit-normalized binned light curves, and archival ExoFOP high-resolution speckle contrast curves. Because the outer siblings in both systems remain unconfirmed ExoFOP Planet Candidates (PCs), we adopt a strictly conservative policy and report raw, unboosted false-positive probabilities (FPPs) as our headline values.
+
+\begin{table}[h!]
+\centering
+\caption{Canonical MCMC Transit Parameters, Vetting Metrics, and \textsc{TRICERATOPS} Validation Results}
+\label{tab:params}
+\scriptsize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Parameter} & \textbf{TOI-6621 (\texttt{TIC~374908396.01})} & \textbf{TOI-4296 (\texttt{TIC~72668830.01})} \\
+\midrule
+Host ($T$\,mag, $d$, Gaia RUWE) & $T=12.814$, $195.2$\,pc, $\mathrm{RUWE}=1.006$ & $T=10.422$, $116.0$\,pc, $\mathrm{RUWE}=1.345$ \\
+Host ($R_\star$, $M_\star$, $T_{\mathrm{eff}}$) & $0.689\pm0.058\,R_\odot$, $0.68\,M_\odot$, $4354$\,K & $0.899\pm0.056\,R_\odot$, $0.83\,M_\odot$, $4985$\,K \\
+TESS Baseline & 26 sec / 4 Cycles (7.3\,yr; 6 SPOC + 20 QLP) & 7 SPOC 2-min sec (8.0\,yr; 79 transits) \\
+Known Siblings Masked & \texttt{TOI-6621.01} ($4.28078$\,d, PC) & \texttt{TOI-4296.02} ($5.10$\,d), \texttt{.03} ($12.49$\,d) \\
+\midrule
+Orbital Period $P$ (d) & $1.986076 \pm 0.000003$ & $2.000545 \pm 0.000003$ \\
+Mid-Transit $T_0$ ($\mathrm{BJD}_{\mathrm{TDB}}$) & $2460755.38014 \pm 0.00137$ & $2460985.55178 \pm 0.00135$ \\
+Limb-Darkened Depth (ppm / mmag) & $1275.0 \pm 96.4$ / $1.385 \pm 0.105$ & $295.8 \pm 27.4$ / $0.321 \pm 0.030$ \\
+Transit Duration $T_{14}$ (hr) & $1.734 \pm 0.061$ & $1.524 \pm 0.064$ \\
+$R_p/R_\star$ / Planet Radius $R_p$ & $0.03262 \pm 0.00138$ / $2.45 \pm 0.23\,R_\oplus$ & $0.01710 \pm 0.00091$ / $1.67 \pm 0.14\,R_\oplus$ \\
+$a/R_\star$ / Impact Parameter $b$ & $8.59 \pm 0.54$ / $0.333 \pm 0.196$ & $7.01 \pm 0.51$ / $0.744 \pm 0.052$ \\
+Inclination $i$ / Semi-major Axis $a$ & $87.79 \pm 1.45^\circ$ / $0.02725$\,AU & $83.92 \pm 0.85^\circ$ / $0.02917$\,AU \\
+Insolation $S$ / $T_{\mathrm{eq}}$ ($A_B=0$) & $205 \pm 37\,S_\oplus$ / $1053 \pm 46$\,K & $525 \pm 96\,S_\oplus$ / $1332 \pm 60$\,K \\
+\midrule
+White MES / Red-Noise SNR & $12.84$ / $13.78\sigma$ ($\mathrm{FAP}<2\times10^{-4}$) & $10.95$ / $11.25\sigma$ ($\mathrm{FAP}<2\times10^{-4}$) \\
+Odd--Even / Phase-0.5 Sec.\ / Ellips. & $2.35\sigma$ / $0.81\sigma$ / $1.26\sigma$ & $1.22\sigma$ / $0.10\sigma$ / $0.64\sigma$ \\
+Free-Density $\rho_\star$ vs.\ TIC~v8 ($\mathrm{g\,cm}^{-3}$) & $2.77^{+0.72}_{-1.36}$ vs.\ $2.93$ ($\Delta\chi^2=0.06$) & $4.12^{+1.31}_{-2.41}$ vs.\ $1.61$ ($\Delta\chi^2=0.10$) \\
+WCS Diff.\ Image Centroid Offset & $3.8 \pm 2.0''$ ($+7.0\sigma$ peak on target) & $6.2 \pm 4.6''$ ($+2.6\sigma$ peak on target) \\
+High-Res.\ Speckle Curve Used & Gemini-S 8\,m Zorro (832 \& 562\,nm) & SOAR 4.1\,m HRCam (879\,nm) \\
+\textsc{TRICERATOPS} Raw FPP / NFPP & $\mathbf{0.29 \pm 0.02\%}$ / $0.17 \pm 0.00\%$ & $\mathbf{3.56 \pm 0.23\%}$ / $0.097 \pm 0.006\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Individual Candidates and Follow-Up Priorities}
+
+\paragraph{TOI-6621 (\texttt{TIC~374908396.01}):}
+Located near the southern Continuous Viewing Zone, \texttt{TOI-6621} yields a $2.45 \pm 0.23\,R_\oplus$ warm sub-Neptune on a $1.986076$\,d orbit (Table~\ref{tab:params}). Crucially, the transit is independently detected in \textit{every} TESS observing cycle across 7.3\,yr: Cycle~1 QLP (Sectors 1--13, $+5.9\sigma$), Cycle~3 QLP (Sectors 27--37, $+5.4\sigma$), Cycle~5 QLP (Sectors 61--66, $+5.4\sigma$), and Cycle~7 SPOC two-minute data (Sectors 87--90, 93, 97; $14.8\sigma$ box depth, 83 transits). Joint multi-cycle modeling locks January 2027 transit mid-times to $\pm 3.0$\,min ($1\sigma$). Free-density fitting yields $\rho_\star = 2.77^{+0.72}_{-1.36}\,\mathrm{g\,cm}^{-3}$, matching both TIC~v8 ($2.93 \pm 0.80\,\mathrm{g\,cm}^{-3}$, $\Delta\chi^2 = 0.06$) and \texttt{TOI-6621.01} ($2.49\,\mathrm{g\,cm}^{-3}$), while WCS difference imaging peaks cleanly on-target ($+7.0\sigma$, tight $2\times2$ core $+11.8\sigma$ vs.\ SPOC $+12.1\sigma$). Incorporating ExoFOP Gemini-South 8\,m Zorro speckle curves yields raw unboosted $\mathrm{FPP} = 0.29 \pm 0.02\%$ and $\mathrm{NFPP} = 0.17\%$. Nearby star \texttt{TIC~733419808} ($4.19''$ NW, $T=16.92$, requiring a $5.7\%$ eclipse depth) accounts for $0.14\%$ of NFPP; archival LCO-CTIO 1\,m notes left the $4''$--$7''$ neighbors blended. A single $\sim 4$\,hr transit observation under $<1.0''$ seeing (or 2\,m-class PSF photometry) clearing \texttt{TIC~733419808} and wider neighbors drops NFPP to $0.00\%$ and on-host FPP to $0.12\%$ with zero multiplicity boost.
+
+\paragraph{TOI-4296 (\texttt{TIC~72668830.01}):}
+Spanning seven SPOC two-minute sectors over 8\,yr (Sectors 3, 30, 97, 105--108; 79 transits), \texttt{TOI-4296} reveals a $1.67 \pm 0.14\,R_\oplus$ super-Earth at $P = 2.000545$\,d ($295.8 \pm 27.4$\,ppm, red-noise SNR $= 11.25\sigma$). Although Sector~105 exhibits an elevated apparent depth ($\sim 465$\,ppm), excluding Sector~105 completely still yields $246 \pm 25$\,ppm ($10.0\sigma$) across six remaining sectors, and only 1/102 transits falls within 2.4\,hr of a spacecraft momentum dump. Aperture photometry ($2\times2$ core $+5.1\sigma$, SPOC $+9.5\sigma$ vs.\ brightest neighbor pixel $+0.8\sigma$) rules out the $35.3''$ neighbor \texttt{TIC~72668829} responsible for the entire $0.097\%$ NFPP. Incorporating ExoFOP SOAR 4.1\,m HRCam 879\,nm speckle imaging gives raw unboosted $\mathrm{FPP} = 3.56 \pm 0.23\%$ (``Likely Planet''; a conditional $10\times$--$25\times$ multiplicity prior once either outer sibling confirms lowers FPP to $0.15\%$--$0.37\%$). Because Gaia DR3 reports borderline $\mathrm{RUWE} = 1.345$ and the $0.32$\,mmag transit is shallow for seeing-limited 1\,m ground telescopes, we recommend sub-50\,mas AO/speckle checks alongside CHEOPS, large-aperture transit photometry, or joint radial-velocity monitoring with \texttt{TOI-4296.02} and \texttt{.03}.
+
+\section{Data Availability}
+Complete two-page vetting dossiers, six-panel diagnostic plots, ExoFOP bulk CTOI upload files, and single-source canonical MCMC/\textsc{TRICERATOPS} JSON archives are released openly on Zenodo and in our public GitHub repository.
+
+\vspace{4pt}
+\noindent\textbf{References:} Claret, A.\ 2017, A\&A, 600, A30; Giacalone, S., et al.\ 2021, AJ, 161, 24; Mandel, K., \& Agol, E.\ 2002, ApJL, 580, L171; Pont, F., Zucker, S., \& Queloz, D.\ 2006, MNRAS, 373, 231; Ricker, G.~R., et al.\ 2015, JATIS, 1, 014003.
+
+\end{document}

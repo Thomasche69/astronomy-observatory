@@ -27,6 +27,10 @@ models/**/*.png
 archive/**/*.png
 results/**/*.png
 
+# Web showcase dependencies & build output
+web/node_modules/
+web/dist/
+
 # Python & OS clutter
 __pycache__/
 *.py[cod]

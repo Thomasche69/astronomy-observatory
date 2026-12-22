@@ -174,9 +174,9 @@
         "sigma": 0.0012709569150417051
       }
     ],
-    "triceratops_lc_csv": "/Users/xiaomeiwang/Desktop/Astronomy/results/nasa_validation/triceratops_lc_TIC_72668830.csv",
-    "triceratops_apertures_json": "/Users/xiaomeiwang/Desktop/Astronomy/results/nasa_validation/triceratops_apertures_TIC_72668830.json",
-    "plot_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/nasa_validation/NASA_DV_MCMC_TIC_72668830_TOI-4296.png"
+    "triceratops_lc_csv": "results/nasa_validation/triceratops_lc_TIC_72668830.csv",
+    "triceratops_apertures_json": "results/nasa_validation/triceratops_apertures_TIC_72668830.json",
+    "plot_png": "results/nasa_validation/NASA_DV_MCMC_TIC_72668830_TOI-4296.png"
   },
   "374908396": {
     "name": "TOI-6621",
@@ -317,8 +317,8 @@
         "sigma": 0.004908140783797491
       }
     ],
-    "triceratops_lc_csv": "/Users/xiaomeiwang/Desktop/Astronomy/results/nasa_validation/triceratops_lc_TIC_374908396.csv",
-    "triceratops_apertures_json": "/Users/xiaomeiwang/Desktop/Astronomy/results/nasa_validation/triceratops_apertures_TIC_374908396.json",
-    "plot_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/nasa_validation/NASA_DV_MCMC_TIC_374908396_TOI-6621.png"
+    "triceratops_lc_csv": "results/nasa_validation/triceratops_lc_TIC_374908396.csv",
+    "triceratops_apertures_json": "results/nasa_validation/triceratops_apertures_TIC_374908396.json",
+    "plot_png": "results/nasa_validation/NASA_DV_MCMC_TIC_374908396_TOI-6621.png"
   }
 }

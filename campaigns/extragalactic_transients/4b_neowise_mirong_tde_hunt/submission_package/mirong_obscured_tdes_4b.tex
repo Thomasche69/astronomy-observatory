@@ -1,0 +1,372 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=0.80in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\usepackage[scaled=0.92]{helvet}
+\usepackage{courier}
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\setlength{\emergencystretch}{2.5em}
+
+\definecolor{navy}{HTML}{1B365D}
+\definecolor{crimson}{HTML}{9B2226}
+\definecolor{slate}{HTML}{334E68}
+\definecolor{accent}{HTML}{0B6E99}
+\definecolor{softbg}{HTML}{F4F7FA}
+\definecolor{goldbg}{HTML}{FFF9EB}
+\definecolor{rulegray}{HTML}{D9E2EC}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=navy,
+  citecolor=accent,
+  urlcolor=accent,
+  pdftitle={Infrared-First Discovery of Dust-Obscured Nuclear Outbursts Across 12,044 Galaxy-Years of NEOWISE-R},
+  pdfauthor={Thomas L. Chen}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{slate} Dust-Obscured Nuclear Outbursts in NEOWISE-R (Track~4)}
+\fancyhead[R]{\small\sffamily\color{slate} Preprint --- astro-ph.HE}
+\fancyfoot[C]{\small\sffamily\color{slate} \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\titleformat{\section}{\large\sffamily\bfseries\color{navy}}{\thesection.}{0.6em}{}[\color{rulegray}\titlerule]
+\titleformat{\subsection}{\normalsize\sffamily\bfseries\color{slate}}{\thesubsection}{0.5em}{}
+\captionsetup{font=small,labelfont={bf,sf,color=navy},margin=0.15cm}
+
+\newtcolorbox{summarybox}[1][]{
+  colback=softbg,
+  colframe=navy,
+  boxrule=0.8pt,
+  arc=3pt,
+  left=10pt,right=10pt,top=8pt,bottom=8pt,
+  fonttitle=\sffamily\bfseries\color{white},
+  colbacktitle=navy,
+  title=#1
+}
+
+\newtcolorbox{flagshipbox}[1][]{
+  colback=goldbg,
+  colframe=crimson,
+  boxrule=0.9pt,
+  arc=3pt,
+  left=10pt,right=10pt,top=7pt,bottom=7pt,
+  fonttitle=\sffamily\bfseries\color{white},
+  colbacktitle=crimson,
+  title=#1
+}
+
+\begin{document}
+\thispagestyle{plain}
+
+\begin{center}
+  {\Large\sffamily\bfseries\color{navy} Infrared-First Discovery of Dust-Obscured Nuclear Outbursts Across\\[3pt]
+  12,044 Galaxy-Years of NEOWISE-R: Radio-Fading CGCG~009-041 and\\[3pt]
+  Optically Silent 2023 E+A Echo SDSS~J112306.14+020254.8}\\[9pt]
+  {\large\sffamily Thomas L. Chen$^{1}$}\\[3pt]
+  {\small\sffamily $^{1}$Independent Archival Astrophysics Observatory \quad$\cdot$\quad NASA NEOWISE-R, SDSS DR17, VLA/VLASS \& ZTF DR}\\[2pt]
+  {\small\sffamily\color{slate} Archival Discovery Preprint \quad$\cdot$\quad Zenodo Archive: \href{https://doi.org/10.5281/zenodo.25516086}{\texttt{10.5281/zenodo.25516086}} \quad$\cdot$\quad \today}
+\end{center}
+
+\vspace{2pt}
+
+\begin{summarybox}[Executive Summary \& Key Discoveries]
+We report a blind 10.5-year (2014--2024) infrared-first mid-infrared outburst survey of \textbf{1,250 nearby SDSS DR17 galaxies} (\textbf{1,147 analyzed} with full multi-year NEOWISE-R baselines: 757 quiescent post-starburst E+A galaxies and 390 bright dusty star-forming LIRGs; \textbf{12,044 effective galaxy-years}), paired with a companion ZTF+NEOWISE nuclear transient sweep. All three Stage-0 benchmarks (\texttt{TDE~2019qiz}, \texttt{TDE~2019dsg}, null control \texttt{TDE~2021ehb}) passed blindly, and the survey independently rediscovered two published nuclear eruptions (\textbf{Jiang+21 MirONG \texttt{J112916.12+513123.5}} matched to $0.01$\,mag and \textbf{\texttt{TDE~2018hyz}}) alongside \textbf{two pixel-verified flagship discoveries} unreported in the literature or IAU TNS:
+\begin{itemize}[leftmargin=1.4em,itemsep=1.5pt,topsep=3pt]
+  \item \textbf{Discovery~1 --- \texttt{CGCG~009-041} / \texttt{IRAS~10243-0017} ($z = 0.03457$, $d_L = 152.0$\,Mpc):} A sharp, symmetric \textbf{May~2017 mid-IR nuclear eruption} ($\Delta W2 = +0.43$\,mag at $9.5\sigma$ catalog / \textbf{$+79.2\sigma$ W2 and $+111.3\sigma$ W1 direct NASA pixel difference imaging}, nuclear centroid $0.26''$, $T_{\mathrm{dust}} = 773$\,K, $E_{\mathrm{IR}} = 2.8 \times 10^{50}$\,erg) in a heavily obscured ($A_V \approx 2.3$\,mag), pure BPT star-forming LIRG ($\log_{10} M_{\mathrm{BH}}/M_\odot = 6.94$). Four-epoch VLA Sky Survey (\textbf{VLASS 1.1$\to$4.1}, 2018--2025) 3\,GHz imaging reveals a co-spatial ($0.25''$) \textbf{transient radio synchrotron flare fading monotonically by $-60\%$ ($8.35\sigma$)} from $2.98 \pm 0.14$ to $1.20 \pm 0.16\,\mathrm{mJy\,bm}^{-1}$ directly back to the quiescent FIRST-extrapolated star-forming floor, while two in-tile field radio controls stay flat ($V_{1.1}/V_{4.1} = 0.91$).
+  \item \textbf{Discovery~2 --- \texttt{SDSS~J112306.14+020254.8} ($z = 0.13783$, $d_L = 650.3$\,Mpc):} A coherent \textbf{May--Dec~2023 hot-dust echo} ($T_{\mathrm{dust}} = 949$\,K, $E_{\mathrm{IR}} = 1.2 \times 10^{50}$\,erg, $R_{\mathrm{dust}} \approx 0.038$\,pc) in a merging quiescent E+A galaxy ($\mathrm{EW}(\mathrm{H}\delta) = +6.59$\,\AA, absent $[\mathrm{O\,III}]$, $\mathrm{H}\alpha$ in pure absorption, $\log_{10} M_{\mathrm{BH}}/M_\odot = 7.58$). Direct NASA L1b pixel differencing confirms a \textbf{$14.4\sigma$ nuclear residual} ($+12.29\sigma$ W1, $+7.51\sigma$ W2; SE companion ruled out to $0.6\sigma$--$1.6\sigma$; May~2024 null returns to zero), while 602 ZTF DR optical epochs (2018--2025) and 4 VLASS radio epochs (2018--2025) remain completely silent.
+  \item \textbf{Secondary \& Companion Leads:} Unreported early-2014 decaying mid-IR outburst in pure star-forming spiral \textbf{\texttt{IC~1011}} ($z = 0.02574$, $6.65\sigma$) and TNS-unreported, radio/X-ray-quiet 2024--2025 optical nuclear turn-on \textbf{\texttt{ZTF25aajznaa}} ($z = 0.2399$, $\Delta g = +0.98$\,mag across 4,437 ZTF DR epochs, $M_{\mathrm{abs}} = -20.26$) packaged for IAU TNS submission.
+\end{itemize}
+\end{summarybox}
+
+\begin{abstract}
+\noindent Optical wide-field surveys systematically miss tidal disruption events (TDEs) and nuclear accretion outbursts in dust-enshrouded starburst nuclei and gas-poor post-starburst galaxies obscured by nuclear dust or seasonal solar gaps. We present an infrared-first change-point outburst search over 10.5 years of NASA NEOWISE-R $W1$ ($3.4\,\mu\mathrm{m}$) and $W2$ ($4.6\,\mu\mathrm{m}$) photometry for 1,250 spectroscopically selected SDSS DR17 galaxies (1,147 analyzed: 757 E+A post-starburst galaxies and 390 bright dusty star-forming/LIRG galaxies; 12,044 effective galaxy-years). Validated blindly against canonical TDE benchmarks (\texttt{TDE~2019qiz}, \texttt{TDE~2019dsg}, \texttt{TDE~2021ehb}) and recovering two known literature events (\texttt{J112916.12+513123.5} and \texttt{TDE~2018hyz}), our pipeline isolates two previously unreported flagship nuclear eruptions confirmed by direct WCS-registered NASA NEOWISE-R Level-1b pixel difference imaging, archival SDSS DR17 spectroscopy, 7-year ZTF DR optical photometry, and 4-epoch VLA Sky Survey (VLASS 1.1--4.1, 2018--2025) 3\,GHz cutouts. In the pure star-forming LIRG \texttt{CGCG~009-041} ($z = 0.03457$, $A_V \approx 2.3$\,mag), a May~2017 mid-IR eruption ($\Delta W2 = +0.43$\,mag, $79.2\sigma$ pixel diff, $E_{\mathrm{IR}} = 2.8 \times 10^{50}$\,erg) is followed 8 months later by a compact ($0.25''$) 3\,GHz VLASS synchrotron transient ($\nu L_\nu \approx 1.5\text{--}1.7 \times 10^{38}\,\mathrm{erg\,s}^{-1}$) that decays monotonically by $-60\%$ ($8.35\sigma$) across four epochs back to the quiescent host disk floor. In the merging E+A galaxy \texttt{SDSS J112306.14+020254.8} ($z = 0.13783$), a May--Dec~2023 hot-dust echo ($14.4\sigma$ pixel diff, $T_{\mathrm{dust}} = 949$\,K, $E_{\mathrm{IR}} = 1.2 \times 10^{50}$\,erg) occurs with zero optical brightening across 602 ZTF epochs and strict 4-epoch VLASS radio upper limits ($<0.38$--$0.62\,\mathrm{mJy\,bm}^{-1}$). The implied mid-IR outburst rates are $2.5^{+3.3}_{-1.6} \times 10^{-4}\,\mathrm{gal}^{-1}\,\mathrm{yr}^{-1}$ in E+A galaxies and $4.9^{+6.5}_{-3.2} \times 10^{-4}\,\mathrm{gal}^{-1}\,\mathrm{yr}^{-1}$ (strong flares; $7.3^{+7.1}_{-4.0} \times 10^{-4}$ total) in nearby dusty LIRGs, matching theoretical expectations for dust-reprocessed TDEs and nuclear transients.
+\end{abstract}
+
+\section{Introduction}
+Tidal disruption events (TDEs) occur when a star wanders inside the tidal radius of a supermassive black hole (SMBH; $M_{\mathrm{BH}} \lesssim 10^8\,M_\odot$), producing an energetic UV/soft-X-ray accretion flare of $10^{50}$--$10^{52}$\,erg \cite{rees1988,gezari2021}. While optical time-domain surveys (ASAS-SN, ZTF) have revealed dozens of unobscured TDEs with a remarkable $30$--$100\times$ host preference for quiescent post-starburst (E+A / K+A) galaxies \cite{arcavi2014,french2016}, optical selection remains severely blind to nuclear disruptions buried behind parsec-scale dust screens in luminous infrared galaxies (LIRGs) and galaxy mergers \cite{mattila2018,jiang2021,masterson2024}.
+
+When nuclear UV/optical radiation intercepts circumnuclear dust at the sublimation radius ($R_{\mathrm{sub}} \sim 0.01$--$0.1$\,pc), thermal reprocessing converts $f_{\mathrm{cov}} \sim 1\%$--$30\%$ of the bolometric energy into a luminous, months-to-years mid-infrared (mid-IR) dust echo peaking at $3$--$5\,\mu\mathrm{m}$ ($T_{\mathrm{dust}} \approx 500$--$1500$\,K) \cite{lu2016,vanvelzen2016}. The 10.5-year NASA NEOWISE-R mission (2014--2024) \cite{mainzer2014} provides an unrepeatable, all-sky semi-annual baseline ideal for blind infrared-first discovery of mid-infrared outbursts in nearby galaxies (MirONGs) \cite{jiang2021,masterson2024}. However, major published MirONG catalogs imposed strict single-band amplitude thresholds (e.g., $\Delta W1$ or $\Delta W2 \ge 0.5$\,mag in \cite{jiang2021}) that systematically exclude lower-covering-factor compact E+A echoes and bright-host LIRG flares where host dilution caps the integrated brightening at $\Delta W2 \approx 0.20$--$0.45$\,mag.
+
+In this work (Track~4, Campaigns \texttt{4a}--\texttt{4b}), we combine an exact change-point onset detector with a joint dual-band ($W1+W2$) hot-dust reddening metric to push NEOWISE-R nuclear flare sensitivity down to $\Delta W2 \ge 0.20$\,mag across 1,250 spectroscopically typed SDSS DR17 E+A and LIRG hosts, validating every candidate with raw NASA Level-1b pixel difference imaging, archival SDSS spectra, 7-year ZTF DR light curves, and four-epoch (2018--2025) VLA Sky Survey (VLASS) 3\,GHz imaging.
+
+\section{Sample Selection, Detection Pipeline, and Benchmark Validation}
+
+\subsection{Spectroscopic Galaxy Sample (SDSS DR17)}
+We assembled two complementary, non-AGN galaxy samples from SDSS DR17 (\texttt{SpecObjAll}, \texttt{galSpecIndx}, \texttt{galSpecLine}, \texttt{galSpecExtra}, and \texttt{WISE\_allsky}), requiring clean redshifts, reliable stellar velocity dispersions $\sigma_*$, and quiescent pre-flare mid-IR colors ($W1 - W2 < 0.50$, safely below the Stern et al.\ \cite{stern2012} AGN wedge at $W1 - W2 \ge 0.80$):
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Quiescent Post-Starburst (E+A) Sample ($N = 800$ queried; $757$ analyzed):} Selected by strong A-star Balmer absorption ($\mathrm{Lick}\ \mathrm{H}\delta_A > 4.0$\,\AA), weak or absent $\mathrm{H}\alpha$ emission ($\mathrm{EW}(\mathrm{H}\alpha) > -3.0$\,\AA), and non-AGN BPT classification (\texttt{bptclass} $\in \{-1, 1, 2\}$), spanning $z = 0.010$--$0.139$ (median $z = 0.0829$; median pre-flare $W2$ RMS $= 0.043$\,mag).
+  \item \textbf{Bright Nearby Dusty Starburst / LIRG Sample ($N = 450$ queried; $390$ analyzed):} Selected by star-forming optical spectra (\texttt{bptclass} $\in \{1, 2, 3\}$), high dust-to-stellar mid-IR colors ($W2 - W3 \ge 3.7$\,mag), bright WISE magnitudes ($W2 < 12.6$\,mag), and $z \le 0.042$ (median $z = 0.0283$; median pre-flare $W2$ RMS $= 0.0185$\,mag).
+\end{enumerate}
+
+Single-exposure NEOWISE-R photometry (\texttt{neowiser\_p1bs\_psd}) was batch-queried via IRSA Gator (\texttt{spatial=Upload}, $3''$ cone), filtered strictly for \texttt{qual\_frame > 0}, \texttt{qi\_fact > 0}, \texttt{saa\_sep > 5}, and \texttt{moon\_masked = 00}, and collapsed into semi-annual visit medians with robust MAD uncertainties. Excluding 103 sources with $<6$ clean visits (primarily one transient Gator batch timeout of 60 LIRGs and faint high-$z$ E+A dropouts) leaves \textbf{1,147 fully analyzed galaxies} spanning $10.5$\,yr, corresponding to \textbf{12,043.5 effective galaxy-years} ($7{,}948.5$ E+A + $4{,}095.0$ LIRG; Table~\ref{tab:sample}).
+
+\subsection{Change-Point Step-Flare Detection and Dual-Band Echo Metric}
+To isolate discrete nuclear outbursts without self-contaminating the baseline (which misses multi-year MirONGs whose rising phases span $>2$\,yr), we evaluate every candidate onset split $k_{\mathrm{on}}$ (and early-decay split $k_{\mathrm{end}}$ for flares already declining in 2014) having $\ge 5$ quiescent baseline visits. We require a quiet pre-flare baseline ($\sigma_{W2,\mathrm{base}} < 0.115$\,mag), pre-flare flatness ($\max \Delta W2_{\mathrm{pre}} / \Delta W2_{\mathrm{peak}} < 0.45$), and simultaneous hot-dust reddening ($\Delta(W1 - W2) \ge +0.10$\,mag). Candidates trigger either:
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item \textbf{\texttt{STRONG\_MIRONG\_FLARE}:} $\Delta W2 \ge 0.35$\,mag, $\mathrm{SNR}_{W2} \ge 5.0$, and $\ge 2$ coherent visits at $\ge 3\sigma$, or
+  \item \textbf{\texttt{COMPACT\_DUALBAND\_TDE\_ECHO}:} $\Delta W2 \ge 0.20$\,mag, $\Delta W1 \ge 0.12$\,mag, and combined dual-band significance $\mathrm{SNR}_{\mathrm{comb}} = \sqrt{\mathrm{SNR}_{W1}^2 + \mathrm{SNR}_{W2}^2} \ge 5.2$ with coherent adjacent-visit decay.
+\end{itemize}
+Host-subtracted peak flux excesses ($\Delta F_{\nu,W1}$, $\Delta F_{\nu,W2}$) are fit with a single-temperature blackbody to derive $T_{\mathrm{dust}}$, bolometric dust luminosity $L_{\mathrm{dust}}$, integrated mid-IR radiated energy $E_{\mathrm{IR}}$, and equivalent blackbody dust radius $R_{\mathrm{dust}} = \sqrt{L_{\mathrm{dust}} / (4\pi \sigma_{\mathrm{SB}} T_{\mathrm{dust}}^4)}$. Central SMBH masses are estimated from SDSS $\sigma_*$ via the McConnell \& Ma \cite{mcconnell2013} $M_{\mathrm{BH}}$--$\sigma_*$ relation.
+
+\begin{table}[H]
+  \centering
+  \caption{Campaign 4B Survey Exposure, Classification Breakdown, and Stage-0 Benchmark Recovery.}
+  \label{tab:sample}
+  \renewcommand{\arraystretch}{1.15}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}l r r r r r r r@{}}
+    \toprule
+    \textbf{Sample Group} & \textbf{Queried} & \textbf{Analyzed} & \textbf{Eff.\ Exp.} & \textbf{Quiescent} & \textbf{Var./AGN} & \textbf{Glints} & \textbf{Clean IR} \\
+    & ($N$) & ($\ge 6$ vis) & (gal-yr) & Flat & Base & (1-vis) & \textbf{Eruptions} \\
+    \midrule
+    E+A Post-Starburst ($z_{\mathrm{med}} = 0.083$) & 800 & 757 & 7,948.5 & 675 & 74 & 6 & \textbf{2} (compact) \\
+    Dusty Starburst / LIRG ($z_{\mathrm{med}} = 0.028$) & 450 & 390 & 4,095.0 & 387 & 0 & 0 & \textbf{3} (2 strong, 1 decay) \\
+    \midrule
+    \textbf{Total Campaign 4B Survey} & \textbf{1,250} & \textbf{1,147} & \textbf{12,043.5} & \textbf{1,062} & \textbf{74} & \textbf{6} & \textbf{5} (2 redisc., 3 novel) \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}
+
+\subsection{Stage-0 Benchmarks and Blind Literature Rediscoveries}
+Before scanning the science sample, the exact pipeline ran blindly on three published TDEs (Table~\ref{tab:master}): \texttt{TDE~2019qiz} ($\Delta W2 = +2.40$\,mag, $65.0\sigma$, $T_{\mathrm{dust}} = 759$\,K, $\log_{10} E_{\mathrm{IR}} = 50.86$), \texttt{TDE~2019dsg} ($\Delta W2 = +1.49$\,mag, $30.5\sigma$, $T_{\mathrm{dust}} = 904$\,K, $\log_{10} E_{\mathrm{IR}} = 51.23$), and dust-poor null control \texttt{TDE~2021ehb} ($\Delta W2 = +0.04$\,mag, $0.85\sigma$ $\to$ \texttt{QUIESCENT\_FLAT}) --- achieving \textbf{3/3 blind benchmark verification}.
+
+Across all 1,147 analyzed science galaxies, only \textbf{five clean mid-IR eruptions} survive all stability, reddening, and coherence cuts (Figure~\ref{fig:overview}; Table~\ref{tab:master}). Crucially, two of the five are \textbf{blind literature rediscoveries}, providing an end-to-end validation of our selection purity and physical modeling:
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{\texttt{MCG~9-19-087} / \texttt{SDSS~J112916.12+513123.5} (LIRG, $z = 0.03286$):} Blindly recovered at $19.82\sigma$ ($\Delta W2 = +0.736$, $\Delta W1 = +0.203$, 14 visits $\ge 3\sigma$, $T_{\mathrm{dust}} = 561$\,K, $\log_{10} L_{\mathrm{dust}} = 42.91$, $\log_{10} E_{\mathrm{IR}} = 50.80$). Cross-matching against Jiang et al.\ \cite{jiang2021} (\texttt{J/ApJS/252/32}) confirms this is their published MirONG \texttt{J112916.12+513123.5} (published $\Delta W1 = 0.21$, $\Delta W2 = 0.74$, $T_d = 530$\,K, $\log L_d = 42.93$) --- reproduced blindly to \textbf{$0.01$\,mag} and \textbf{$0.02$\,dex}!
+  \item \textbf{\texttt{TDE~2018hyz} / \texttt{ZTF18acpdvos} (E+A, $z = 0.04573$):} Blindly recovered in our E+A sample solely from its NEOWISE-R dust echo at $8.46\sigma$ combined ($\Delta W2 = +0.402$, $\Delta W1 = +0.256$, $T_{\mathrm{dust}} = 1279$\,K, $\log_{10} E_{\mathrm{IR}} = 49.40$, $R_{\mathrm{dust}} \approx 0.009$\,pc), validating that our compact dual-band channel cleanly captures gas-poor E+A TDE echoes missed by $\Delta W2 \ge 0.5$\,mag surveys.
+\end{enumerate}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_survey_discovery_space.png}
+  \caption{Campaign 4B blind mid-IR discovery space across 1,147 analyzed SDSS DR17 galaxies (757 E+A post-starbursts and 390 bright dusty LIRGs; 12,044 effective galaxy-years). \textbf{Left:} Peak mid-IR brightening $\Delta W2$ vs.\ pre-flare baseline RMS in $W2$, cleanly isolating all three Stage-0 TDE benchmarks (green stars), both blind literature rediscoveries (\texttt{J112916+513123} and \texttt{TDE~2018hyz}, orange diamonds), secondary early-decay lead \texttt{IC~1011} (blue diamond), and our two flagship novel discoveries (\texttt{CGCG~009-041} and \texttt{SDSS~J112306+020254}, red stars). \textbf{Right:} Hot-dust reddening diagnostic $\Delta W2$ vs.\ $\Delta(W1 - W2)$.}
+  \label{fig:overview}
+\end{figure}
+
+\begin{table}[H]
+  \centering
+  \caption{Master Harmonized Catalog of All 5 Blind Campaign 4B Mid-IR Eruptions and 3 Stage-0 Benchmarks.}
+  \label{tab:master}
+  \renewcommand{\arraystretch}{1.17}
+  \setlength{\tabcolsep}{3.2pt}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}l l c c c c c c c c l@{}}
+    \toprule
+    \textbf{Target Name} & \textbf{Sample /} & \textbf{RA, Dec} & \textbf{$z_{\mathrm{spec}}$} & \textbf{$\log M_{\mathrm{BH}}$} & \textbf{Peak} & \textbf{$\Delta W1 / \Delta W2$} & \textbf{Cat.\ / Pix.} & \textbf{$T_{\mathrm{dust}}$} & \textbf{$\log L_d / \log E_{\mathrm{IR}}$} & \textbf{Status / Multi-$\lambda$ Audit} \\
+    & \textbf{Host Type} & (deg, J2000) & ($d_L$, Mpc) & ($M_\odot$) & MJD & (mag) & SNR & (K) & ($\mathrm{erg\,s^{-1}}$ / erg) & \\
+    \midrule
+    \multicolumn{11}{@{}l}{\textit{\color{slate} Flagship Novel Discoveries (Unreported in Jiang+21, Masterson+24 WTP, Milliquas, SIMBAD \& Live IAU TNS)}} \\
+    \textbf{\texttt{CGCG~009-041}} & LIRG (SF) & $156.72749, -0.54150$ & $0.03457$ (152) & $6.94$ & 57885.3 & $0.17 / 0.43$ & $10.8 / \mathbf{136.6}\sigma$ & 773 & $42.83 / 50.45$ & \textbf{NEW}: VLASS 3\,GHz $-60\%$ fade ($8.4\sigma$) \\
+    \textbf{\texttt{SDSS~J112306}} & E+A Merger & $170.77560, +2.04855$ & $0.13783$ (650) & $7.58$ & 60083.7 & $0.13 / 0.22$ & $5.6 / \mathbf{14.4}\sigma$ & 949 & $42.89 / 50.09$ & \textbf{NEW}: ZTF-silent (602 pts), VLASS-quiet \\
+    \midrule
+    \multicolumn{11}{@{}l}{\textit{\color{slate} Secondary Unreported Early-Decay Candidate}} \\
+    \texttt{IC~1011} & LIRG (SF) & $217.01890, +1.00634$ & $0.02574$ (112) & $6.57$ & 56685.2 & $0.12 / 0.23$ & $6.7\sigma$ / --- & 1056 & $42.23 / 49.65$ & \textbf{NEW (Sec.)}: 2014 decay to 6-yr floor \\
+    \midrule
+    \multicolumn{11}{@{}l}{\textit{\color{slate} Blind Literature Rediscoveries (End-to-End Pipeline Proof)}} \\
+    \texttt{MCG~9-19-087} & LIRG (Comp.) & $172.31719, +51.52321$ & $0.03286$ (144) & $7.27$ & 57872.3 & $0.20 / 0.74$ & $19.8\sigma$ / --- & 561 & $42.91 / 50.80$ & Redisc.: Jiang+21 \texttt{J112916+513123} \\
+    \texttt{SDSS~J100650} & E+A & $151.71195, +1.69278$ & $0.04573$ (203) & $5.34$ & 58446.8 & $0.26 / 0.40$ & $8.5\sigma$ / --- & 1279 & $42.15 / 49.40$ & Redisc.: \texttt{TDE~2018hyz} (\texttt{ZTF18acpdvos}) \\
+    \midrule
+    \multicolumn{11}{@{}l}{\textit{\color{slate} Stage-0 Control Benchmarks (3/3 PASS)}} \\
+    \texttt{TDE~2019qiz} & Bench.\ TDE & $71.65783, -10.22636$ & $0.01510$ (66) & $\sim 6.2$ & 59254.0 & $1.35 / 2.40$ & $65.0\sigma$ ($W2$) & 759 & $42.94 / 50.86$ & PASS (\texttt{STRONG\_MIRONG\_FLARE}) \\
+    \texttt{TDE~2019dsg} & Bench.\ TDE & $314.26237, +14.20447$ & $0.05120$ (228) & $\sim 6.7$ & 58778.0 & $0.87 / 1.49$ & $30.5\sigma$ ($W2$) & 904 & $43.39 / 51.23$ & PASS (\texttt{STRONG\_MIRONG\_FLARE}) \\
+    \texttt{TDE~2021ehb} & Null TDE & $46.94925, +40.31131$ & $0.01800$ (78) & $\sim 7.2$ & --- & $0.03 / 0.04$ & $0.85\sigma$ ($W2$) & --- & --- & PASS (\texttt{QUIESCENT\_FLAT} control) \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}
+
+\clearpage
+\section{Discovery 1: A Radio-Fading 2017 Dust-Obscured Nuclear Eruption in CGCG~009-041}
+
+\begin{flagshipbox}[CGCG~009-041 / IRAS~10243-0017 --- Synchronized Mid-IR Eruption (79.2$\sigma$ Pixel Diff) \& 4-Epoch VLASS Radio Fade (8.4$\sigma$)]
+In the nearby pure star-forming LIRG \textbf{\texttt{CGCG~009-041}} (\texttt{IRAS~10243-0017}, \texttt{PGC~30703}, \texttt{SDSS~J102654.60-003229.4}; $z = 0.03457$, $d_L = 152.0$\,Mpc), six years of quiescent infrared stability ended abruptly in a sharp, symmetric \textbf{May~2017 nuclear mid-IR outburst} ($+79.2\sigma$ W2 and $+111.3\sigma$ W1 direct pixel difference imaging, nuclear centroid $0.26''$, $E_{\mathrm{IR}} = 2.8 \times 10^{50}$\,erg). Archival VLA Sky Survey (\textbf{VLASS 1.1--4.1}) 3\,GHz imaging spanning 2018--2025 catches a co-spatial ($0.25''$) compact nuclear synchrotron source at $2.98 \pm 0.14\,\mathrm{mJy\,bm}^{-1}$ eight months post-IR-peak that fades monotonically across four epochs to $1.20 \pm 0.16\,\mathrm{mJy\,bm}^{-1}$ (\textbf{$-60\%$, $8.35\sigma$}), asymptotically matching the 1998 FIRST star-forming host floor while two nearby in-tile field radio controls remain rock-steady.
+\end{flagshipbox}
+
+\subsection{Mid-Infrared Outburst and Direct NASA L1b Pixel Difference Proof}
+Across AllWISE (2010: $W1 = 11.60$, $W2 = 11.44$) and the first five NEOWISE-R visits (2014--2016: $W1 = 11.623 \pm 0.017$, $W2 = 11.494 \pm 0.027$, $W1 - W2 = +0.125$), \texttt{CGCG~009-041} remained flat to $<0.03$\,mag (Figure~\ref{fig:cgcg_multi}A). Starting in late 2016 (MJD~57723), the nucleus brightened rapidly to a sharp peak at \textbf{MJD~57885.3 (2017~May~12)} across 12/12 unflagged single exposures (\texttt{cc\_flags=0000}, \texttt{ph\_qual=AA}, median offset $0.10''$), reaching $\Delta W2 = +0.428$\,mag ($9.53\sigma$), $\Delta W1 = +0.172$\,mag ($5.09\sigma$; $10.81\sigma$ combined), and reddening from $W1 - W2 = +0.125 \to +0.385$. Four consecutive semi-annual visits exceed $3\sigma$ before the flux decays smoothly over 2.5\,yr back to a four-year quiescent floor (2020--2024). Host-subtracted excess fluxes ($+2.1$\,mJy in $W2$, $+1.2$\,mJy in $W1$) yield $T_{\mathrm{dust}} = 773$\,K, $L_{\mathrm{dust}} = 6.8 \times 10^{42}\,\mathrm{erg\,s}^{-1}$, $E_{\mathrm{IR}} = 2.8 \times 10^{50}$\,erg, and $R_{\mathrm{dust}} = 0.053$\,pc.
+
+To eliminate catalog blending or PSF-fitting artifacts, we retrieved raw NASA NEOWISE-R Level-1b frames from IRSA IBE, WCS-registered each frame onto a common $50'' \times 50''$ grid, and subtracted the 14-frame pre-flare reference (2014--2016) from the May~2017 peak, May~2018 decay, and 2021--2024 post-flare null stacks (Figure~\ref{fig:cgcg_stamps}, top row). Direct aperture photometry on the difference images yields a \textbf{$+79.18\sigma$ W2 nuclear residual} ($\Delta W2 = 0.418$\,mag, centroid offset \textbf{$0.26''$}) and \textbf{$+111.33\sigma$ W1 residual} ($\Delta W1 = 0.208$\,mag, centroid offset \textbf{$0.76''$}; \textbf{$136.6\sigma$ combined}), fading cleanly to $+41.44\sigma$ (W2, $0.44''$) / $+38.07\sigma$ (W1) in May~2018 and settling to $\Delta W2 = 0.024$\,mag / $\Delta W1 = 0.006$\,mag across 2021--2024.
+
+\subsection{Four-Epoch VLASS 3\,GHz Radio Synchrotron Fade and In-Tile Calibration Control}
+We queried all four public VLA Sky Survey epochs (\texttt{VLASS 1.1, 2.1, 3.1, 4.1}; 2--4\,GHz, $3.0$\,GHz center) via CADC SIAv2 and SODA cutouts on tile \texttt{T10t16.J102600-003000} (Table~\ref{tab:vlass}; Figures~\ref{fig:cgcg_multi}B and~\ref{fig:cgcg_stamps}, bottom row). Eight months after the May~2017 mid-IR peak (\texttt{VLASS~1.1}, 2018~Jan~06), a bright, compact nuclear 3\,GHz point source stands out at $F_{\mathrm{peak}} = \mathbf{2.978 \pm 0.143\,\mathrm{mJy\,bm}^{-1}}$ ($+20.9\sigma$, integrated $5''$ flux $4.17 \pm 0.45$\,mJy, offset $0.25''$ from the optical nucleus). Over the subsequent seven years, the nuclear 3\,GHz peak \textbf{fades monotonically across every epoch}: $2.98 \to 1.72 \to 1.23 \to 1.20\,\mathrm{mJy\,bm}^{-1}$ --- a raw decline of \textbf{$-1.779 \pm 0.213\,\mathrm{mJy\,bm}^{-1}$ ($-60\%$, $8.35\sigma$)}!
+
+Crucially, three independent controls prove this radio fade is astrophysical rather than an instrumental beam or calibration effect:
+\begin{enumerate}[leftmargin=1.5em,itemsep=1.5pt]
+  \item \textbf{Identical synthesized beams:} The \texttt{VLASS~2.1} beam ($3.04'' \times 2.27''$) is slightly \textit{larger}\/ than \texttt{VLASS~1.1} ($2.92'' \times 2.35''$), yet the peak flux dropped by $42\%$ ($1.26\,\mathrm{mJy\,bm}^{-1}$), ruling out resolution loss.
+  \item \textbf{In-tile steady field controls:} Measuring two bright compact field radio sources in the \textit{exact same} VLASS image tile --- \texttt{J102630.15-003553.1} ($7.0'$ away) and \texttt{J102631.62-002606.5} ($8.6'$ away) --- shows completely flat light curves ($4.04 \to 4.81 \to 4.29 \to 4.28$ and $1.76 \to 2.43 \to 2.28 \to 2.02\,\mathrm{mJy\,bm}^{-1}$; Table~\ref{tab:vlass}). Their mean Epoch~1.1-to-4.1 ratio of $0.907$ reproduces the known $\sim 10\%$ VLASS Epoch~1.1 Quick-Look flux underestimate \cite{gordon2021}, acting \textit{opposite} to our target's fade! Applying this empirical in-tile gain factor raises \texttt{CGCG~009-041}'s intrinsic Jan~2018 peak to $\approx 3.29\,\mathrm{mJy\,bm}^{-1}$ (transient excess $+2.09\,\mathrm{mJy\,bm}^{-1}$).
+  \item \textbf{Exact convergence to the 1998 FIRST host floor:} Archival 1998.6 FIRST 1.4\,GHz imaging detected an extended star-forming disk ($3.85'' \times 3.26''$, $F_{\mathrm{peak}} = 2.04\,\mathrm{mJy\,bm}^{-1}$, $F_{\mathrm{int}} = 2.78$\,mJy). Extrapolating $2.04\,\mathrm{mJy\,bm}^{-1}$ to 3.0\,GHz with standard synchrotron slope $\alpha = -0.70$ predicts a quiescent star-forming peak of $2.04 \times (3.0/1.4)^{-0.70} = \mathbf{1.20\,\mathrm{mJy\,bm}^{-1}}$ --- matching our 2023--2025 \texttt{VLASS~3.1/4.1} asymptote ($1.23$ and $1.20\,\mathrm{mJy\,bm}^{-1}$) to $0.01$\,mJy!
+\end{enumerate}
+
+At $d_L = 152.0$\,Mpc, the Jan~2018 transient radio excess ($\Delta F_{\mathrm{3\,GHz}} = 1.78$\,mJy raw; $2.09$\,mJy gain-corrected) corresponds to $L_{\nu,\mathrm{3\,GHz}} = 4.9 \times 10^{28}\,\mathrm{erg\,s}^{-1}\,\mathrm{Hz}^{-1}$ and $\nu L_\nu(3\,\mathrm{GHz}) = \mathbf{1.48 \times 10^{38}\,\mathrm{erg\,s}^{-1}}$ ($1.73 \times 10^{38}\,\mathrm{erg\,s}^{-1}$ gain-corrected), directly matching non-relativistic/mildly relativistic radio-emitting TDEs and obscured nuclear outbursts in LIRGs such as \texttt{Arp~299-B~AT1} \cite{mattila2018}, \texttt{AT~2019dsg} \cite{stein2021}, and \texttt{VT~J1548} \cite{somalwar2022}.
+
+\begin{table}[H]
+  \centering
+  \caption{Four-Epoch VLASS 3\,GHz Photometry (2018--2025) for \texttt{CGCG~009-041}, Two In-Tile Calibration Controls (\texttt{T10t16.J102600-003000}), and \texttt{SDSS~J112306.14+020254.8}.}
+  \label{tab:vlass}
+  \renewcommand{\arraystretch}{1.15}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}l c c c c c c c@{}}
+    \toprule
+    \textbf{VLASS Epoch} & \textbf{UT Date} & \textbf{Beam} & \textbf{CGCG~009-041 Peak} & \textbf{CGCG Int.\ ($5''$)} & \textbf{Ctrl~1 ($7.0'$)} & \textbf{Ctrl~2 ($8.6'$)} & \textbf{SDSS~J112306 ($3\sigma$ UL)} \\
+    & & (arcsec) & ($\mathrm{mJy\,bm}^{-1}$, sep) & (mJy) & ($\mathrm{mJy\,bm}^{-1}$) & ($\mathrm{mJy\,bm}^{-1}$) & ($\mathrm{mJy\,bm}^{-1}$, Int.\ $5''$) \\
+    \midrule
+    \texttt{VLASS~1.1} & 2018-01-06 & $2.92 \times 2.35$ & $\mathbf{2.978 \pm 0.143}$ ($0.25''$) & $4.17 \pm 0.45$ & $4.040 \pm 0.145$ & $1.756 \pm 0.136$ & $<0.469$ ($-0.61 \pm 0.58$) \\
+    \texttt{VLASS~2.1} & 2020-09-12 & $3.04 \times 2.27$ & $\mathbf{1.721 \pm 0.148}$ ($0.17''$) & $3.18 \pm 0.47$ & $4.805 \pm 0.134$ & $2.428 \pm 0.140$ & $<0.617$ ($-0.95 \pm 0.66$) \\
+    \texttt{VLASS~3.1} & 2023-01-31 & $2.79 \times 2.23$ & $\mathbf{1.231 \pm 0.143}$ ($0.25''$) & $2.48 \pm 0.47$ & $4.294 \pm 0.126$ & $2.284 \pm 0.139$ & $<0.375$ ($-0.20 \pm 0.35$) \\
+    \texttt{VLASS~4.1} & 2025-11-15 & $2.79 \times 2.08$ & $\mathbf{1.199 \pm 0.158}$ ($0.76''$) & $3.06 \pm 0.54$ & $4.281 \pm 0.146$ & $2.020 \pm 0.163$ & $<0.481$ ($+0.04 \pm 0.60$) \\
+    \midrule
+    \multicolumn{3}{@{}l}{\textbf{Epoch 1.1 $\to$ 4.1 Change / Ratio}} & \textbf{$-1.78 \pm 0.21$ ($8.35\sigma$, $2.48\times$)} & $-1.11 \pm 0.70$ & $0.94\times$ (flat) & $0.87\times$ (flat) & Radio-quiet all 4 epochs \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_cgcg009_multiband_evolution.png}
+  \caption{Multi-wavelength evolution of Discovery~1 (\texttt{CGCG~009-041}). \textbf{A:} 14-year AllWISE + NEOWISE-R light curve showing six quiescent years followed by the May~2017 outburst and 2.5-year decay (green markers indicate VLASS epochs). \textbf{B:} Four-epoch VLASS 3\,GHz nuclear light curve fading by $-60\%$ ($8.35\sigma$) directly onto the FIRST-extrapolated star-forming floor ($1.20\,\mathrm{mJy\,bm}^{-1}$), contrasted against two flat in-tile calibration controls. \textbf{C:} 743-epoch ZTF DR optical light curve (2018--2025) confirming post-flare nuclear stability (off-nuclear \texttt{SN~2020afja} $14''$ SW produced zero nuclear brightening).}
+  \label{fig:cgcg_multi}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig3_cgcg009_pixel_vlass_stamps.png}
+  \caption{Direct pixel-level and radio cutout verification for \texttt{CGCG~009-041}. \textbf{Top row:} WCS-registered NASA NEOWISE-R L1b $W2$ pre-flare reference and difference images showing the $+79.2\sigma$ May~2017 nuclear peak ($0.26''$ offset), $+41.4\sigma$ May~2018 decay ($0.44''$), and return to floor in 2021--2024. \textbf{Bottom row:} Identical-stretch 4-epoch VLASS 3\,GHz cutouts (2018--2025) visually tracing the compact nuclear synchrotron flare fading monotonically back to the quiescent host core.}
+  \label{fig:cgcg_stamps}
+\end{figure}
+
+\subsection{Pre-Flare SDSS Host Purity, Nuclear Dust Screen, X-Ray, and Novelty Audit}
+Archival SDSS DR17 spectroscopy (Plate~272, MJD~51941, Fiber~102; $S/N = 42.0$; Figure~\ref{fig:cgcg_spec}) places \texttt{CGCG~009-041} deep inside the Kauffmann et al.\ \cite{kauffmann2003} pure H\,\textsc{ii} star-forming locus ($\log_{10}([\mathrm{O\,III}]/\mathrm{H}\beta) = -0.624$, $\log_{10}([\mathrm{N\,II}]/\mathrm{H}\alpha) = -0.418$, \texttt{bptclass=1}) with zero pre-existing optical AGN signature, strong Balmer absorption ($\mathrm{H}\delta_A = +3.99$\,\AA), and $\sigma_* = 113.9\,\mathrm{km\,s}^{-1}$ ($\log_{10} M_{\mathrm{BH}}/M_\odot = 6.94$, squarely inside the Hills TDE disruption limit). Crucially, the steep nuclear Balmer decrement $\mathrm{H}\alpha/\mathrm{H}\beta = 5.95$ indicates $A_V \approx 2.3$\,mag of foreground extinction (even before accounting for dense parsec-scale dust), directly explaining why an energetic May~2017 optical/UV flare remained hidden optically while powering a $2.8 \times 10^{50}$\,erg dust echo.
+
+In 2020 eROSITA (\texttt{eRASS1}), a marginal soft X-ray source (\texttt{1eRASS~J102654.9-003223}, \texttt{DetLike0 = 6.33}, $3.76^{+2.46}_{-1.72}$ counts, $F_{0.2\text{--}2.3\,\mathrm{keV}} = 4.46 \times 10^{-14}\,\mathrm{erg\,s}^{-1}\,\mathrm{cm}^{-2}$, $L_X = 1.23 \times 10^{41}\,\mathrm{erg\,s}^{-1}$) lies $8.50''$ NE ($\sim 1.3\sigma$ positional match); given the low count statistics, we conservatively note it as a tentative soft X-ray counterpart (compatible with either late post-flare soft emission or host star-formation X-ray binaries). Post-flare ZTF DR monitoring (743 epochs, 2018--2025; Figure~\ref{fig:cgcg_multi}C) confirms a flat nucleus ($g = 16.62 \pm 0.07$, $r = 15.83 \pm 0.05$). \texttt{CGCG~009-041} has zero matches in Jiang+21 MirONG (missed solely because $\Delta W2 = 0.43 < 0.50$), Masterson+24 WTP \cite{masterson2024}, Milliquas~v8, SIMBAD, or live IAU TNS (the only prior transient in the host, \texttt{SN~2020afja}, occurred $14''$ SW in October~2020, 3.5\,yr after the 2017 nuclear outburst).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig4_cgcg009_spec_bpt.png}
+  \caption{Official SDSS DR17 pre-flare spectrum ($S/N = 42.0$) and optical BPT AGN-exclusion diagram for \texttt{CGCG~009-041}. Both \texttt{CGCG~009-041} (orange star) and secondary lead \texttt{IC~1011} (blue diamond) lie cleanly inside the Kauffmann+03 pure star-forming locus, while \texttt{CGCG~009-041}'s steep Balmer decrement ($\mathrm{H}\alpha/\mathrm{H}\beta = 5.95 \to A_V \approx 2.3$\,mag) confirms heavy nuclear dust obscuration.}
+  \label{fig:cgcg_spec}
+\end{figure}
+
+\section{Discovery 2: An Optically and Radio-Silent 2023 E+A Dust Echo in SDSS~J112306.14+020254.8}
+
+\begin{flagshipbox}[SDSS~J112306.14+020254.8 --- 14.4$\sigma$ Direct Pixel-Verified May--Dec~2023 Dust Echo in a Quiescent E+A Merger]
+Recovered in the exact same E+A sweep that blindly detected \texttt{TDE~2018hyz}, \textbf{\texttt{SDSS~J112306.14+020254.8}} ($z = 0.13783$, $d_L = 650.3$\,Mpc) exhibits a textbook quiescent merging post-starburst host ($\mathrm{EW}(\mathrm{H}\delta) = +6.59$\,\AA, zero $[\mathrm{O\,III}]$, $\mathrm{H}\alpha$ in pure absorption, $\log_{10} M_{\mathrm{BH}}/M_\odot = 7.58$) and a previously unreported \textbf{May--Dec~2023 mid-IR outburst} ($T_{\mathrm{dust}} = 949$\,K, $E_{\mathrm{IR}} = 1.2 \times 10^{50}$\,erg). Direct NASA L1b pixel difference imaging confirms a \textbf{$14.4\sigma$ nuclear signal} ($+12.29\sigma$ W1, $+7.51\sigma$ W2) while cleanly rejecting its $10''$ SE companion, whereas 602 ZTF DR optical epochs and 4 VLASS 3\,GHz epochs (2018--2025) remain completely silent.
+\end{flagshipbox}
+
+\subsection{NEOWISE-R Light Curve, Pixel Difference Imaging, and Companion Rejection}
+Following 9.5 years of flat NEOWISE-R stability (2014--2022: $W1 = 14.089 \pm 0.014$, $W2 = 13.763 \pm 0.018$, $W1 - W2 = +0.250$; Figure~\ref{fig:sdss_multi}A--B), \texttt{SDSS~J112306.14+020254.8} brightened simultaneously in both bands at \textbf{MJD~60083.7 (2023~May~19)} across 12 clean single exposures (\texttt{cc\_flags=0000}, \texttt{ph\_qual=AA/AB}, offsets $0.07''$--$0.47''$) to $W1 = 13.964$, $W2 = 13.548$ ($W1 - W2 = +0.416$, $5.57\sigma$ catalog dual-band), remained elevated on a coherent decay visit 208 days later at \textbf{MJD~60292.0 (2023~Dec~04; 11 clean frames)}, and returned fully to its quiescent floor by \textbf{MJD~60450.9 (2024~May~11)}. Blackbody fitting yields $T_{\mathrm{dust}} = 949$\,K, $L_{\mathrm{dust}} = 7.8 \times 10^{42}\,\mathrm{erg\,s}^{-1}$, $E_{\mathrm{IR}} = 1.2 \times 10^{50}$\,erg, and $R_{\mathrm{dust}} = 0.038$\,pc.
+
+Because DESI Legacy DR10 reveals a merging spiral host with tidal arms and a companion galaxy $\sim 10''$ SE (Figure~\ref{fig:sdss_pix}, bottom-left), direct pixel-level difference imaging is essential to rule out companion contamination. Stacking WCS-aligned raw NASA NEOWISE-R L1b cutouts (May~2023 minus 2018--2022 pre-flare reference; Figure~\ref{fig:sdss_pix}) proves:
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item \textbf{Peak epoch (May~2023):} \textbf{$+7.51\sigma$ in W2} ($\Delta W2 = 0.351$\,mag, nuclear centroid $1.19''$) and \textbf{$+12.29\sigma$ in W1} ($\Delta W1 = 0.202$\,mag, centroid $0.91''$; \textbf{$14.4\sigma$ combined}) centered squarely on the E+A nucleus.
+  \item \textbf{SE companion rejected:} Aperture photometry at the $10''$ SE companion yields pure noise ($+0.61\sigma$ W1, $+1.63\sigma$ W2).
+  \item \textbf{Decay \& null controls:} Dec~2023 remains detected at \textbf{$+6.38\sigma$ in W1} ($\Delta W1 = 0.100$\,mag; $+1.79\sigma$ W2), while the May~2024 post-flare control subtracts cleanly to zero ($-0.80\sigma$ W2, $+1.13\sigma$ W1).
+\end{itemize}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig5_sdss_j112306_multiband.png}
+  \caption{Multi-wavelength verification of Discovery~2 (\texttt{SDSS~J112306.14+020254.8}). \textbf{A--B:} 10.5-year NEOWISE-R $W1/W2$ light curve and transient hot-dust reddening jump ($+0.25 \to +0.42 \to +0.13$). \textbf{C:} Real 602-epoch IRSA ZTF DR optical light curve (2018--2025) showing complete optical silence across the 2022--2023 pre-peak and decay seasons (August--October~2022 solar gap shaded). \textbf{D:} Four-epoch VLASS 3\,GHz radio non-detections (2018--2025), including post-flare \texttt{VLASS~4.1} (Nov~2025, $3\sigma < 0.48\,\mathrm{mJy\,bm}^{-1}$).}
+  \label{fig:sdss_multi}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig6_sdss_j112306_pixel_diff.png}
+  \caption{Direct WCS-registered NASA NEOWISE-R L1b pixel difference imaging for \texttt{SDSS~J112306.14+020254.8} ($50'' \times 50''$ FOV). \textbf{Top:} $W2$ reference, May~2023 peak ($+7.51\sigma$, $1.19''$ centroid), Dec~2023 decay ($+1.79\sigma$), and May~2024 null ($-0.80\sigma$). \textbf{Bottom:} DESI Legacy DR10 RGB host showing the tidal tails and $10''$ SE companion (dotted circle), alongside $W1$ peak ($+12.29\sigma$, $0.91''$ centroid), Dec~2023 decay ($+6.38\sigma$), and May~2024 null ($+1.13\sigma$). The SE companion subtracts cleanly to noise in both bands.}
+  \label{fig:sdss_pix}
+\end{figure}
+
+\subsection{SDSS E+A Host Proof, 602-Epoch ZTF Optical Silence, and 4-Epoch VLASS Limits}
+The official SDSS DR17 spectrum (Plate~511, MJD~52636, Fiber~109; $S/N = 24.3$; Figure~\ref{fig:sdss_spec}) exhibits textbook post-starburst E+A features: deep Balmer absorption ($\mathrm{Lick}\ \mathrm{H}\delta_A = +6.54$\,\AA, measured $\mathrm{EW}(\mathrm{H}\delta) = +6.59$\,\AA, $\mathrm{EW}(\mathrm{H}\beta) = +6.00$\,\AA), completely absent $[\mathrm{O\,III}]\,\lambda 5007$ ($\mathrm{EW} = +0.22$\,\AA), and $\mathrm{H}\alpha$ in pure absorption ($\mathrm{EW} = +2.69$\,\AA), decisively excluding any pre-existing narrow- or broad-line AGN. The velocity dispersion $\sigma_* = 147.9\,\mathrm{km\,s}^{-1}$ gives $\log_{10}(M_{\mathrm{BH}}/M_\odot) = 7.58$, within the tidal disruption regime.
+
+Across 602 direct PSF measurements in IRSA ZTF DR (2018--2025; Figure~\ref{fig:sdss_multi}C), the nucleus remained optically flat across every season: $g = 18.04$, $r = 17.37$ (2018--20); $g = 18.06$, $r = 17.37$ (2020--22); $g = 18.01$, $r = 17.38$ (2022--23, MJD~59872--60105 directly preceding and overlapping the IR peak); $g = 18.04$, $r = 17.31$ (2023--24); and $g = 18.00$, $r = 17.38$ (2024--25), with zero ALeRCE alerts. Thus, the primary UV/optical flare was either heavily dust-obscured or peaked rapidly during the 110-day August--October~2022 solar conjunction gap ($\sim 7$--$9$ months prior to the May~2023 IR peak, matching typical TDE dust-reverberation lags). All four VLASS 3\,GHz epochs (2018--2025, including \texttt{VLASS~4.1} on 2025~Nov~10 at $+2.5$\,yr post-IR peak; Table~\ref{tab:vlass}) yield strict non-detections ($3\sigma < 0.38$--$0.62\,\mathrm{mJy\,bm}^{-1}$; \texttt{VLASS~4.1} $5''$ integrated flux $+0.04 \pm 0.60$\,mJy, constraining $\nu L_\nu(3\,\mathrm{GHz}) < 7.3 \times 10^{38}\,\mathrm{erg\,s}^{-1}$ at $d_L = 650.3$\,Mpc). No counterparts appear in FIRST, NVSS, eRASS1, 4XMM-DR13, 2SXPS, 2RXS, Milliquas, Jiang+21, Masterson+24 WTP, or live IAU TNS.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig7_sdss_j112306_spectrum.png}
+  \caption{Official SDSS DR17 host spectrum ($S/N = 24.3$) of \texttt{SDSS~J112306.14+020254.8} (Plate~511, MJD~52636, Fiber~109) with post-starburst Balmer-series zoom (bottom). Deep A-star Balmer absorption ($\mathrm{H}\delta$, $\mathrm{H}\gamma$, $\mathrm{H}\beta$) paired with absent $[\mathrm{O\,III}]\,\lambda 5007$ and $\mathrm{H}\alpha$ in pure absorption confirms a quiescent E+A host free of pre-existing AGN activity.}
+  \label{fig:sdss_spec}
+\end{figure}
+
+\section{Secondary Early-Decay Lead (IC~1011) and Companion Optical Turn-On (ZTF25aajznaa)}
+
+\subsection{Secondary Campaign 4B Candidate: Early-2014 Decay in IC~1011}
+The fifth clean Campaign~4B trigger is the nearby pure star-forming spiral \textbf{\texttt{IC~1011}} (\texttt{SDSS J142804.54+010022.8}; $z = 0.02574$, $d_L = 112.4$\,Mpc, \texttt{bptclass=1}; Figure~\ref{fig:cgcg_spec}, blue diamond), captured decaying cleanly across its opening 2014 NEOWISE-R visits (peak MJD~56685.2, 14/14 clean frames \texttt{cc\_flags=0000}, \texttt{ph\_qual=AA}; $\Delta W2 = +0.228$\,mag, $\Delta W1 = +0.122$\,mag, $6.65\sigma$ combined, $T_{\mathrm{dust}} = 1056$\,K, $\log_{10} E_{\mathrm{IR}} = 49.65$) into a six-year flat floor before a mild late-2023 uptick. Because the rising phase predated NEOWISE-R reactivation, we classify \texttt{IC~1011} as a secondary archival mid-IR outburst lead (unreported in Jiang+21, WTP, and IAU TNS).
+
+\subsection{Companion Campaign 4A Discovery: TNS-Unreported Nuclear Turn-On ZTF25aajznaa}
+In parallel with our IR-first survey, Campaign~\texttt{4a} executed an optical-first ZTF+NEOWISE nuclear transient screen (860 ALeRCE objects harvested, 55 deep-vetted, 13/13 clean live IAU TNS checks, 3/3 TDE benchmarks passed). Deep multi-wavelength vetting retired one archival lead (\texttt{ZTF23abqtapx}) as an uncatalogued VLASS+eRASS1 AGN while isolating \textbf{\texttt{ZTF25aajznaa}} ($\alpha = 247.84850^\circ$, $\delta = +39.62650^\circ$; merging spiral host \texttt{SDSS~J163123.64+393735.4} / \texttt{GLADE+~16331728}, $z = 0.2399$, $d_L = 1202.6$\,Mpc) as an unreported nuclear turn-on (Figure~\ref{fig:ztf25}).
+
+Across \textbf{4,437 direct IRSA ZTF DR observations} (2018--2025), \texttt{ZTF25aajznaa} maintained a steady six-year baseline ($g = 20.46$, $r = 19.47$, $i = 19.01$) before initiating a smooth, dead-center ($0.29''$) nuclear brightening of \textbf{$\Delta g = +0.98$\,mag} ($20.46 \to 19.47$) and \textbf{$\Delta r = +0.55$\,mag} ($19.47 \to 18.93$) in early 2024, peaking in March~2025 (MJD~60750.5, alert $m_r = 19.91$\,AB, $M_{\mathrm{abs}} = -20.26$, $\log_{10} L_{\mathrm{opt}} = 43.48\,\mathrm{erg\,s}^{-1}$, zero cooling over 100\,d) and remaining bright through late 2025. The final July~2024 NEOWISE-R visit (MJD~60516) caught the infrared onset ($\Delta W2 = +0.21$\,mag, $T_{\mathrm{dust}} \approx 643$\,K). \texttt{ZTF25aajznaa} is radio- and X-ray-quiet across 18 VizieR catalogs (VLASS, FIRST, NVSS, eRASS1, 4XMM, 2SXPS, CSC2, Milliquas) and \textbf{\texttt{TNS\_UNREPORTED}} within $30''$ on live IAU TNS. Given its gradual 2-year rise and sustained plateau, we classify \texttt{ZTF25aajznaa} as a strong candidate \textbf{Changing-Look AGN (CL-AGN) turn-on} or \textbf{Ambiguous Nuclear Transient (ANT)} and package it for immediate IAU TNS submission.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig8_ztf25aajznaa_companion.png}
+  \caption{Six-panel multi-wavelength vetting sheet for companion Campaign~4A discovery \texttt{ZTF25aajznaa} ($z = 0.2399$, merging spiral host). Direct IRSA ZTF DR photometry (4,437 epochs, top-center) reveals a clean 2024--2025 $+0.98$\,mag $g$-band nuclear turn-on with onset captured in July~2024 NEOWISE-R (bottom-left), zero radio/X-ray/AGN catalog hits, and zero IAU TNS matches.}
+  \label{fig:ztf25}
+\end{figure}
+
+\section{Mid-Infrared Outburst Rates, Dust Energetics, and Follow-Up Priorities}
+Combining exact Gehrels \cite{gehrels1986} $1\sigma$ Poisson confidence bounds with our 12,043.5 effective galaxy-year baseline yields direct, blind empirical mid-IR nuclear outburst rates across two key host demographics:
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Post-Starburst E+A Galaxies ($7{,}948.5$\,gal-yr, $k = 2$: \texttt{TDE~2018hyz}, \texttt{SDSS~J112306}):} $\mathcal{R}_{\mathrm{E+A,\,MIR}} = \mathbf{2.52^{+3.31}_{-1.63} \times 10^{-4}\,\mathrm{gal}^{-1}\,\mathrm{yr}^{-1}}$. Compared to the canonical optical E+A TDE rate ($\sim 1$--$3 \times 10^{-3}\,\mathrm{gal}^{-1}\,\mathrm{yr}^{-1}$ \cite{french2016,yao2023}), our measurement naturally reflects a $\sim 10\%$--$25\%$ detectable nuclear dust-echo fraction in gas-poor post-starburst nuclei.
+  \item \textbf{Nearby Dusty Starbursts / LIRGs ($4{,}095.0$\,gal-yr):} $\mathcal{R}_{\mathrm{LIRG,\,strong}} = \mathbf{4.88^{+6.45}_{-3.15} \times 10^{-4}\,\mathrm{gal}^{-1}\,\mathrm{yr}^{-1}}$ ($k = 2$: \texttt{J112916+513123}, \texttt{CGCG~009-041}) and $\mathcal{R}_{\mathrm{LIRG,\,all}} = \mathbf{7.33^{+7.12}_{-3.99} \times 10^{-4}\,\mathrm{gal}^{-1}\,\mathrm{yr}^{-1}}$ ($k = 3$ including \texttt{IC~1011}). Combined across all 1,147 analyzed hosts ($k = 5$), $\mathcal{R}_{\mathrm{comb}} = 4.15^{+2.81}_{-1.79} \times 10^{-4}\,\mathrm{gal}^{-1}\,\mathrm{yr}^{-1}$.
+\end{itemize}
+
+The clear morphological dichotomy between the two subsamples is physically revealing: gas-poor E+A hosts produce compact, hotter ($T_{\mathrm{dust}} \approx 950$--$1280$\,K, $R_{\mathrm{dust}} \approx 0.01$--$0.04$\,pc), shorter-lived sublimation-radius dust echoes, whereas dust-rich LIRGs ($A_V \gtrsim 2$\,mag) sustain luminous, multi-year, cooler ($T_{\mathrm{dust}} \approx 560$--$770$\,K, $R_{\mathrm{dust}} \approx 0.05$--$0.11$\,pc) MirONG reprocessed echoes carrying $E_{\mathrm{IR}} \approx 3$--$6 \times 10^{50}$\,erg.
+
+\subsection{Recommended Observational Follow-Up}
+\begin{enumerate}[leftmargin=1.5em,itemsep=1.5pt]
+  \item \textbf{\texttt{CGCG~009-041}:} Deep multi-frequency VLA (1--10\,GHz) and optical/NIR spectroscopy to measure the post-flare spectral index of the quiescent core and search for late-time coronal emission lines ($[\mathrm{Fe\,X}]$, $[\mathrm{Fe\,XIV}]$) or persistent broad Balmer wings.
+  \item \textbf{\texttt{SDSS~J112306.14+020254.8}:} Sensitive VLA / MeerKAT radio continuum observations (at $2.5$--$4$\,yr post-2023-flare, motivated by delayed relativistic outflows in E+A TDEs like \texttt{TDE~2018hyz} \cite{cendes2022}) and optical/NIR spectroscopy to test for transient coronal or Balmer emission in this quiescent E+A nucleus.
+  \item \textbf{\texttt{ZTF25aajznaa}:} Immediate optical classification spectroscopy to test for newly emerged broad $\mathrm{H}\alpha/\mathrm{H}\beta$ or $\mathrm{He\,II}$ emission confirming a CL-AGN turn-on or luminous ANT.
+\end{enumerate}
+
+\section{Data Availability and Reproducibility}
+All harmonized survey statistics, the 5-object machine-readable discovery catalog (\texttt{catalog\_5\_\allowbreak mirong\_\allowbreak discoveries.csv}), and single-source canonical metrics (\texttt{canonical\_\allowbreak manuscript\_\allowbreak data.json}) are permanently archived at Zenodo (\href{https://doi.org/10.5281/zenodo.25516086}{\texttt{doi:10.5281/zenodo.25516086}}). This research made use of NASA/IPAC IRSA (NEOWISE-R and ZTF DR), SDSS DR17, CADC/NRAO VLASS, DESI Legacy Imaging Surveys, ALeRCE, VizieR, eROSITA eRASS1, and the IAU Transient Name Server.
+
+\vspace{-4pt}
+\begin{thebibliography}{99}
+\footnotesize
+\setlength{\itemsep}{0.5pt}
+\setlength{\parskip}{0pt}
+\bibitem{rees1988} Rees, M.~J.\ 1988, \textit{Nature}, 333, 523.
+\bibitem{gezari2021} Gezari, S.\ 2021, \textit{ARA\&A}, 59, 21.
+\bibitem{arcavi2014} Arcavi, I., Gal-Yam, A., Sullivan, M., et al.\ 2014, \textit{ApJ}, 793, 38.
+\bibitem{french2016} French, K.~D., Arcavi, I., \& Zabludoff, A.\ 2016, \textit{ApJL}, 818, L21.
+\bibitem{mattila2018} Mattila, S., P\'erez-Torres, M., Efstathiou, A., et al.\ 2018, \textit{Science}, 361, 482.
+\bibitem{jiang2021} Jiang, N., Wang, T., Hu, X., et al.\ 2021, \textit{ApJS}, 252, 32.
+\bibitem{masterson2024} Masterson, M., De, K., Panagiotou, C., et al.\ 2024, \textit{ApJ}, 961, 211.
+\bibitem{lu2016} Lu, W., Kumar, P., \& Evans, N.~J.\ 2016, \textit{MNRAS}, 458, 575.
+\bibitem{vanvelzen2016} van Velzen, S., Mendez, A.~J., Krolik, J.~H., \& Gorjian, V.\ 2016, \textit{ApJ}, 829, 19.
+\bibitem{mainzer2014} Mainzer, A., Bauer, J., Cutri, R.~M., et al.\ 2014, \textit{ApJ}, 792, 30.
+\bibitem{stern2012} Stern, D., Assef, R.~J., Benford, D.~J., et al.\ 2012, \textit{ApJ}, 753, 30.
+\bibitem{mcconnell2013} McConnell, N.~J., \& Ma, C.-P.\ 2013, \textit{ApJ}, 764, 184.
+\bibitem{gordon2021} Gordon, Y.~A., Boyce, M.~M., O'Dea, C.~P., et al.\ 2021, \textit{ApJS}, 255, 30.
+\bibitem{kauffmann2003} Kauffmann, G., Heckman, T.~M., Tremonti, C., et al.\ 2003, \textit{MNRAS}, 346, 1055.
+\bibitem{stein2021} Stein, R., van Velzen, S., Kowalski, M., et al.\ 2021, \textit{Nature Astronomy}, 5, 510.
+\bibitem{somalwar2022} Somalwar, J.~J., Ravi, V., Dong, D.~Z., et al.\ 2022, \textit{ApJ}, 929, 184.
+\bibitem{gehrels1986} Gehrels, N.\ 1986, \textit{ApJ}, 303, 336.
+\bibitem{yao2023} Yao, Y., Ravi, V., Gezari, S., et al.\ 2023, \textit{ApJL}, 955, L6.
+\bibitem{cendes2022} Cendes, Y., Berger, E., Alexander, K.~D., et al.\ 2022, \textit{ApJ}, 938, 28.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,41 @@
+{
+  "n_targets_searched": 15,
+  "n_unique_pre_discovery_nights": 130,
+  "n_detectable_precovery_gems": 3,
+  "n_marginal_stack_candidates": 8,
+  "top_gems": [
+    {
+      "des": "2024 YR4",
+      "instrument": "Subaru/HSC",
+      "years_before_disc": 8.38,
+      "mjd": 57609.4128703704,
+      "v_pred": 22.9,
+      "survey_lim_mag": 24.8,
+      "mag_margin": 1.27,
+      "unc_3sig_arcsec": 17.5,
+      "n_exposures_that_night": 1
+    },
+    {
+      "des": "2024 YR4",
+      "instrument": "Subaru/HSC",
+      "years_before_disc": 8.4,
+      "mjd": 57602.5384375,
+      "v_pred": 23.54,
+      "survey_lim_mag": 24.8,
+      "mag_margin": 0.4,
+      "unc_3sig_arcsec": 13.6,
+      "n_exposures_that_night": 5
+    },
+    {
+      "des": "2021 GX9",
+      "instrument": "CTIO-4m/DECam",
+      "years_before_disc": 0.02,
+      "mjd": 59299.1932362648,
+      "v_pred": 23.18,
+      "survey_lim_mag": 23.6,
+      "mag_margin": 0.38,
+      "unc_3sig_arcsec": 0.5,
+      "n_exposures_that_night": 4
+    }
+  ]
+}

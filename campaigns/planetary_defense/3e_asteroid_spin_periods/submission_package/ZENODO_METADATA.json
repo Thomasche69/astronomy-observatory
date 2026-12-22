@@ -1,0 +1,39 @@
+{
+  "title": "First-Time Rotation Periods and Shape Constraints for Seven Asteroids from Continuous NASA TESS Photometry",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-22",
+  "creators": [
+    {
+      "name": "Chen, Thomas L.",
+      "affiliation": "Independent Archival Astrophysics Observatory",
+      "orcid": "0009-0003-6797-0618"
+    }
+  ],
+  "description": "We report seven first-ever, secure (U=3) synodic rotation periods and minimum triaxial shape elongations (a/b) for previously unmeasured minor planets — including the Mars-Crossing asteroid (409800) 2006 HP29 and six Main-Belt asteroids — extracted from continuous 61–114 hr NASA TESS (MPC code C57) 200-second Full-Frame Image sequences during Sectors 71 (October 2023) and 91 (April 2025). Using exact TESS-centric JPL Horizons ephemerides, asteroid-free local static sky subtraction, dead-pixel quality vetting, and light-travel-time-corrected two-harmonic Fourier modeling with bootstrap uncertainties and split-half phase-coherence verification, we calibrate the pipeline to 0.36 s accuracy against benchmark (852) Wladilena (P_meas = 4.6133 +/- 0.0017 hr vs. P_lit = 4.6134 hr) and establish secure periods for (409800) 2006 HP29 (4.8967 +/- 0.0067 hr, Amp = 0.537 mag, a/b >= 1.59), (8242) Joshemery (16.1989 +/- 0.0185 hr), (4237) Raushenbakh (4.1941 +/- 0.0022 hr), (43653) 2002 EJ92 (6.3260 +/- 0.0076 hr), (115362) 2003 SN250 (3.4082 +/- 0.0050 hr), (43083) Frankconrad (3.0566 +/- 0.0025 hr), and (6888) 1971 BD3 (9.7504 +/- 0.0240 hr). Includes the complete manuscript PDF, LaTeX source, and 9 ALCDEF v2.0 photometry files (7 discoveries + 2 benchmarks).",
+  "keywords": [
+    "Asteroids",
+    "Asteroid Rotation Periods",
+    "NASA TESS",
+    "Space-Based Photometry",
+    "ALCDEF",
+    "Mars-Crossing Asteroids",
+    "Planetary Defense",
+    "Astrophysics - Earth and Planetary Astrophysics"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "files_to_upload": [
+    "tess_7_asteroid_rotation_periods.pdf",
+    "tess_7_asteroid_rotation_periods.tex",
+    "alcdef_ready/alcdef_409800_S91.txt",
+    "alcdef_ready/alcdef_8242_S91.txt",
+    "alcdef_ready/alcdef_4237_S91.txt",
+    "alcdef_ready/alcdef_43653_S91.txt",
+    "alcdef_ready/alcdef_115362_S71.txt",
+    "alcdef_ready/alcdef_43083_S91.txt",
+    "alcdef_ready/alcdef_6888_S91.txt",
+    "alcdef_ready/alcdef_852_S91.txt",
+    "alcdef_ready/alcdef_2052_S91.txt"
+  ]
+}

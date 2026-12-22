@@ -1,0 +1,82 @@
+==============================================================================
+THE ASTRONOMER'S TELEGRAM — SUBMISSION DRAFT (READY TO POST)
+==============================================================================
+Title: Discovery of a 2017 Dust-Obscured Nuclear Mid-IR Outburst (79-sigma Pixel Diff)
+       and Monotonic 4-Epoch VLASS 3 GHz Radio Fade (-60%, 8.4-sigma) in the Pure
+       Star-Forming LIRG CGCG 009-041 (IRAS 10243-0017)
+
+Authors: Thomas L. Chen (Independent Archival Astrophysics Observatory)
+Subjects: Infrared, Radio, Optical, Tidal Disruption Events, Transients, AGN
+==============================================================================
+
+During a blind 10.5-year (2014-2024) NASA NEOWISE-R infrared-first nuclear
+outburst survey of 1,250 nearby SDSS DR17 post-starburst (E+A) and dust-rich
+star-forming/LIRG galaxies (1,147 analyzed; 12,044 effective galaxy-years;
+which blindly recovered Jiang et al. 2021 MirONG J112916.12+513123.5 to
+0.01 mag and TDE 2018hyz), we discovered a previously unreported, symmetric
+May 2017 nuclear mid-infrared eruption followed by a co-spatial 7-year 3 GHz
+radio synchrotron fade in the nearby star-forming LIRG CGCG 009-041
+(IRAS 10243-0017 / PGC 30703 / SDSS J102654.60-003229.4; RA = 10:26:54.60,
+Dec = -00:32:29.4 J2000; z = 0.03457, d_L = 152.0 Mpc).
+
+1. Pre-Flare Pure Star-Forming Host & Heavy Nuclear Extinction (SDSS DR17):
+Archival SDSS DR17 spectroscopy (Plate 272, MJD 51941, Fiber 102; S/N = 42.0)
+places CGCG 009-041 deep inside the Kauffmann et al. (2003) pure H II
+star-forming locus (log10([O III]/Hbeta) = -0.624, log10([N II]/Halpha) = -0.418,
+bptclass = 1) with no pre-existing optical AGN. Strong Balmer absorption
+(Lick Hdelta_A = +3.99 A) and a steep Balmer decrement (Halpha/Hbeta = 5.95,
+implying A_V ~ 2.3 mag nuclear dust extinction) accompany a central velocity
+dispersion sigma_* = 113.9 km/s (log10(M_BH/M_sun) = 6.94, well inside the
+Hills tidal disruption limit).
+
+2. May 2017 Mid-IR Eruption & Direct NASA L1b Pixel Difference Proof:
+After six years of quiescent stability across AllWISE (2010: W1=11.60, W2=11.44)
+and NEOWISE-R (2014-2016: W1=11.623+/-0.017, W2=11.494+/-0.027, W1-W2=+0.125),
+the nucleus erupted sharply to a peak at MJD 57885.3 (2017 May 12) across 12/12
+unflagged exposures (cc_flags=0000, ph_qual=AA, median offset 0.10"), reaching
+Delta W2 = +0.428 mag (9.53-sigma), Delta W1 = +0.172 mag (5.09-sigma;
+10.81-sigma combined; W1-W2 jumping +0.125 -> +0.385; 4 consecutive visits
+>= 3-sigma), before decaying smoothly over 2.5 yr back to a flat 2020-2024 floor.
+Host-subtracted blackbody fitting yields T_dust = 773 K, R_dust = 0.053 pc,
+L_dust = 6.8e42 erg/s, and integrated radiated energy E_IR = 2.8e50 erg.
+Direct WCS-registered NASA NEOWISE-R Level-1b pixel difference imaging
+(May 2017 minus 2014-2016 reference) confirms a +79.2-sigma W2 nuclear residual
+(Delta W2 = 0.418 mag, centroid offset 0.26") and +111.3-sigma W1 residual
+(Delta W1 = 0.208 mag, offset 0.76"; 136.6-sigma combined), fading cleanly to
++41.4-sigma (W2) in May 2018 and settling to Delta W2 = 0.024 mag in 2021-2024.
+
+3. Co-Spatial 4-Epoch VLASS 3 GHz Radio Synchrotron Fade (2018-2025):
+Direct CADC SODA cutouts across all four VLA Sky Survey epochs on tile
+T10t16.J102600-003000 show a compact nuclear 3 GHz source (offset 0.17"-0.25")
+fading monotonically over seven years:
+  - VLASS 1.1 (2018-01-06, +0.65 yr post-IR): 2.978 +/- 0.143 mJy/bm (20.9-sigma, int 5"=4.17 mJy)
+  - VLASS 2.1 (2020-09-12, +3.34 yr post-IR): 1.721 +/- 0.148 mJy/bm (11.6-sigma, int 5"=3.18 mJy)
+  - VLASS 3.1 (2023-01-31, +5.72 yr post-IR): 1.231 +/- 0.143 mJy/bm ( 8.6-sigma, int 5"=2.48 mJy)
+  - VLASS 4.1 (2025-11-15, +8.51 yr post-IR): 1.199 +/- 0.158 mJy/bm ( 7.6-sigma, int 5"=3.06 mJy)
+
+This raw -60% fade (-1.78 +/- 0.21 mJy/bm, 8.35-sigma) converges directly onto
+the quiescent star-forming disk floor predicted from 1998.6 FIRST 1.4 GHz
+(F_peak = 2.04 mJy/bm x (3.0/1.4)^(-0.7) = 1.20 mJy/bm). Two nearby compact
+field radio controls in the exact same VLASS tile (J102630.15-003553.1 at 7.0'
+and J102631.62-002606.5 at 8.6') remain completely flat (V1.1/V4.1 mean ratio
+0.907, matching the known ~10% VLASS 1.1 Quick-Look scale offset and implying
+an intrinsic Jan 2018 transient excess of ~2.09 mJy/bm). The transient radio
+luminosity is nu*L_nu(3 GHz) ~ 1.5-1.7e38 erg/s, directly consistent with a
+dust-obscured radio-emitting TDE outflow (cf. Arp 299-B AT1, AT 2019dsg, VT J1548).
+
+4. X-Ray, Optical & Novelty Audit:
+A marginal 3.8-count eROSITA eRASS1 soft X-ray source (1eRASS J102654.9-003223,
+DetLike0 = 6.33, F_0.2-2.3 keV = 4.46e-14 erg/s/cm^2, L_X = 1.23e41 erg/s)
+lies 8.5" NE (~1.3-sigma astrometric match). Post-flare IRSA ZTF DR monitoring
+(743 epochs, 2018-2025) shows a completely flat nucleus (g = 16.62, r = 15.83).
+CGCG 009-041 has zero matches in Jiang et al. (2021) MirONG (narrowly below
+their Delta W2 >= 0.5 mag cut), Masterson et al. (2024) WTP, Milliquas v8,
+SIMBAD, or IAU TNS (off-nuclear SN 2020afja occurred 14" SW in Oct 2020,
+3.5 yr after the nuclear IR flare, and did not brighten the nucleus).
+
+Follow-up multi-frequency radio continuum observations and optical/NIR
+spectroscopy (to search for transient coronal lines such as [Fe X]/[Fe XIV]
+or persistent broad Balmer emission) are encouraged. Full analysis, pixel-diff
+stamps, 4-epoch VLASS cutouts, and machine-readable tables are archived at
+https://doi.org/10.5281/zenodo.25516086.
+==============================================================================

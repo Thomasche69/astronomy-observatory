@@ -75,9 +75,9 @@
         "snr": 10.0
       }
     },
-    "ult_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/submission_package/harmonized_figs/ULTIMATE_HARM_TIC_72668830_TOI-4296.png",
-    "dv_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/submission_package/harmonized_figs/NASA_DV_MCMC_HARM_TIC_72668830_TOI-4296.png",
-    "tri_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/submission_package/harmonized_figs/TRICERATOPS_HARM_TIC_72668830_TOI-4296.png"
+    "ult_png": "results/submission_package/harmonized_figs/ULTIMATE_HARM_TIC_72668830_TOI-4296.png",
+    "dv_png": "results/submission_package/harmonized_figs/NASA_DV_MCMC_HARM_TIC_72668830_TOI-4296.png",
+    "tri_png": "results/submission_package/harmonized_figs/TRICERATOPS_HARM_TIC_72668830_TOI-4296.png"
   },
   "374908396": {
     "box_dep": 1186.2,
@@ -160,8 +160,8 @@
         "snr": 14.8
       }
     },
-    "ult_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/submission_package/harmonized_figs/ULTIMATE_HARM_TIC_374908396_TOI-6621.png",
-    "dv_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/submission_package/harmonized_figs/NASA_DV_MCMC_HARM_TIC_374908396_TOI-6621.png",
-    "tri_png": "/Users/xiaomeiwang/Desktop/Astronomy/results/submission_package/harmonized_figs/TRICERATOPS_HARM_TIC_374908396_TOI-6621.png"
+    "ult_png": "results/submission_package/harmonized_figs/ULTIMATE_HARM_TIC_374908396_TOI-6621.png",
+    "dv_png": "results/submission_package/harmonized_figs/NASA_DV_MCMC_HARM_TIC_374908396_TOI-6621.png",
+    "tri_png": "results/submission_package/harmonized_figs/TRICERATOPS_HARM_TIC_374908396_TOI-6621.png"
   }
 }

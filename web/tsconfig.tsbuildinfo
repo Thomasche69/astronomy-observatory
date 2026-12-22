@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/ui/animated-tabs.tsx","./src/components/ui/number-ticker.tsx","./src/components/ui/orbital-hero-section.tsx","./src/components/ui/spotlight.tsx","./src/data/findings.ts","./src/lib/utils.ts"],"version":"5.9.3"}

@@ -1,0 +1,203 @@
+{
+  "n_sentry_virtual_impactors": 2283,
+  "n_scout_live_neocp": 45,
+  "n_scout_high_neo_score_ge_75": 29,
+  "n_close_approaches_lt_15ld_2027": 220,
+  "n_sub_lunar_approaches_lt_1ld": 15,
+  "n_orbits_propagated": 47,
+  "n_short_arc_precovery_targets": 29,
+  "top_sentry": [
+    {
+      "des": "29075",
+      "ps_cum": -0.99,
+      "ts_max": 0,
+      "ip": 0.0003307,
+      "diameter_km": 1.3,
+      "energy_mt": 115781.82,
+      "impact_range": "2880-2880"
+    },
+    {
+      "des": "101955",
+      "ps_cum": -1.4,
+      "ts_max": 0,
+      "ip": 0.000571699999999996,
+      "diameter_km": 0.49,
+      "energy_mt": 3082.03,
+      "impact_range": "2178-2290"
+    },
+    {
+      "des": "2008 JL3",
+      "ps_cum": -2.34,
+      "ts_max": 0,
+      "ip": 0.0001713339431,
+      "diameter_km": 0.03,
+      "energy_mt": 0.86,
+      "impact_range": "2027-2126"
+    },
+    {
+      "des": "1979 XB",
+      "ps_cum": -2.68,
+      "ts_max": 0,
+      "ip": 8.515158e-07,
+      "diameter_km": 0.66,
+      "energy_mt": 32258.07,
+      "impact_range": "2056-2113"
+    },
+    {
+      "des": "2000 SG344",
+      "ps_cum": -2.76,
+      "ts_max": 0,
+      "ip": 0.002743395186,
+      "diameter_km": 0.037,
+      "energy_mt": 1.05,
+      "impact_range": "2069-2122"
+    },
+    {
+      "des": "2026 XQ5",
+      "ps_cum": -2.87,
+      "ts_max": 0,
+      "ip": 0.00526066269,
+      "diameter_km": 0.01,
+      "energy_mt": 0.03,
+      "impact_range": "2033-2116"
+    },
+    {
+      "des": "2010 RF12",
+      "ps_cum": -2.96,
+      "ts_max": 0,
+      "ip": 0.102637259069,
+      "diameter_km": 0.0071,
+      "energy_mt": 0.01,
+      "impact_range": "2095-2122"
+    },
+    {
+      "des": "2007 FT3",
+      "ps_cum": -3.0,
+      "ts_max": 0,
+      "ip": 7.744342e-07,
+      "diameter_km": 0.341,
+      "energy_mt": 2683.26,
+      "impact_range": "2030-2119"
+    }
+  ],
+  "top_scout_neocp": [
+    {
+      "objectName": "C473MD1",
+      "neoScore": 95.0,
+      "phaScore": 40.0,
+      "H": 15.4,
+      "est_diam_m": 2954.3,
+      "caDist_ld": NaN,
+      "Vmag": 16.3,
+      "arc_hr": 0.11
+    },
+    {
+      "objectName": "orB0905",
+      "neoScore": 100.0,
+      "phaScore": 35.0,
+      "H": 20.6,
+      "est_diam_m": 269.4,
+      "caDist_ld": NaN,
+      "Vmag": 19.4,
+      "arc_hr": 0.26
+    },
+    {
+      "objectName": "CFAQ2H2",
+      "neoScore": 84.0,
+      "phaScore": 26.0,
+      "H": 16.7,
+      "est_diam_m": 1623.5,
+      "caDist_ld": NaN,
+      "Vmag": 21.5,
+      "arc_hr": 0.25
+    },
+    {
+      "objectName": "ZTF10IL",
+      "neoScore": 92.0,
+      "phaScore": 21.0,
+      "H": 16.1,
+      "est_diam_m": 2140.2,
+      "caDist_ld": NaN,
+      "Vmag": 17.9,
+      "arc_hr": 0.21
+    },
+    {
+      "objectName": "P12u0IM",
+      "neoScore": 97.0,
+      "phaScore": 14.0,
+      "H": 28.7,
+      "est_diam_m": 6.5,
+      "caDist_ld": 0.02,
+      "Vmag": 23.1,
+      "arc_hr": 0.25
+    },
+    {
+      "objectName": "ZTF10Ig",
+      "neoScore": 100.0,
+      "phaScore": 8.0,
+      "H": 23.6,
+      "est_diam_m": 67.7,
+      "caDist_ld": 4.6,
+      "Vmag": 20.5,
+      "arc_hr": 0.02
+    }
+  ],
+  "closest_2027_flybys": [
+    {
+      "des": "2026 XN5",
+      "cd": "2026-Dec-07 14:17",
+      "dist_ld": 0.085,
+      "v_rel": 13.4893399065456,
+      "est_diam_m": 3.9
+    },
+    {
+      "des": "2026 YJ1",
+      "cd": "2026-Dec-18 01:48",
+      "dist_ld": 0.19,
+      "v_rel": 9.19866955235147,
+      "est_diam_m": 4.3
+    },
+    {
+      "des": "2026 XC1",
+      "cd": "2026-Dec-03 13:56",
+      "dist_ld": 0.367,
+      "v_rel": 10.7851032840937,
+      "est_diam_m": 4.1
+    },
+    {
+      "des": "2026 XB5",
+      "cd": "2026-Dec-08 22:35",
+      "dist_ld": 0.398,
+      "v_rel": 17.315766104496,
+      "est_diam_m": 4.9
+    },
+    {
+      "des": "2026 XF1",
+      "cd": "2026-Dec-07 03:34",
+      "dist_ld": 0.508,
+      "v_rel": 10.4452534738698,
+      "est_diam_m": 6.7
+    },
+    {
+      "des": "2026 WZ4",
+      "cd": "2026-Dec-04 23:17",
+      "dist_ld": 0.51,
+      "v_rel": 12.12566982615,
+      "est_diam_m": 14.5
+    },
+    {
+      "des": "2026 YN",
+      "cd": "2026-Dec-16 05:10",
+      "dist_ld": 0.527,
+      "v_rel": 6.07744359187843,
+      "est_diam_m": 5.6
+    },
+    {
+      "des": "2026 XT4",
+      "cd": "2026-Dec-14 01:00",
+      "dist_ld": 0.59,
+      "v_rel": 4.92465242389611,
+      "est_diam_m": 10.0
+    }
+  ]
+}

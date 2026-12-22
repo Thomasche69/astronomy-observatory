@@ -1,0 +1,891 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-12-22T05:42:48.460343+00:00",
+  "survey": {
+    "total_galaxies_queried": 1250,
+    "ea_queried": 800,
+    "lirg_queried": 450,
+    "total_galaxies_analyzed": 1147,
+    "ea_analyzed": 757,
+    "lirg_analyzed": 390,
+    "insufficient_data": 103,
+    "baseline_years": 10.5,
+    "nominal_galaxy_years": 13125.0,
+    "effective_galaxy_years_total": 12043.5,
+    "effective_galaxy_years_ea": 7948.5,
+    "effective_galaxy_years_lirg": 4095.0,
+    "class_counts_by_sample": {
+      "DUSTY_STARBURST_LIRG": {
+        "COMPACT_DUALBAND_TDE_ECHO": 1,
+        "INSUFFICIENT_DATA": 60,
+        "QUIESCENT_FLAT": 387,
+        "SINGLE_VISIT_GLINT": 0,
+        "STRONG_MIRONG_FLARE": 2,
+        "VARIABLE_OR_AGN_BASE": 0
+      },
+      "E+A_POST_STARBURST": {
+        "COMPACT_DUALBAND_TDE_ECHO": 2,
+        "INSUFFICIENT_DATA": 43,
+        "QUIESCENT_FLAT": 675,
+        "SINGLE_VISIT_GLINT": 6,
+        "STRONG_MIRONG_FLARE": 0,
+        "VARIABLE_OR_AGN_BASE": 74
+      }
+    },
+    "class_counts_total": {
+      "QUIESCENT_FLAT": 1062,
+      "INSUFFICIENT_DATA": 103,
+      "VARIABLE_OR_AGN_BASE": 74,
+      "SINGLE_VISIT_GLINT": 6,
+      "COMPACT_DUALBAND_TDE_ECHO": 3,
+      "STRONG_MIRONG_FLARE": 2
+    },
+    "ea_median_z": 0.0829,
+    "lirg_median_z": 0.0283,
+    "ea_median_w2_rms": 0.043,
+    "lirg_median_w2_rms": 0.0185
+  },
+  "benchmarks": [
+    {
+      "name": "TDE 2019qiz",
+      "expected": "STRONG_MIRONG_FLARE",
+      "observed": "STRONG_MIRONG_FLARE",
+      "passed": true,
+      "dw2_mag": 2.404,
+      "snr_w2": 65.03,
+      "t_dust_k": 759.0,
+      "log10_e_ir_erg": 50.86
+    },
+    {
+      "name": "TDE 2019dsg",
+      "expected": "STRONG_MIRONG_FLARE",
+      "observed": "STRONG_MIRONG_FLARE",
+      "passed": true,
+      "dw2_mag": 1.4892,
+      "snr_w2": 30.47,
+      "t_dust_k": 904.0,
+      "log10_e_ir_erg": 51.23
+    },
+    {
+      "name": "TDE 2021ehb",
+      "expected": "QUIESCENT_FLAT",
+      "observed": "QUIESCENT_FLAT",
+      "passed": true,
+      "dw2_mag": 0.038,
+      "snr_w2": 0.85,
+      "t_dust_k": null,
+      "log10_e_ir_erg": null
+    }
+  ],
+  "discoveries_catalog": [
+    {
+      "gal_id": "SDSS_J172d3172+51d5232",
+      "common_name": "MCG 9-19-087 (SDSS J112916.12+513123.5)",
+      "sample_group": "DUSTY_STARBURST_LIRG",
+      "novelty_status": "BLIND_REDISCOVERY",
+      "literature_id": "Jiang+21 MirONG J112916.12+513123.5",
+      "ra_deg": 172.31719,
+      "dec_deg": 51.52321,
+      "z_spec": 0.03286,
+      "dl_mpc": 144.3,
+      "vel_disp_kms": 130.1,
+      "log10_mbh_msun": 7.27,
+      "bptclass": 3,
+      "peak_mjd": 57872.3,
+      "w1_base": 11.88,
+      "w2_base": 11.711,
+      "dw1_mag": 0.203,
+      "dw2_mag": 0.736,
+      "delta_w1_w2": 0.518,
+      "snr_w1": 5.6,
+      "snr_w2": 19.01,
+      "snr_comb": 19.82,
+      "n_visits_w2_3sig": 14,
+      "t_dust_k": 561,
+      "log10_l_dust_erg_s": 42.91,
+      "log10_e_ir_erg": 50.8,
+      "r_dust_pc": 0.1095,
+      "in_jiang21_mirong": true,
+      "pixel_diff_w2_snr": null,
+      "pixel_diff_w1_snr": null,
+      "vlass_4epoch_summary": "Persistent AGN/MirONG radio host",
+      "ztf_dr_n_verified": null
+    },
+    {
+      "gal_id": "SDSS_J156d7275-00d5415",
+      "common_name": "CGCG 009-041 / IRAS 10243-0017 (SDSS J102654.60-003229.4)",
+      "sample_group": "DUSTY_STARBURST_LIRG",
+      "novelty_status": "NOVEL_DISCOVERY_FLAGSHIP",
+      "literature_id": "UNREPORTED (off-nuclear SN 2020afja 14\" SW unrelated)",
+      "ra_deg": 156.72749,
+      "dec_deg": -0.5415,
+      "z_spec": 0.03457,
+      "dl_mpc": 152.0,
+      "vel_disp_kms": 113.9,
+      "log10_mbh_msun": 6.94,
+      "bptclass": 1,
+      "peak_mjd": 57885.3,
+      "w1_base": 11.623,
+      "w2_base": 11.494,
+      "dw1_mag": 0.172,
+      "dw2_mag": 0.427,
+      "delta_w1_w2": 0.26,
+      "snr_w1": 5.09,
+      "snr_w2": 9.53,
+      "snr_comb": 10.81,
+      "n_visits_w2_3sig": 4,
+      "t_dust_k": 773,
+      "log10_l_dust_erg_s": 42.83,
+      "log10_e_ir_erg": 50.45,
+      "r_dust_pc": 0.0526,
+      "in_jiang21_mirong": false,
+      "pixel_diff_w2_snr": 79.18,
+      "pixel_diff_w1_snr": 111.33,
+      "vlass_4epoch_summary": "Transient nuclear fade 2.98->1.72->1.23->1.20 mJy/bm (-60%, 8.4s)",
+      "ztf_dr_n_verified": 743
+    },
+    {
+      "gal_id": "SDSS_J151d7120+01d6928",
+      "common_name": "SDSS J100650.87+014134.0",
+      "sample_group": "E+A_POST_STARBURST",
+      "novelty_status": "BLIND_REDISCOVERY",
+      "literature_id": "TDE 2018hyz (ZTF18acpdvos / AT 2018hyz)",
+      "ra_deg": 151.71195,
+      "dec_deg": 1.69278,
+      "z_spec": 0.04573,
+      "dl_mpc": 202.7,
+      "vel_disp_kms": 59.2,
+      "log10_mbh_msun": 5.34,
+      "bptclass": 2,
+      "peak_mjd": 58446.8,
+      "w1_base": 14.126,
+      "w2_base": 14.038,
+      "dw1_mag": 0.256,
+      "dw2_mag": 0.402,
+      "delta_w1_w2": 0.169,
+      "snr_w1": 7.57,
+      "snr_w2": 3.77,
+      "snr_comb": 8.46,
+      "n_visits_w2_3sig": 1,
+      "t_dust_k": 1279,
+      "log10_l_dust_erg_s": 42.15,
+      "log10_e_ir_erg": 49.4,
+      "r_dust_pc": 0.0088,
+      "in_jiang21_mirong": false,
+      "pixel_diff_w2_snr": null,
+      "pixel_diff_w1_snr": null,
+      "vlass_4epoch_summary": "Famous late-time relativistic radio outflow (Cendes+22)",
+      "ztf_dr_n_verified": 638
+    },
+    {
+      "gal_id": "SDSS_J217d0189+01d0063",
+      "common_name": "IC 1011 (SDSS J142804.54+010022.8)",
+      "sample_group": "DUSTY_STARBURST_LIRG",
+      "novelty_status": "NOVEL_SECONDARY_DECAY",
+      "literature_id": "UNREPORTED (2014 early-NEOWISE decay into 6-yr floor)",
+      "ra_deg": 217.0189,
+      "dec_deg": 1.00634,
+      "z_spec": 0.02574,
+      "dl_mpc": 112.4,
+      "vel_disp_kms": 97.8,
+      "log10_mbh_msun": 6.57,
+      "bptclass": 1,
+      "peak_mjd": 56685.2,
+      "w1_base": 11.837,
+      "w2_base": 11.731,
+      "dw1_mag": 0.122,
+      "dw2_mag": 0.228,
+      "delta_w1_w2": 0.102,
+      "snr_w1": 3.63,
+      "snr_w2": 5.58,
+      "snr_comb": 6.65,
+      "n_visits_w2_3sig": 2,
+      "t_dust_k": 1056,
+      "log10_l_dust_erg_s": 42.23,
+      "log10_e_ir_erg": 49.65,
+      "r_dust_pc": 0.0142,
+      "in_jiang21_mirong": false,
+      "pixel_diff_w2_snr": null,
+      "pixel_diff_w1_snr": null,
+      "vlass_4epoch_summary": "FIRST/NVSS star-forming disk",
+      "ztf_dr_n_verified": null
+    },
+    {
+      "gal_id": "SDSS_J170d7756+02d0485",
+      "common_name": "SDSS J112306.14+020254.8",
+      "sample_group": "E+A_POST_STARBURST",
+      "novelty_status": "NOVEL_DISCOVERY_FLAGSHIP",
+      "literature_id": "UNREPORTED (0 hits TNS/Jiang+21/WTP/Milliquas/SIMBAD)",
+      "ra_deg": 170.7756,
+      "dec_deg": 2.04855,
+      "z_spec": 0.13783,
+      "dl_mpc": 650.3,
+      "vel_disp_kms": 147.9,
+      "log10_mbh_msun": 7.58,
+      "bptclass": -1,
+      "peak_mjd": 60083.7,
+      "w1_base": 14.088,
+      "w2_base": 13.763,
+      "dw1_mag": 0.125,
+      "dw2_mag": 0.215,
+      "delta_w1_w2": 0.167,
+      "snr_w1": 3.39,
+      "snr_w2": 4.42,
+      "snr_comb": 5.57,
+      "n_visits_w2_3sig": 1,
+      "t_dust_k": 949,
+      "log10_l_dust_erg_s": 42.89,
+      "log10_e_ir_erg": 50.09,
+      "r_dust_pc": 0.0377,
+      "in_jiang21_mirong": false,
+      "pixel_diff_w2_snr": 7.51,
+      "pixel_diff_w1_snr": 12.29,
+      "vlass_4epoch_summary": "Radio-quiet across all 4 VLASS epochs 2018-2025 (<0.38-0.62 mJy)",
+      "ztf_dr_n_verified": 602
+    }
+  ],
+  "flagship_1_cgcg009_041": {
+    "names": [
+      "CGCG 009-041",
+      "IRAS 10243-0017",
+      "PGC 30703",
+      "SDSS J102654.60-003229.4"
+    ],
+    "ra_deg": 156.72749,
+    "dec_deg": -0.5415,
+    "ra_hms": "10:26:54.60",
+    "dec_dms": "-00:32:29.4",
+    "z_spec": 0.03457,
+    "dl_mpc": 152.0,
+    "sdss_plate_mjd_fiber": [
+      272,
+      51941,
+      102
+    ],
+    "sdss_snr": 42.0,
+    "vel_disp_kms": 113.9,
+    "log10_mbh_msun": 6.94,
+    "bpt": {
+      "log_oiii_hb": -0.624,
+      "log_nii_ha": -0.418,
+      "ha_hb_decrement": 5.947,
+      "av_balmer_mag_approx": 2.3,
+      "lick_hd_a_A": 3.99,
+      "bptclass": 1
+    },
+    "neowise_catalog": {
+      "allwise_2010_w1": 11.6,
+      "allwise_2010_w2": 11.44,
+      "w1_base": 11.623,
+      "w2_base": 11.494,
+      "w2_base_rms": 0.027,
+      "peak_mjd": 57885.3,
+      "peak_date_utc": "2017-05-12",
+      "peak_n_frames_clean": 12,
+      "peak_med_sep_arcsec": 0.1,
+      "dw1_mag": 0.172,
+      "dw2_mag": 0.428,
+      "snr_w1": 5.09,
+      "snr_w2": 9.53,
+      "snr_comb": 10.81,
+      "n_visits_w2_3sig": 4,
+      "w1_w2_jump": [
+        0.125,
+        0.385
+      ],
+      "t_dust_k": 773,
+      "log10_l_dust_erg_s": 42.83,
+      "l_dust_erg_s": 6.8e+42,
+      "log10_e_ir_erg": 50.45,
+      "e_ir_erg": 2.8e+50,
+      "r_dust_pc": 0.053
+    },
+    "neowise_pixel_diff": {
+      "w1": {
+        "peak": {
+          "snr_pixel": 111.33,
+          "delta_mag_pixel": 0.208,
+          "centroid_dra_arcsec": 0.43,
+          "centroid_ddec_arcsec": -0.63,
+          "centroid_sep_arcsec": 0.76
+        },
+        "decay": {
+          "snr_pixel": 38.07,
+          "delta_mag_pixel": 0.079,
+          "centroid_dra_arcsec": 0.87,
+          "centroid_ddec_arcsec": -0.91,
+          "centroid_sep_arcsec": 1.26
+        },
+        "null": {
+          "snr_pixel": 4.51,
+          "delta_mag_pixel": 0.006,
+          "centroid_dra_arcsec": -0.32,
+          "centroid_ddec_arcsec": 1.02,
+          "centroid_sep_arcsec": 1.07
+        }
+      },
+      "w2": {
+        "peak": {
+          "snr_pixel": 79.18,
+          "delta_mag_pixel": 0.418,
+          "centroid_dra_arcsec": 0.02,
+          "centroid_ddec_arcsec": 0.26,
+          "centroid_sep_arcsec": 0.26
+        },
+        "decay": {
+          "snr_pixel": 41.44,
+          "delta_mag_pixel": 0.197,
+          "centroid_dra_arcsec": 0.13,
+          "centroid_ddec_arcsec": 0.42,
+          "centroid_sep_arcsec": 0.44
+        },
+        "null": {
+          "snr_pixel": 5.15,
+          "delta_mag_pixel": 0.024,
+          "centroid_dra_arcsec": -0.27,
+          "centroid_ddec_arcsec": 2.95,
+          "centroid_sep_arcsec": 2.96
+        }
+      }
+    },
+    "neowise_pixel_diff_combined_snr": 136.6,
+    "vlass_4epoch_radio": [
+      {
+        "epoch": "VLASS1.1",
+        "obs_id": "VLASS1.1.T10t16.J102600-003000",
+        "date_obs": "2018-01-06",
+        "file": "VLASS1.1.ql.T10t16.J102600-003000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+        "bmaj_arcsec": 2.92,
+        "bmin_arcsec": 2.35,
+        "peak_mjy_beam": 2.978,
+        "rms_mjy_beam": 0.143,
+        "snr_peak": 20.89,
+        "int_5as_mjy": 4.169,
+        "int_err_mjy": 0.449,
+        "peak_sep_arcsec": 0.25,
+        "upper_limit_3sig_mjy": 0.428
+      },
+      {
+        "epoch": "VLASS2.1",
+        "obs_id": "VLASS2.1.T10t16.J102600-003000",
+        "date_obs": "2020-09-12",
+        "file": "VLASS2.1.se.T10t16.J102600-003000.06.2048.v1.I.iter3.image.pbcor.tt0.subim.fits",
+        "bmaj_arcsec": 3.04,
+        "bmin_arcsec": 2.27,
+        "peak_mjy_beam": 1.721,
+        "rms_mjy_beam": 0.148,
+        "snr_peak": 11.62,
+        "int_5as_mjy": 3.181,
+        "int_err_mjy": 0.471,
+        "peak_sep_arcsec": 0.17,
+        "upper_limit_3sig_mjy": 0.444
+      },
+      {
+        "epoch": "VLASS3.1",
+        "obs_id": "VLASS3.1.T10t16.J102600-003000",
+        "date_obs": "2023-01-31",
+        "file": "VLASS3.1.ql.T10t16.J102600-003000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+        "bmaj_arcsec": 2.79,
+        "bmin_arcsec": 2.23,
+        "peak_mjy_beam": 1.231,
+        "rms_mjy_beam": 0.143,
+        "snr_peak": 8.6,
+        "int_5as_mjy": 2.477,
+        "int_err_mjy": 0.473,
+        "peak_sep_arcsec": 0.25,
+        "upper_limit_3sig_mjy": 0.429
+      },
+      {
+        "epoch": "VLASS4.1",
+        "obs_id": "VLASS4.1.T10t16.J102600-003000",
+        "date_obs": "2025-11-15",
+        "file": "VLASS4.1.ql.T10t16.J102600-003000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+        "bmaj_arcsec": 2.79,
+        "bmin_arcsec": 2.08,
+        "peak_mjy_beam": 1.199,
+        "rms_mjy_beam": 0.158,
+        "snr_peak": 7.58,
+        "int_5as_mjy": 3.058,
+        "int_err_mjy": 0.541,
+        "peak_sep_arcsec": 0.76,
+        "upper_limit_3sig_mjy": 0.475
+      }
+    ],
+    "vlass_in_tile_controls": {
+      "tile": "T10t16.J102600-003000",
+      "control_1_J102630_003553": [
+        {
+          "epoch": "VLASS1.1",
+          "date": "2018-01-06",
+          "peak": 4.04,
+          "rms": 0.145,
+          "bmaj": 2.92,
+          "bmin": 2.35
+        },
+        {
+          "epoch": "VLASS2.1",
+          "date": "2020-09-12",
+          "peak": 4.805,
+          "rms": 0.134,
+          "bmaj": 3.04,
+          "bmin": 2.27
+        },
+        {
+          "epoch": "VLASS3.1",
+          "date": "2023-01-31",
+          "peak": 4.294,
+          "rms": 0.126,
+          "bmaj": 2.79,
+          "bmin": 2.18
+        },
+        {
+          "epoch": "VLASS4.1",
+          "date": "2025-11-15",
+          "peak": 4.281,
+          "rms": 0.146,
+          "bmaj": 2.79,
+          "bmin": 2.08
+        }
+      ],
+      "control_2_J102631_002606": [
+        {
+          "epoch": "VLASS1.1",
+          "date": "2018-01-06",
+          "peak": 1.756,
+          "rms": 0.136,
+          "bmaj": 2.92,
+          "bmin": 2.35
+        },
+        {
+          "epoch": "VLASS2.1",
+          "date": "2020-09-12",
+          "peak": 2.428,
+          "rms": 0.14,
+          "bmaj": 3.04,
+          "bmin": 2.27
+        },
+        {
+          "epoch": "VLASS3.1",
+          "date": "2023-01-31",
+          "peak": 2.284,
+          "rms": 0.139,
+          "bmaj": 2.79,
+          "bmin": 2.18
+        },
+        {
+          "epoch": "VLASS4.1",
+          "date": "2025-11-15",
+          "peak": 2.02,
+          "rms": 0.163,
+          "bmaj": 2.79,
+          "bmin": 2.08
+        }
+      ],
+      "control_v11_to_v41_ratio_mean": 0.907
+    },
+    "radio_physics": {
+      "first_1998_1p4ghz_peak_mjy": 2.04,
+      "first_1998_1p4ghz_int_mjy": 2.78,
+      "first_extrap_3ghz_alpha_m0p7_mjy": 1.2,
+      "raw_drop_v11_to_v41_mjy": 1.779,
+      "raw_drop_err_mjy": 0.213,
+      "raw_drop_sigma": 8.35,
+      "gain_corrected_v11_peak_mjy": 3.285,
+      "gain_corrected_excess_mjy": 2.086,
+      "l_nu_3ghz_raw_erg_s_hz": 4.917e+28,
+      "nu_l_nu_3ghz_raw_erg_s": 1.475e+38,
+      "nu_l_nu_3ghz_corr_erg_s": 1.73e+38
+    },
+    "erass1_xray": {
+      "name": "1eRASS J102654.9-003223",
+      "offset_arcsec": 8.5,
+      "det_like_0": 6.33,
+      "ml_cts": 3.76,
+      "ml_cts_err_minus": 1.72,
+      "ml_cts_err_plus": 2.46,
+      "flux_0p2_2p3_kev_erg_s_cm2": 4.46e-14,
+      "l_x_erg_s": 1.232e+41,
+      "interpretation": "Marginal 3.8-count soft X-ray source 8.5\" NE (~1.3-sigma astrometric match); possible late soft X-ray tail or host XRB/SF emission"
+    },
+    "ztf_dr_postflare": {
+      "n_total": 743,
+      "seasons": [
+        {
+          "season": "2018-19",
+          "mjd_min": 58199.3,
+          "mjd_max": 58619.2,
+          "n_g": 42,
+          "med_g": 16.644,
+          "mad_g": 0.069,
+          "n_r": 45,
+          "med_r": 15.849,
+          "mad_r": 0.046
+        },
+        {
+          "season": "2019-20",
+          "mjd_min": 58771.5,
+          "mjd_max": 58997.2,
+          "n_g": 30,
+          "med_g": 16.66,
+          "mad_g": 0.048,
+          "n_r": 45,
+          "med_r": 15.835,
+          "mad_r": 0.035
+        },
+        {
+          "season": "2020-21 (SN 2020afja off-nuc)",
+          "mjd_min": 59137.5,
+          "mjd_max": 59365.2,
+          "n_g": 72,
+          "med_g": 16.63,
+          "mad_g": 0.052,
+          "n_r": 82,
+          "med_r": 15.839,
+          "mad_r": 0.047
+        },
+        {
+          "season": "2021-23",
+          "mjd_min": 59500.5,
+          "mjd_max": 60097.2,
+          "n_g": 59,
+          "med_g": 16.599,
+          "mad_g": 0.065,
+          "n_r": 100,
+          "med_r": 15.83,
+          "mad_r": 0.045
+        },
+        {
+          "season": "2023-25",
+          "mjd_min": 60229.5,
+          "mjd_max": 60965.5,
+          "n_g": 68,
+          "med_g": 16.605,
+          "mad_g": 0.068,
+          "n_r": 136,
+          "med_r": 15.831,
+          "mad_r": 0.058
+        }
+      ]
+    }
+  },
+  "flagship_2_sdss_j112306": {
+    "names": [
+      "SDSS J112306.14+020254.8",
+      "SDSS_J170d7756+02d0485"
+    ],
+    "ra_deg": 170.7756,
+    "dec_deg": 2.04855,
+    "ra_hms": "11:23:06.14",
+    "dec_dms": "+02:02:54.8",
+    "z_spec": 0.13783,
+    "dl_mpc": 650.3,
+    "sdss_plate_mjd_fiber": [
+      511,
+      52636,
+      109
+    ],
+    "sdss_snr": 24.3,
+    "vel_disp_kms": 147.9,
+    "log10_mbh_msun": 7.58,
+    "sdss_lick_hd_a_A": 6.54,
+    "sdss_line_ew_A": {
+      "hdelta_abs": 6.59,
+      "hbeta_abs": 6.0,
+      "oiii5007": 0.22,
+      "halpha": 2.69
+    },
+    "neowise_catalog": {
+      "w1_base": 14.089,
+      "w2_base": 13.763,
+      "w2_base_rms": 0.018,
+      "peak_mjd": 60083.7,
+      "peak_date_utc": "2023-05-19",
+      "peak_n_frames_clean": 12,
+      "decay_mjd": 60292.0,
+      "decay_date_utc": "2023-12-04",
+      "decay_n_frames_clean": 11,
+      "return_mjd": 60450.9,
+      "return_date_utc": "2024-05-11",
+      "dw1_mag": 0.125,
+      "dw2_mag": 0.216,
+      "snr_w1": 3.39,
+      "snr_w2": 4.42,
+      "snr_comb": 5.57,
+      "w1_w2_jump": [
+        0.25,
+        0.416
+      ],
+      "t_dust_k": 949,
+      "log10_l_dust_erg_s": 42.89,
+      "l_dust_erg_s": 7.8e+42,
+      "log10_e_ir_erg": 50.09,
+      "e_ir_erg": 1.2e+50,
+      "r_dust_pc": 0.038
+    },
+    "neowise_pixel_diff": {
+      "w1": {
+        "peak": {
+          "flux_ref_dn": 1036.79,
+          "flux_diff_dn": 212.19,
+          "flux_err_dn": 17.26,
+          "snr_pixel": 12.29,
+          "delta_mag_pixel": 0.202,
+          "centroid_dra_arcsec": 0.86,
+          "centroid_ddec_arcsec": -0.3,
+          "centroid_sep_arcsec": 0.91,
+          "companion_se_snr": 0.61
+        },
+        "decay": {
+          "flux_ref_dn": 1036.79,
+          "flux_diff_dn": 99.61,
+          "flux_err_dn": 15.6,
+          "snr_pixel": 6.38,
+          "delta_mag_pixel": 0.1,
+          "centroid_dra_arcsec": -1.44,
+          "centroid_ddec_arcsec": 1.41,
+          "centroid_sep_arcsec": 2.01,
+          "companion_se_snr": 0.82
+        },
+        "null": {
+          "flux_ref_dn": 1036.79,
+          "flux_diff_dn": 18.67,
+          "flux_err_dn": 16.55,
+          "snr_pixel": 1.13,
+          "delta_mag_pixel": 0.019,
+          "centroid_dra_arcsec": null,
+          "centroid_ddec_arcsec": null,
+          "centroid_sep_arcsec": null,
+          "companion_se_snr": 2.03
+        }
+      },
+      "w2": {
+        "peak": {
+          "flux_ref_dn": 1149.61,
+          "flux_diff_dn": 438.64,
+          "flux_err_dn": 58.42,
+          "snr_pixel": 7.51,
+          "delta_mag_pixel": 0.351,
+          "centroid_dra_arcsec": -0.42,
+          "centroid_ddec_arcsec": 1.11,
+          "centroid_sep_arcsec": 1.19,
+          "companion_se_snr": 1.63
+        },
+        "decay": {
+          "flux_ref_dn": 1149.61,
+          "flux_diff_dn": 117.05,
+          "flux_err_dn": 65.5,
+          "snr_pixel": 1.79,
+          "delta_mag_pixel": 0.105,
+          "centroid_dra_arcsec": null,
+          "centroid_ddec_arcsec": null,
+          "centroid_sep_arcsec": null,
+          "companion_se_snr": 1.06
+        },
+        "null": {
+          "flux_ref_dn": 1149.61,
+          "flux_diff_dn": -51.21,
+          "flux_err_dn": 63.7,
+          "snr_pixel": -0.8,
+          "delta_mag_pixel": -0.049,
+          "centroid_dra_arcsec": null,
+          "centroid_ddec_arcsec": null,
+          "centroid_sep_arcsec": null,
+          "companion_se_snr": 0.92
+        }
+      }
+    },
+    "neowise_pixel_diff_combined_snr": 14.4,
+    "vlass_4epoch_radio": [
+      {
+        "epoch": "VLASS1.1",
+        "obs_id": "VLASS1.1.T11t18.J112200+023000",
+        "date_obs": "2018-01-12",
+        "file": "VLASS1.1.ql.T11t18.J112200+023000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits",
+        "bmaj_arcsec": 2.52,
+        "bmin_arcsec": 2.03,
+        "peak_mjy_beam": 0.258,
+        "rms_mjy_beam": 0.156,
+        "snr_peak": 1.65,
+        "int_5as_mjy": -0.607,
+        "int_err_mjy": 0.581,
+        "peak_sep_arcsec": 2.64,
+        "upper_limit_3sig_mjy": 0.469
+      },
+      {
+        "epoch": "VLASS2.1",
+        "obs_id": "VLASS2.1.T11t18.J112200+023000",
+        "date_obs": "2020-08-22",
+        "file": "VLASS2.1.ql.T11t18.J112200+023000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+        "bmaj_arcsec": 3.24,
+        "bmin_arcsec": 2.09,
+        "peak_mjy_beam": 0.176,
+        "rms_mjy_beam": 0.206,
+        "snr_peak": 0.86,
+        "int_5as_mjy": -0.954,
+        "int_err_mjy": 0.659,
+        "peak_sep_arcsec": 3.44,
+        "upper_limit_3sig_mjy": 0.617
+      },
+      {
+        "epoch": "VLASS3.1",
+        "obs_id": "VLASS3.1.T11t18.J112200+023000",
+        "date_obs": "2023-02-02",
+        "file": "VLASS3.1.ql.T11t18.J112200+023000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+        "bmaj_arcsec": 3.55,
+        "bmin_arcsec": 2.44,
+        "peak_mjy_beam": 0.235,
+        "rms_mjy_beam": 0.125,
+        "snr_peak": 1.88,
+        "int_5as_mjy": -0.197,
+        "int_err_mjy": 0.352,
+        "peak_sep_arcsec": 2.01,
+        "upper_limit_3sig_mjy": 0.375
+      },
+      {
+        "epoch": "VLASS4.1",
+        "obs_id": "VLASS4.1.T11t18.J112200+023000",
+        "date_obs": "2025-11-10",
+        "file": "VLASS4.1.ql.T11t18.J112200+023000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+        "bmaj_arcsec": 2.66,
+        "bmin_arcsec": 1.9,
+        "peak_mjy_beam": 0.496,
+        "rms_mjy_beam": 0.16,
+        "snr_peak": 3.09,
+        "int_5as_mjy": 0.039,
+        "int_err_mjy": 0.599,
+        "peak_sep_arcsec": 3.42,
+        "upper_limit_3sig_mjy": 0.481
+      }
+    ],
+    "vlass_postflare_ul_3ghz_mjy": 0.481,
+    "vlass_postflare_ul_l_nu_erg_s_hz": 2.434e+29,
+    "vlass_postflare_ul_nu_l_nu_erg_s": 7.301e+38,
+    "ztf_dr_optical_audit": {
+      "n_total": 602,
+      "seasons": [
+        {
+          "season": "2018-20",
+          "mjd_min": 58202.3,
+          "mjd_max": 59025.2,
+          "n_g": 72,
+          "med_g": 18.039,
+          "mad_g": 0.037,
+          "n_r": 100,
+          "med_r": 17.37,
+          "mad_r": 0.058
+        },
+        {
+          "season": "2020-22",
+          "mjd_min": 59149.5,
+          "mjd_max": 59742.2,
+          "n_g": 84,
+          "med_g": 18.056,
+          "mad_g": 0.045,
+          "n_r": 143,
+          "med_r": 17.368,
+          "mad_r": 0.054
+        },
+        {
+          "season": "2022-23 (pre-IR-peak)",
+          "mjd_min": 59872.5,
+          "mjd_max": 60105.2,
+          "n_g": 29,
+          "med_g": 18.013,
+          "mad_g": 0.061,
+          "n_r": 51,
+          "med_r": 17.378,
+          "mad_r": 0.035
+        },
+        {
+          "season": "2023-24 (decay)",
+          "mjd_min": 60241.5,
+          "mjd_max": 60458.2,
+          "n_g": 27,
+          "med_g": 18.042,
+          "mad_g": 0.029,
+          "n_r": 19,
+          "med_r": 17.312,
+          "mad_r": 0.082
+        },
+        {
+          "season": "2024-25 (post-return)",
+          "mjd_min": 60622.5,
+          "mjd_max": 60967.5,
+          "n_g": 15,
+          "med_g": 18.0,
+          "mad_g": 0.105,
+          "n_r": 4,
+          "med_r": 17.379,
+          "mad_r": 0.035
+        }
+      ]
+    }
+  },
+  "companion_4a_ztf25aajznaa": {
+    "oid": "ZTF25aajznaa",
+    "host_name": "SDSS J163123.64+393735.4 (GLADE+ 16331728)",
+    "ra_deg": 247.8485,
+    "dec_deg": 39.6265,
+    "ra_hms": "16:31:23.64",
+    "dec_dms": "+39:37:35.4",
+    "z": 0.2399,
+    "dl_mpc": 1202.6,
+    "nuclear_offset_arcsec": 0.29,
+    "ztf_dr_n_total": 4437,
+    "ztf_dr_delta_g": 0.982,
+    "ztf_dr_delta_r": 0.545,
+    "peak_mjd": 60750.5,
+    "peak_date_utc": "2025-03-16",
+    "alert_peak_r_ab": 19.91,
+    "m_abs_r_peak": -20.26,
+    "log10_l_opt_erg_s": 43.48,
+    "neowise_onset_mjd": 60516.3,
+    "neowise_dw2": 0.207,
+    "neowise_t_dust_k": 643,
+    "tns_30arcsec_status": "TNS_UNREPORTED",
+    "radio_xray_agn_status": "CLEAN across 18 catalogs (VLASS/FIRST/NVSS/eRASS1/4XMM/Milliquas)",
+    "classification": "Candidate Changing-Look AGN (CL-AGN) turn-on / Ambiguous Nuclear Transient (ANT)"
+  },
+  "rate_constraints": {
+    "ea_all_mir_echoes_k2": {
+      "k": 2,
+      "exposure_gal_yr": 7948.5,
+      "rate_per_gal_yr": 0.0002516,
+      "rate_lo_1sig": 8.91e-05,
+      "rate_hi_1sig": 0.0005835,
+      "rate_per_1e4_gal_yr": 2.52,
+      "rate_lo_1e4": 0.89,
+      "rate_hi_1e4": 5.83
+    },
+    "lirg_strong_mirongs_k2": {
+      "k": 2,
+      "exposure_gal_yr": 4095.0,
+      "rate_per_gal_yr": 0.0004884,
+      "rate_lo_1sig": 0.0001729,
+      "rate_hi_1sig": 0.0011326,
+      "rate_per_1e4_gal_yr": 4.88,
+      "rate_lo_1e4": 1.73,
+      "rate_hi_1e4": 11.33
+    },
+    "lirg_all_flares_k3": {
+      "k": 3,
+      "exposure_gal_yr": 4095.0,
+      "rate_per_gal_yr": 0.0007326,
+      "rate_lo_1sig": 0.0003339,
+      "rate_hi_1sig": 0.0014452,
+      "rate_per_1e4_gal_yr": 7.33,
+      "rate_lo_1e4": 3.34,
+      "rate_hi_1e4": 14.45
+    },
+    "combined_all_flares_k5": {
+      "k": 5,
+      "exposure_gal_yr": 12043.5,
+      "rate_per_gal_yr": 0.0004152,
+      "rate_lo_1sig": 0.0002358,
+      "rate_hi_1sig": 0.000696,
+      "rate_per_1e4_gal_yr": 4.15,
+      "rate_lo_1e4": 2.36,
+      "rate_hi_1e4": 6.96
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Two Uncatalogued Short-Period Inner Planet Candidates in Multi-Planet TESS Systems TOI-4296 (TIC 72668830) and TOI-6621 (TIC 374908396)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-22",
+  "creators": [
+    {
+      "name": "Chen, Thomas L.",
+      "affiliation": "Independent Archival Astrophysics Observatory",
+      "orcid": "0009-0003-6797-0618"
+    }
+  ],
+  "description": "We present the discovery, multi-year TESS vetting, canonical 6-parameter Mandel-Agol MCMC modeling, and 5-million-draw TRICERATOPS statistical validation of two uncatalogued short-period inner sibling planet candidates around known TESS multi-planet host stars TOI-4296 (TIC 72668830) and TOI-6621 (TIC 374908396). Masking known ExoFOP candidates and searching multi-year SPOC 2-minute and QLP FFI photometry reveals: (1) TIC 374908396.01 (TOI-6621 inner candidate), a warm sub-Neptune (Rp = 2.45 +/- 0.23 R_Earth, P = 1.986076 +/- 0.000003 d, depth = 1275.0 +/- 96.4 ppm) independently recovered across all four TESS cycles (26 sectors, 7.3 yr baseline, white MES = 12.84, red-noise SNR = 13.78 sigma, Gaia RUWE = 1.006, free stellar density 2.77 g/cm^3 matching TIC v8 2.93 g/cm^3 with Delta chi^2 = 0.06, and conservative unboosted TRICERATOPS raw FPP = 0.29 +/- 0.02% incorporating ExoFOP Gemini-South 8m Zorro speckle contrast curves); and (2) TIC 72668830.01 (TOI-4296 inner candidate), a rocky super-Earth (Rp = 1.67 +/- 0.14 R_Earth, P = 2.000545 +/- 0.000003 d, depth = 295.8 +/- 27.4 ppm) detected across 7 SPOC 2-minute sectors (79 transits, 8-yr baseline, white MES = 10.95, red-noise SNR = 11.25 sigma, leave-S105-out SNR = 10.0 sigma, and conservative unboosted raw FPP = 3.56 +/- 0.23% incorporating ExoFOP SOAR 4.1m HRCam 879 nm speckle imaging). Includes the RNAAS-formatted research note PDF/LaTeX, harmonized 2-page vetting dossiers for both targets, ExoFOP observing notes, and single-source canonical MCMC/TRICERATOPS JSON tables.",
+  "keywords": [
+    "Exoplanets",
+    "Exoplanet Detection",
+    "Transiting Exoplanets",
+    "NASA TESS",
+    "Multi-Planet Systems",
+    "TOI-4296",
+    "TOI-6621",
+    "TRICERATOPS",
+    "Astrophysics - Earth and Planetary Astrophysics"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "files_to_upload": [
+    "rnaas_toi4296_toi6621_siblings.pdf",
+    "rnaas_toi4296_toi6621_siblings.tex",
+    "../../TIC_374908396_TOI-6621/dossier/Vetting_Dossier_TIC374908396_TOI6621_1p99d.pdf",
+    "../../TIC_72668830_TOI-4296/dossier/Vetting_Dossier_TIC72668830_TOI4296_2p00d.pdf",
+    "joint_mcmc_submission_params.json",
+    "triceratops_canonical_summary.json",
+    "harmonized_audit.json",
+    "nasa_dv_mcmc_summary.json"
+  ]
+}

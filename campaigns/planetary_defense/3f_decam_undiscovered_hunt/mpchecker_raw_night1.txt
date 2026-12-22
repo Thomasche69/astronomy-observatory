@@ -1,0 +1,9 @@
+<html>
+<head>
+<title>Error from WebCS Script</title>
+</head>
+<body>
+<h1>Error from WebCS Script</h1>
+A serious error has occurred in a WebCS script.<p>The text of the error message is "Invalid data (R1/012/017/020) passed to script                                  "<p>If this error resulted from the use of an on-line form, please report it using this <a href="https://www.minorplanetcenter.net/cgi-bin/feedback.cgi">feedback form</a>, noting what you were doing to cause the error.  <p><b>NOTE:</b> Any use of WebCS scripts via a route other than our on-line forms is unsupported.
+</body>
+</html>

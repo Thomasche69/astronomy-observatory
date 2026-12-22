@@ -1,0 +1,610 @@
+{
+  "astrometry_audit": {
+    "J083536.49+493542.7": {
+      "name": "J083536.49+493542.7",
+      "ra": 128.902,
+      "dec": 49.5951,
+      "epochs_verified": {
+        "VLASS1.2": {
+          "date": "2019-03-06",
+          "is_se": false,
+          "peak_mjy": 1.106,
+          "rms_mjy": 0.15,
+          "snr": 7.4,
+          "offset_as": 0.37,
+          "pk_to_ring": 2.59
+        },
+        "VLASS2.2": {
+          "date": "2021-11-13",
+          "is_se": true,
+          "peak_mjy": 0.854,
+          "rms_mjy": 0.107,
+          "snr": 8.0,
+          "offset_as": 0.4,
+          "pk_to_ring": 2.58,
+          "alpha_se": -0.88,
+          "alpha_se_err": 0.69
+        },
+        "VLASS3.2": {
+          "date": "2024-05-25",
+          "is_se": true,
+          "peak_mjy": 0.299,
+          "rms_mjy": 0.138,
+          "snr": 2.2,
+          "offset_as": 0.91,
+          "pk_to_ring": 0.67
+        }
+      },
+      "peak_ep": "VLASS2.2",
+      "peak_snr": 8.0,
+      "peak_offset_as": 0.4,
+      "peak_to_ring": 2.58
+    },
+    "J114922.02+544151.4": {
+      "name": "J114922.02+544151.4",
+      "ra": 177.3417,
+      "dec": 54.6976,
+      "epochs_verified": {
+        "VLASS1.1": {
+          "date": "2017-09-23",
+          "is_se": false,
+          "peak_mjy": 0.173,
+          "rms_mjy": 0.124,
+          "snr": 1.4,
+          "offset_as": 1.12,
+          "pk_to_ring": 0.44
+        },
+        "VLASS2.1": {
+          "date": "2020-08-02",
+          "is_se": true,
+          "peak_mjy": 1.124,
+          "rms_mjy": 0.18,
+          "snr": 6.2,
+          "offset_as": 0.77,
+          "pk_to_ring": 1.57,
+          "alpha_se": -0.08,
+          "alpha_se_err": 0.82
+        },
+        "VLASS3.1": {
+          "date": "2023-02-09",
+          "is_se": true,
+          "peak_mjy": 0.267,
+          "rms_mjy": 0.105,
+          "snr": 2.6,
+          "offset_as": 0.34,
+          "pk_to_ring": 0.75
+        },
+        "VLASS4.1": {
+          "date": "2025-10-04",
+          "is_se": false,
+          "peak_mjy": 0.362,
+          "rms_mjy": 0.129,
+          "snr": 2.8,
+          "offset_as": 0.3,
+          "pk_to_ring": 0.86
+        }
+      },
+      "peak_ep": "VLASS2.1",
+      "peak_snr": 6.2,
+      "peak_offset_as": 0.77,
+      "peak_to_ring": 1.57
+    },
+    "J113355.93+670107.0": {
+      "name": "J113355.93+670107.0",
+      "ra": 173.483,
+      "dec": 67.0186,
+      "epochs_verified": {
+        "VLASS1.1": {
+          "date": "2017-10-21",
+          "is_se": false,
+          "peak_mjy": 3.417,
+          "rms_mjy": 0.118,
+          "snr": 28.8,
+          "offset_as": 0.22,
+          "pk_to_ring": 8.34
+        },
+        "VLASS2.1": {
+          "date": "2020-09-01",
+          "is_se": true,
+          "peak_mjy": 1.823,
+          "rms_mjy": 0.136,
+          "snr": 13.4,
+          "offset_as": 0.28,
+          "pk_to_ring": 4.26,
+          "alpha_se": 0.54,
+          "alpha_se_err": 0.34
+        },
+        "VLASS3.1": {
+          "date": "2023-02-15",
+          "is_se": true,
+          "peak_mjy": 1.437,
+          "rms_mjy": 0.114,
+          "snr": 12.6,
+          "offset_as": 0.09,
+          "pk_to_ring": 3.02,
+          "alpha_se": 0.35,
+          "alpha_se_err": 0.45
+        },
+        "VLASS4.1": {
+          "date": "2025-11-11",
+          "is_se": false,
+          "peak_mjy": 0.902,
+          "rms_mjy": 0.13,
+          "snr": 7.0,
+          "offset_as": 0.5,
+          "pk_to_ring": 1.8
+        }
+      },
+      "peak_ep": "VLASS1.1",
+      "peak_snr": 28.8,
+      "peak_offset_as": 0.22,
+      "peak_to_ring": 8.34
+    },
+    "J144227.57+555846.3": {
+      "name": "J144227.57+555846.3",
+      "ra": 220.6148,
+      "dec": 55.9795,
+      "epochs_verified": {
+        "VLASS1.1": {
+          "date": "2017-12-01",
+          "is_se": false,
+          "peak_mjy": 0.645,
+          "rms_mjy": 0.111,
+          "snr": 5.8,
+          "offset_as": 0.5,
+          "pk_to_ring": 2.01
+        },
+        "VLASS2.1": {
+          "date": "2020-09-01",
+          "is_se": true,
+          "peak_mjy": 1.475,
+          "rms_mjy": 0.125,
+          "snr": 11.8,
+          "offset_as": 0.58,
+          "pk_to_ring": 3.34,
+          "alpha_se": 0.53,
+          "alpha_se_err": 0.43
+        },
+        "VLASS3.1": {
+          "date": "2023-02-10",
+          "is_se": true,
+          "peak_mjy": 1.184,
+          "rms_mjy": 0.108,
+          "snr": 10.9,
+          "offset_as": 0.17,
+          "pk_to_ring": 3.33,
+          "alpha_se": -1.04,
+          "alpha_se_err": 0.51
+        },
+        "VLASS4.1": {
+          "date": "2025-09-10",
+          "is_se": false,
+          "peak_mjy": 1.124,
+          "rms_mjy": 0.135,
+          "snr": 8.3,
+          "offset_as": 0.38,
+          "pk_to_ring": 2.12
+        }
+      },
+      "peak_ep": "VLASS2.1",
+      "peak_snr": 11.8,
+      "peak_offset_as": 0.58,
+      "peak_to_ring": 3.34
+    },
+    "J154843.06+220812.6": {
+      "name": "J154843.06+220812.6",
+      "ra": 237.1794,
+      "dec": 22.1368,
+      "epochs_verified": {
+        "VLASS1.1": {
+          "date": "2017-09-26",
+          "is_se": false,
+          "peak_mjy": 0.345,
+          "rms_mjy": 0.113,
+          "snr": 3.1,
+          "offset_as": 1.81,
+          "pk_to_ring": 0.86
+        },
+        "VLASS2.1": {
+          "date": "2020-07-16",
+          "is_se": true,
+          "peak_mjy": 1.421,
+          "rms_mjy": 0.136,
+          "snr": 10.5,
+          "offset_as": 0.36,
+          "pk_to_ring": 3.27,
+          "alpha_se": -0.4,
+          "alpha_se_err": 0.51
+        },
+        "VLASS3.1": {
+          "date": "2023-01-16",
+          "is_se": true,
+          "peak_mjy": 3.694,
+          "rms_mjy": 0.18,
+          "snr": 20.6,
+          "offset_as": 0.45,
+          "pk_to_ring": 5.32,
+          "alpha_se": 0.24,
+          "alpha_se_err": 0.25
+        },
+        "VLASS4.1": {
+          "date": "2025-08-28",
+          "is_se": false,
+          "peak_mjy": 1.867,
+          "rms_mjy": 0.142,
+          "snr": 13.2,
+          "offset_as": 0.13,
+          "pk_to_ring": 4.32
+        }
+      },
+      "peak_ep": "VLASS3.1",
+      "peak_snr": 20.6,
+      "peak_offset_as": 0.45,
+      "peak_to_ring": 5.32
+    },
+    "J132259.94+330121.9": {
+      "name": "J132259.94+330121.9",
+      "ra": 200.7497,
+      "dec": 33.0227,
+      "epochs_verified": {
+        "VLASS1.1": {
+          "date": "2017-10-05",
+          "is_se": false,
+          "peak_mjy": 0.176,
+          "rms_mjy": 0.123,
+          "snr": 1.4,
+          "offset_as": 0.91,
+          "pk_to_ring": 0.46
+        },
+        "VLASS2.1": {
+          "date": "2020-09-18",
+          "is_se": true,
+          "peak_mjy": 1.234,
+          "rms_mjy": 0.119,
+          "snr": 10.4,
+          "offset_as": 0.13,
+          "pk_to_ring": 3.14,
+          "alpha_se": 0.46,
+          "alpha_se_err": 0.49
+        },
+        "VLASS3.1": {
+          "date": "2023-02-05",
+          "is_se": true,
+          "peak_mjy": 0.499,
+          "rms_mjy": 0.115,
+          "snr": 4.3,
+          "offset_as": 0.82,
+          "pk_to_ring": 1.24
+        },
+        "VLASS4.1": {
+          "date": "2025-11-21",
+          "is_se": false,
+          "peak_mjy": 0.237,
+          "rms_mjy": 0.127,
+          "snr": 1.9,
+          "offset_as": 0.42,
+          "pk_to_ring": 0.58
+        }
+      },
+      "peak_ep": "VLASS2.1",
+      "peak_snr": 10.4,
+      "peak_offset_as": 0.13,
+      "peak_to_ring": 3.14
+    },
+    "J134849.38+155902.0": {
+      "name": "J134849.38+155902.0",
+      "ra": 207.2057,
+      "dec": 15.9838,
+      "epochs_verified": {
+        "VLASS1.2": {
+          "date": "2019-04-11",
+          "is_se": true,
+          "peak_mjy": 5.203,
+          "rms_mjy": 0.146,
+          "snr": 35.6,
+          "offset_as": 0.74,
+          "pk_to_ring": 12.01,
+          "alpha_se": -0.6,
+          "alpha_se_err": 0.13
+        },
+        "VLASS2.2": {
+          "date": "2021-11-15",
+          "is_se": false,
+          "peak_mjy": 6.566,
+          "rms_mjy": 0.153,
+          "snr": 42.8,
+          "offset_as": 0.62,
+          "pk_to_ring": 14.89
+        },
+        "VLASS3.2": {
+          "date": "2024-06-20",
+          "is_se": true,
+          "peak_mjy": 8.06,
+          "rms_mjy": 0.157,
+          "snr": 51.5,
+          "offset_as": 0.73,
+          "pk_to_ring": 16.76,
+          "alpha_se": 0.34,
+          "alpha_se_err": 0.09
+        }
+      },
+      "peak_ep": "VLASS3.2",
+      "peak_snr": 51.5,
+      "peak_offset_as": 0.73,
+      "peak_to_ring": 16.76
+    },
+    "J155437.26+525526.4": {
+      "name": "J155437.26+525526.4",
+      "ra": 238.6552,
+      "dec": 52.924,
+      "epochs_verified": {
+        "VLASS1.1": {
+          "date": "2017-11-11",
+          "is_se": false,
+          "peak_mjy": 2.802,
+          "rms_mjy": 0.115,
+          "snr": 24.4,
+          "offset_as": 0.14,
+          "pk_to_ring": 7.23
+        },
+        "VLASS2.1": {
+          "date": "2020-08-03",
+          "is_se": true,
+          "peak_mjy": 1.712,
+          "rms_mjy": 0.154,
+          "snr": 11.1,
+          "offset_as": 0.42,
+          "pk_to_ring": 3.29,
+          "alpha_se": 0.1,
+          "alpha_se_err": 0.45
+        },
+        "VLASS3.1": {
+          "date": "2023-02-09",
+          "is_se": true,
+          "peak_mjy": 0.902,
+          "rms_mjy": 0.114,
+          "snr": 7.9,
+          "offset_as": 0.36,
+          "pk_to_ring": 2.45,
+          "alpha_se": -0.62,
+          "alpha_se_err": 0.64
+        },
+        "VLASS4.1": {
+          "date": "2025-09-12",
+          "is_se": false,
+          "peak_mjy": 0.586,
+          "rms_mjy": 0.135,
+          "snr": 4.3,
+          "offset_as": 0.71,
+          "pk_to_ring": 1.35
+        }
+      },
+      "peak_ep": "VLASS1.1",
+      "peak_snr": 24.4,
+      "peak_offset_as": 0.14,
+      "peak_to_ring": 7.23
+    }
+  },
+  "neowise_timing": {
+    "J132259.94+330121.9": {
+      "name": "J132259.94+330121.9",
+      "mjd_ir_onset": NaN,
+      "mjd_ir_peak": NaN,
+      "dw1": NaN,
+      "dw2": NaN,
+      "n_visits": 0,
+      "err": "HTTPSConnectionPool(host='irsa.ipac.caltech.edu', port=443): Read timed out. (read timeout=30)"
+    },
+    "J155437.26+525526.4": {
+      "name": "J155437.26+525526.4",
+      "mjd_ir_onset": NaN,
+      "mjd_ir_peak": NaN,
+      "dw1": NaN,
+      "dw2": NaN,
+      "n_visits": 0,
+      "err": "HTTPSConnectionPool(host='irsa.ipac.caltech.edu', port=443): Read timed out. (read timeout=30)"
+    },
+    "J144227.57+555846.3": {
+      "name": "J144227.57+555846.3",
+      "mjd_ir_onset": NaN,
+      "mjd_ir_peak": NaN,
+      "dw1": NaN,
+      "dw2": NaN,
+      "n_visits": 0,
+      "err": "HTTPSConnectionPool(host='irsa.ipac.caltech.edu', port=443): Read timed out. (read timeout=30)"
+    },
+    "J083536.49+493542.7": {
+      "name": "J083536.49+493542.7",
+      "mjd_ir_onset": NaN,
+      "mjd_ir_peak": NaN,
+      "dw1": NaN,
+      "dw2": NaN,
+      "n_visits": 0,
+      "err": "HTTPSConnectionPool(host='irsa.ipac.caltech.edu', port=443): Read timed out. (read timeout=30)"
+    },
+    "J114922.02+544151.4": {
+      "name": "J114922.02+544151.4",
+      "mjd_ir_onset": NaN,
+      "mjd_ir_peak": NaN,
+      "dw1": NaN,
+      "dw2": NaN,
+      "n_visits": 0,
+      "err": "HTTPSConnectionPool(host='irsa.ipac.caltech.edu', port=443): Read timed out. (read timeout=30)"
+    },
+    "J134849.38+155902.0": {
+      "name": "J134849.38+155902.0",
+      "mjd_ir_onset": NaN,
+      "mjd_ir_peak": NaN,
+      "dw1": NaN,
+      "dw2": NaN,
+      "n_visits": 0,
+      "err": "HTTPSConnectionPool(host='irsa.ipac.caltech.edu', port=443): Read timed out. (read timeout=30)"
+    },
+    "J113355.93+670107.0": {
+      "name": "J113355.93+670107.0",
+      "mjd_ir_onset": NaN,
+      "mjd_ir_peak": NaN,
+      "dw1": NaN,
+      "dw2": NaN,
+      "n_visits": 0,
+      "err": "HTTPSConnectionPool(host='irsa.ipac.caltech.edu', port=443): Read timed out. (read timeout=30)"
+    },
+    "J154843.06+220812.6": {
+      "name": "J154843.06+220812.6",
+      "mjd_ir_onset": NaN,
+      "mjd_ir_peak": NaN,
+      "dw1": NaN,
+      "dw2": NaN,
+      "n_visits": 0,
+      "err": "HTTPSConnectionPool(host='irsa.ipac.caltech.edu', port=443): Read timed out. (read timeout=30)"
+    },
+    "WTP14adeqka": {
+      "name": "WTP14adeqka",
+      "mjd_ir_onset": NaN,
+      "mjd_ir_peak": NaN,
+      "dw1": NaN,
+      "dw2": NaN,
+      "n_visits": 0,
+      "err": "HTTPSConnectionPool(host='irsa.ipac.caltech.edu', port=443): Read timed out. (read timeout=30)"
+    },
+    "WTP15acbuuv": {
+      "name": "WTP15acbuuv",
+      "mjd_ir_onset": NaN,
+      "mjd_ir_peak": NaN,
+      "dw1": NaN,
+      "dw2": NaN,
+      "n_visits": 0,
+      "err": "HTTPSConnectionPool(host='irsa.ipac.caltech.edu', port=443): Read timed out. (read timeout=30)"
+    },
+    "CGCG_009-041": {
+      "name": "CGCG_009-041",
+      "mjd_ir_onset": NaN,
+      "mjd_ir_peak": NaN,
+      "dw1": NaN,
+      "dw2": NaN,
+      "n_visits": 0,
+      "err": "HTTPSConnectionPool(host='irsa.ipac.caltech.edu', port=443): Read timed out. (read timeout=30)"
+    },
+    "TDE_2018hyz_Bench": {
+      "name": "TDE_2018hyz_Bench",
+      "mjd_ir_onset": NaN,
+      "mjd_ir_peak": NaN,
+      "dw1": NaN,
+      "dw2": NaN,
+      "n_visits": 0,
+      "err": "HTTPSConnectionPool(host='irsa.ipac.caltech.edu', port=443): Read timed out. (read timeout=30)"
+    }
+  },
+  "lotss_144mhz": {
+    "CGCG_009-041": {
+      "lotss_144_tot": NaN,
+      "lotss_144_pk": NaN,
+      "lotss_maj_as": NaN
+    },
+    "TDE_2018hyz_Bench": {
+      "lotss_144_tot": NaN,
+      "lotss_144_pk": NaN,
+      "lotss_maj_as": NaN
+    },
+    "WTP15acbuuv": {
+      "lotss_144_tot": NaN,
+      "lotss_144_pk": NaN,
+      "lotss_maj_as": NaN
+    },
+    "J155437.26+525526.4": {
+      "lotss_144_tot": 10.68,
+      "lotss_144_pk": NaN,
+      "lotss_maj_as": NaN
+    },
+    "J132259.94+330121.9": {
+      "lotss_144_tot": 6.92,
+      "lotss_144_pk": NaN,
+      "lotss_maj_as": NaN
+    },
+    "WTP14adeqka": {
+      "lotss_144_tot": NaN,
+      "lotss_144_pk": NaN,
+      "lotss_maj_as": NaN
+    },
+    "J154843.06+220812.6": {
+      "lotss_144_tot": NaN,
+      "lotss_144_pk": NaN,
+      "lotss_maj_as": NaN
+    },
+    "J144227.57+555846.3": {
+      "lotss_144_tot": 7.11,
+      "lotss_144_pk": NaN,
+      "lotss_maj_as": NaN
+    },
+    "J083536.49+493542.7": {
+      "lotss_144_tot": 25.81,
+      "lotss_144_pk": NaN,
+      "lotss_maj_as": NaN
+    },
+    "J134849.38+155902.0": {
+      "lotss_144_tot": NaN,
+      "lotss_144_pk": NaN,
+      "lotss_maj_as": NaN
+    },
+    "J113355.93+670107.0": {
+      "lotss_144_tot": 6.98,
+      "lotss_144_pk": NaN,
+      "lotss_maj_as": NaN
+    },
+    "J114922.02+544151.4": {
+      "lotss_144_tot": 10.24,
+      "lotss_144_pk": NaN,
+      "lotss_maj_as": NaN
+    }
+  },
+  "statistical_tests": {
+    "Full_VLASS_N150": {
+      "n_total": 150,
+      "n_outflow": 10,
+      "rate_pct": 6.7,
+      "non_seyfert_out": 10,
+      "non_seyfert_n": 111,
+      "non_seyfert_pct": 9.0,
+      "seyfert_out": 0,
+      "seyfert_n": 39,
+      "fisher_p_2sided": 0.064,
+      "fisher_p_1sided": 0.0441,
+      "fisher_anyvar_p_2sided": 0.0671,
+      "delw2_out_med": 1.32,
+      "delw2_quiet_med": 0.79,
+      "delw2_mwu_p": 0.0401
+    },
+    "VolLim_z_lt_0.08": {
+      "n_total": 60,
+      "n_outflow": 9,
+      "rate_pct": 15.0,
+      "non_seyfert_out": 9,
+      "non_seyfert_n": 47,
+      "non_seyfert_pct": 19.1,
+      "seyfert_out": 0,
+      "seyfert_n": 13,
+      "fisher_p_2sided": 0.1839,
+      "fisher_p_1sided": 0.0922,
+      "fisher_anyvar_p_2sided": 0.1839,
+      "delw2_out_med": 1.35,
+      "delw2_quiet_med": 0.83,
+      "delw2_mwu_p": 0.034
+    },
+    "VolLim_z_lt_0.07": {
+      "n_total": 48,
+      "n_outflow": 8,
+      "rate_pct": 16.7,
+      "non_seyfert_out": 8,
+      "non_seyfert_n": 37,
+      "non_seyfert_pct": 21.6,
+      "seyfert_out": 0,
+      "seyfert_n": 11,
+      "fisher_p_2sided": 0.1704,
+      "fisher_p_1sided": 0.1023,
+      "fisher_anyvar_p_2sided": 0.1704,
+      "delw2_out_med": 1.32,
+      "delw2_quiet_med": 0.82,
+      "delw2_mwu_p": 0.1089
+    }
+  }
+}

@@ -1,8 +1,13 @@
 # Astronomy Observatory
 
-A local-first archival astrophysics hobby lab powered by public NASA TESS, ESA Gaia DR3, ZTF, SIMBAD, VSX, and ExoFOP-TESS data — running on Apple Silicon (PyTorch MPS + multi-core CPU + direct AWS S3 streaming).
+**Independent Archival Astrophysics Observatory** — Thomas L. Chen ([ORCID `0009-0003-6797-0618`](https://orcid.org/0009-0003-6797-0618))
 
-See [AGENTS.md](AGENTS.md) for the quick routing map, [targets/_index.md](targets/_index.md) for promoted planet discoveries, and [campaigns/CONTEXT.md](campaigns/CONTEXT.md) for all active science campaigns.
+- **Live Findings Showcase:** https://thomasche69.github.io/astronomy-observatory/
+- **Paper I (Zenodo DOI):** https://doi.org/10.5281/zenodo.25516086
+
+A local-first archival astrophysics lab powered by public NASA TESS, NEOWISE-R, VLA VLASS, ASKAP RACS/VAST, LOFAR LoTSS, ESA Gaia DR3, NOIRLab DECam, ZTF, SDSS DR17, SIMBAD, VSX, and ExoFOP-TESS archives — running on Apple Silicon (PyTorch MPS + multi-core CPU + direct AWS S3 streaming).
+
+See [AGENTS.md](AGENTS.md) for the quick routing map, [targets/_index.md](targets/_index.md) for promoted discoveries, and [campaigns/CONTEXT.md](campaigns/CONTEXT.md) for all active science campaigns.
 
 ## Setup
 
@@ -23,6 +28,7 @@ Astronomy/
 ├─ workflows/         # Runnable scripts: 01_sweeps/, 02_vetting/, 03_submission/, 04_campaigns/, ml/
 ├─ targets/           # Self-contained dossiers per promoted discovery (e.g. TOI-4296, TOI-6621)
 ├─ campaigns/         # Broad survey & multi-domain campaign outputs + CONTEXT.md contracts
+├─ web/               # Space-themed React + 21st.dev findings summary webpage
 ├─ models/            # Trained PyTorch MPS CNN transit vetter checkpoint & diagnostics
 ├─ data/              # ~22.7 GB cached TESS/FFI/TPF FITS, S3 manifests, NASA/ExoFOP catalogs (gitignored)
 ├─ docs/              # Vetting methodology & ExoFOP submission reference templates
@@ -33,7 +39,7 @@ Astronomy/
 
 ## Quick Start Commands
 
-Run all commands from the workspace root (`/Users/xiaomeiwang/Desktop/Astronomy`):
+Run all commands from the repository root:
 
 ```bash
 PY=/opt/anaconda3/envs/exoplanet/bin/python
@@ -60,7 +66,10 @@ $PY workflows/03_submission/build_upgraded_submission_package.py
 # 5. Train / Re-evaluate Local MPS 1D CNN Transit Vetter
 $PY workflows/ml/train_cnn_vetter.py
 
-# 6. Workspace Health Checks
+# 6. Preview the Space-Themed Findings Webpage
+cd web && npm run dev
+
+# 7. Workspace Health Checks
 python3 -I _tools/index.py targets
 python3 -I _tools/links.py
 ```

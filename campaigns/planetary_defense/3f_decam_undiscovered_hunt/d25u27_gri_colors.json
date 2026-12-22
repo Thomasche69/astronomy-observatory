@@ -1,0 +1,48 @@
+{
+  "bands": {
+    "g": {
+      "n_frames": 24,
+      "mjd_mid": 60974.124951,
+      "zp_ps1": 30.167,
+      "zp_rms": 0.05,
+      "n_ps1_stars": 59,
+      "snr": 6.68,
+      "mag": 25.193,
+      "mag_err": 0.112,
+      "flux_ap6": 97.6,
+      "dx": 0.11,
+      "dy": 0.16
+    },
+    "r": {
+      "n_frames": 36,
+      "mjd_mid": 60974.137005,
+      "zp_ps1": 30.467,
+      "zp_rms": 0.149,
+      "n_ps1_stars": 75,
+      "snr": 12.36,
+      "mag": 24.795,
+      "mag_err": 0.071,
+      "flux_ap6": 185.6,
+      "dx": -0.02,
+      "dy": 0.01
+    },
+    "i": {
+      "n_frames": 24,
+      "mjd_mid": 60974.128418,
+      "zp_ps1": 30.535,
+      "zp_rms": 0.17,
+      "n_ps1_stars": 75,
+      "snr": 7.27,
+      "mag": 25.087,
+      "mag_err": 0.15,
+      "flux_ap6": 151.0,
+      "dx": 0.06,
+      "dy": -0.07
+    }
+  },
+  "g_minus_r": 0.398,
+  "g_minus_r_err": 0.133,
+  "r_minus_i": -0.292,
+  "r_minus_i_err": 0.166,
+  "taxonomy": "C/X-type (Primitive Carbonaceous \u2014 consistent with Themis family!)"
+}

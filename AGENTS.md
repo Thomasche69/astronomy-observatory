@@ -9,7 +9,8 @@ Local-first archival astrophysics lab (NASA TESS, Gaia DR3, ZTF, SIMBAD, VSX, Ex
 | Core libraries | [src/paths.py](src/paths.py), `src/exoplanet_hunter/`, `src/astro_campaigns/` | Reusable detection, vetting, archive, and campaign code |
 | Runnable workflows | `workflows/` (`01_sweeps/`, `02_vetting/`, `03_submission/`, `04_campaigns/`, `ml/`) | CLI entry points grouped by pipeline stage |
 | Promoted targets | [targets/CONTEXT.md](targets/CONTEXT.md) · [targets/_index.md](targets/_index.md) | Record library: one self-contained dossier per candidate |
-| Science campaigns | [campaigns/CONTEXT.md](campaigns/CONTEXT.md) | Outputs from benchmarks, exoplanet sweeps, immediate wins, compact objects |
+| Science campaigns | [campaigns/CONTEXT.md](campaigns/CONTEXT.md) | Outputs from benchmarks, exoplanet sweeps, immediate wins, compact objects, planetary defense, transients |
+| Findings webpage | [web/CONTEXT.md](web/CONTEXT.md) | Space-themed React + 21st.dev showcase summarizing verified findings |
 | Trained models | [models/cnn_transit_vetter/CONTEXT.md](models/cnn_transit_vetter/CONTEXT.md) | PyTorch MPS 1D CNN transit vetter weights and dataset |
 | Local data cache | `data/` (`tess_fits/`, `ffi_fits/`, `tpf_fits/`, `manifests/`, `catalogs/`, `mastDownload/`) | ~22.7 GB cached FITS/catalogs (gitignored; never commit or duplicate) |
 | Standards & guides | [docs/methodology.md](docs/methodology.md) | Vetting rules, MCMC/TRICERATOPS standards, ExoFOP checklist |
@@ -23,6 +24,7 @@ Local-first archival astrophysics lab (NASA TESS, Gaia DR3, ZTF, SIMBAD, VSX, Ex
 - **Vet or validate a candidate:** use `workflows/02_vetting/` and follow [docs/methodology.md](docs/methodology.md)
 - **Promote a new discovery:** copy `_templates/target-dossier/` to `targets/TIC_<id>_<name>/`, fill its `CONTEXT.md`, then run `python3 -I _tools/index.py targets`
 - **Start a new science campaign:** copy `_templates/campaign/CONTEXT.md` into the new folder under `campaigns/`
+- **Preview the findings webpage:** `cd web && npm run dev` (see [web/CONTEXT.md](web/CONTEXT.md))
 - **Verify links & contracts:** `python3 -I _tools/links.py`
 
 ## Conventions

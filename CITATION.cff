@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "Independent Archival Astrophysics Observatory: Multi-Domain Pipelines, Catalogs, and Discovery Dossiers"
+message: "If you use these archival astrophysics pipelines, catalogs, or discovery dossiers, please cite this repository and/or the associated Zenodo preprints."
+type: software
+authors:
+  - family-names: Chen
+    given-names: Thomas L.
+    affiliation: "Independent Archival Astrophysics Observatory"
+    orcid: "https://orcid.org/0009-0003-6797-0618"
+license: MIT
+repository-code: "https://github.com/Thomasche69/astronomy-observatory"
+url: "https://thomasche69.github.io/astronomy-observatory/"
+date-released: "2026-12-22"
+keywords:
+  - astrophysics
+  - tidal-disruption-events
+  - mirong
+  - exoplanets
+  - tess
+  - asteroids
+  - shift-and-stack
+  - gaia-dr3
+  - vlass
+  - neowise
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Chen
+      given-names: Thomas L.
+      affiliation: "Independent Archival Astrophysics Observatory"
+      orcid: "https://orcid.org/0009-0003-6797-0618"
+  title: "Infrared-First Discovery of Dust-Obscured Nuclear Outbursts Across 12,044 Galaxy-Years of NEOWISE-R: Radio-Fading CGCG 009-041 and Optically Silent 2023 E+A Echo SDSS J112306.14+020254.8"
+  year: 2026
+  doi: "10.5281/zenodo.25516086"
+  url: "https://doi.org/10.5281/zenodo.25516086"

@@ -1,0 +1,367 @@
+{
+  "ZTF25aajznaa": {
+    "oid": "ZTF25aajznaa",
+    "ra": 247.8485,
+    "dec": 39.6265,
+    "label": "2025 Blue Nuclear Flare in Merging Galaxy",
+    "best_z": 0.2399,
+    "dl_mpc": 1202.6,
+    "alerce_probs": {
+      "prob_atat_snia": 5.7278343e-05,
+      "prob_bhrf_slsn": 0.009856,
+      "prob_atat_slsn": 7.869498e-12,
+      "prob_bhrf_tde": 0.017072,
+      "prob_atat_tde": 8.7390026e-07,
+      "prob_atat_qso": 0.2063928,
+      "bhrf_top_class": "AGN",
+      "bhrf_top_prob": 0.558556,
+      "prob_atat_agn": 0.7503013,
+      "atat_top_class": "AGN",
+      "atat_top_prob": 0.7503013,
+      "prob_atat_cv": 0.0062700002
+    },
+    "optical_alert": {
+      "n_det_clean": 31,
+      "n_det_g": 12,
+      "n_det_r": 19,
+      "t_peak_mjd": 60750.46615740005,
+      "m_peak_g": 20.2568,
+      "m_peak_r": 19.9053,
+      "m_peak_best": 19.9053,
+      "distnr_med_arcsec": 0.28836724,
+      "site_class": "NUCLEAR",
+      "flare_frac_365d": 1.0,
+      "n_outside_bright": 0,
+      "is_single_episode": true,
+      "rise_days": 20.96096060005948,
+      "fade_days": 92.8110994999297,
+      "t_half_fade_days": null,
+      "g_r_peak": 0.17180199999999957,
+      "g_r_late": 0.09476050000000136,
+      "color_slope_30d": -0.05043321457162584,
+      "decay_band": "r",
+      "decay_power_p": 0.8577669225595961,
+      "decay_t0_mjd": 60610.46615740005,
+      "decay_amp": 3.58483080868565,
+      "decay_r2": 0.4005507906983038,
+      "t53_r2": -0.369031726194456,
+      "t53_amp": 15.495804514644133,
+      "t53_t0_mjd": 60610.46615740005,
+      "ra_med": 247.8484874,
+      "dec_med": 39.6264993
+    },
+    "ztf_dr_audit": {
+      "n_dr_total": 4437,
+      "bands": {
+        "zg": {
+          "n": 1582,
+          "mjd_min": 58203.4,
+          "mjd_max": 60969.2,
+          "med_mag": 20.446,
+          "mad_mag": 0.201,
+          "med_err": 0.152,
+          "min_mag": 19.473,
+          "max_mag": 21.172,
+          "pre_n": 1520,
+          "pre_med": 20.455,
+          "pre_mad": 0.189,
+          "pre_semiannual_ptp": 0.408,
+          "pre_chi2_red": 2.54,
+          "flare_n": 62,
+          "flare_min_mag": 19.473,
+          "flare_med_mag": 19.827,
+          "delta_mag_flare": 0.982
+        },
+        "zr": {
+          "n": 2293,
+          "mjd_min": 58198.4,
+          "mjd_max": 60967.1,
+          "med_mag": 19.465,
+          "mad_mag": 0.109,
+          "med_err": 0.071,
+          "min_mag": 18.831,
+          "max_mag": 20.132,
+          "pre_n": 2200,
+          "pre_med": 19.471,
+          "pre_mad": 0.102,
+          "pre_semiannual_ptp": 0.217,
+          "pre_chi2_red": 3.61,
+          "flare_n": 93,
+          "flare_min_mag": 18.926,
+          "flare_med_mag": 19.147,
+          "delta_mag_flare": 0.545
+        },
+        "zi": {
+          "n": 562,
+          "mjd_min": 58227.4,
+          "mjd_max": 60576.2,
+          "med_mag": 19.006,
+          "mad_mag": 0.079,
+          "med_err": 0.061,
+          "min_mag": 18.44,
+          "max_mag": 19.354,
+          "pre_n": 562,
+          "pre_med": 19.006,
+          "pre_mad": 0.079,
+          "pre_semiannual_ptp": 0.171,
+          "pre_chi2_red": 3.05
+        }
+      }
+    },
+    "ir_blind_outburst": {
+      "early_w1": 15.038,
+      "early_w2": 14.412,
+      "early_w1_w2": 0.626,
+      "peak_mjd": 60516.3,
+      "peak_w1": 14.946,
+      "peak_w2": 14.205,
+      "peak_w1_w2": 0.741,
+      "dw1_from_early": 0.092,
+      "dw2_from_early": 0.207,
+      "snr_w2_from_early": 2.08,
+      "t_dust_k": 643.0,
+      "log10_l_dust_erg_s": 43.04
+    },
+    "tns_30arcsec": {
+      "tns_status": "TNS_UNREPORTED",
+      "tns_name": "",
+      "tns_type": "",
+      "tns_z": null,
+      "tns_host": "",
+      "tns_disc_date": "",
+      "tns_internal_name": "",
+      "tns_n_matches": 0
+    },
+    "sdss_spec": {},
+    "ls_dr10": {},
+    "vizier_hits": {
+      "GLADE+": [
+        {
+          "GLADE+": "16331728",
+          "zhelio": "0.239898000000000",
+          "dL": "1241.723326",
+          "Bmag": "19.977520",
+          "Kmag": "",
+          "_r": "0.061"
+        }
+      ],
+      "SDSS_DR16": [
+        {
+          "SDSS16": "SDSS J163123.64+393735.4",
+          "umag": "20.712",
+          "gmag": "19.810",
+          "rmag": "18.920",
+          "imag": "18.512",
+          "zmag": "18.221",
+          "zsp": "",
+          "zph": "",
+          "_r": "0.088"
+        },
+        {
+          "SDSS16": "SDSS J163123.63+393735.5",
+          "umag": "20.507",
+          "gmag": "19.696",
+          "rmag": "18.904",
+          "imag": "18.563",
+          "zmag": "18.221",
+          "zsp": "",
+          "zph": "0.2777",
+          "_r": "0.106"
+        }
+      ],
+      "PS1_DR1": [
+        {
+          "objID": "155552478485312420",
+          "gmag": "20.7481",
+          "rmag": "19.8894",
+          "imag": "19.4488",
+          "zmag": "19.1525",
+          "gKmag": "19.9935",
+          "rKmag": "19.0233",
+          "iKmag": "18.6446",
+          "_r": "0.091"
+        }
+      ],
+      "AllWISE": [
+        {
+          "AllWISE": "J163123.63+393735.4",
+          "W1mag": "15.077",
+          "e_W1mag": "0.031",
+          "W2mag": "14.450",
+          "e_W2mag": "0.039",
+          "W3mag": "11.447",
+          "W4mag": "8.939",
+          "_r": "0.061"
+        }
+      ],
+      "CatWISE2020": [
+        {
+          "Name": "J163123.63+393735.4",
+          "W1mproPM": "15.061",
+          "W2mproPM": "14.393",
+          "pmRA": "0.01353",
+          "pmDE": "0.00458",
+          "_r": "0.039"
+        }
+      ]
+    },
+    "radio_xray_hits_summary": "NONE (Radio & X-ray Quiet)"
+  },
+  "ZTF23abqtapx": {
+    "oid": "ZTF23abqtapx",
+    "ra": 64.84164,
+    "dec": 9.55401,
+    "label": "2021 Mid-IR Outburst + Late ZTF Nuclear Activity",
+    "best_z": null,
+    "dl_mpc": null,
+    "alerce_probs": {
+      "prob_atat_snia": 5.735088e-05,
+      "prob_bhrf_slsn": 0.00152,
+      "prob_atat_slsn": 7.2312077e-06,
+      "prob_bhrf_tde": 0.002448,
+      "prob_atat_tde": 1.2116429e-07,
+      "prob_atat_qso": 0.04750893,
+      "bhrf_top_class": "AGN",
+      "bhrf_top_prob": 0.559208,
+      "prob_atat_agn": 0.5323775,
+      "atat_top_class": "AGN",
+      "atat_top_prob": 0.5323775,
+      "prob_atat_cv": 0.00087624905
+    },
+    "optical_alert": {
+      "n_det_clean": 60,
+      "n_det_g": 25,
+      "n_det_r": 20,
+      "t_peak_mjd": 61390.28216439998,
+      "m_peak_g": 20.2928,
+      "m_peak_r": 20.233377,
+      "m_peak_best": 19.78989,
+      "distnr_med_arcsec": 0.31273735,
+      "site_class": "NUCLEAR",
+      "flare_frac_365d": 0.9751560900101548,
+      "n_outside_bright": 0,
+      "is_single_episode": true,
+      "rise_days": 114.79631950007752,
+      "fade_days": 0.0,
+      "t_half_fade_days": null,
+      "g_r_peak": -0.040150000000000574,
+      "g_r_late": null,
+      "color_slope_30d": null,
+      "decay_band": "",
+      "decay_power_p": null,
+      "decay_t0_mjd": null,
+      "decay_amp": null,
+      "decay_r2": null,
+      "t53_r2": null,
+      "t53_amp": null,
+      "t53_t0_mjd": null,
+      "ra_med": 64.84163724999999,
+      "dec_med": 9.55401045
+    },
+    "ztf_dr_audit": {
+      "n_dr_total": 613,
+      "bands": {
+        "zg": {
+          "n": 240,
+          "mjd_min": 58365.5,
+          "mjd_max": 60968.4,
+          "med_mag": 20.63,
+          "mad_mag": 0.356,
+          "med_err": 0.165,
+          "min_mag": 19.847,
+          "max_mag": 21.33,
+          "pre_n": 240,
+          "pre_med": 20.63,
+          "pre_mad": 0.356,
+          "pre_semiannual_ptp": 0.794,
+          "pre_chi2_red": 4.83
+        },
+        "zr": {
+          "n": 373,
+          "mjd_min": 58338.5,
+          "mjd_max": 60968.3,
+          "med_mag": 19.99,
+          "mad_mag": 0.237,
+          "med_err": 0.118,
+          "min_mag": 19.379,
+          "max_mag": 20.45,
+          "pre_n": 373,
+          "pre_med": 19.99,
+          "pre_mad": 0.237,
+          "pre_semiannual_ptp": 0.387,
+          "pre_chi2_red": 4.2
+        }
+      }
+    },
+    "ir_blind_outburst": {
+      "early_w1": 14.178,
+      "early_w2": 13.613,
+      "early_w1_w2": 0.566,
+      "peak_mjd": 59247.1,
+      "peak_w1": 13.884,
+      "peak_w2": 13.269,
+      "peak_w1_w2": 0.615,
+      "dw1_from_early": 0.294,
+      "dw2_from_early": 0.344,
+      "snr_w2_from_early": 3.86,
+      "t_dust_k": 1138.0,
+      "log10_l_dust_erg_s": null
+    },
+    "tns_30arcsec": {
+      "tns_status": "TNS_UNREPORTED",
+      "tns_name": "",
+      "tns_type": "",
+      "tns_z": null,
+      "tns_host": "",
+      "tns_disc_date": "",
+      "tns_internal_name": "",
+      "tns_n_matches": 0
+    },
+    "sdss_spec": {},
+    "ls_dr10": {},
+    "vizier_hits": {
+      "VLASS_QL1": [
+        {
+          "CompName": "VLASS1QLCIR J041921.99+093314.7",
+          "Ftot": "1.280",
+          "e_Ftot": "0.259",
+          "Fpeak": "1.040",
+          "_r": "0.331"
+        }
+      ],
+      "eRASS1": [
+        {
+          "IAUName": "1eRASS J041922.0+093316",
+          "MLFlux1": "9.28730427e-14",
+          "_r": "1.727"
+        }
+      ],
+      "PS1_DR1": [
+        {
+          "objID": "119460648416505216",
+          "gmag": "21.0046",
+          "rmag": "20.3916",
+          "imag": "19.7459",
+          "zmag": "19.6164",
+          "gKmag": "21.0126",
+          "rKmag": "19.8298",
+          "iKmag": "19.2089",
+          "_r": "0.275"
+        }
+      ],
+      "AllWISE": [
+        {
+          "AllWISE": "J041921.98+093314.5",
+          "W1mag": "14.076",
+          "e_W1mag": "0.031",
+          "W2mag": "13.373",
+          "e_W2mag": "0.033",
+          "W3mag": "10.686",
+          "W4mag": "8.351",
+          "_r": "0.224"
+        }
+      ]
+    },
+    "radio_xray_hits_summary": "VLASS_QL1,eRASS1"
+  }
+}

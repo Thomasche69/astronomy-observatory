@@ -1,0 +1,38 @@
+==============================================================================
+IAU TRANSIENT NAME SERVER (TNS) — ASTRONOMICAL TRANSIENT (AT) REPORT DRAFT
+==============================================================================
+Portal: https://www.wis-tns.org (Submit New AT Report / Bulk JSON)
+NOTE: Re-verify live IAU TNS 30" cone right before uploading!
+
+--- Core TNS Submission Fields ---
+Internal Name       : ZTF25aajznaa
+RA (J2000)          : 247.84850 deg  (16:31:23.64)
+Dec (J2000)         : +39.62650 deg  (+39:37:35.4)
+Discovery Date (UT) : 2025-03-16  (Peak Alert MJD 60750.47; rise began early 2024)
+Discovery Mag       : 19.91 AB (ZTF-r difference alert; direct ZTF DR g=19.47, r=18.93)
+Filter              : r-ZTF (also detected in g-ZTF at 20.26 AB difference)
+Instrument          : Palomar 1.2m Oschin / ZTF-Cam (archival ALeRCE + IRSA ZTF DR)
+Host Name           : SDSS J163123.64+393735.4 (GLADE+ 16331728)
+Host Redshift       : 0.2399 (d_L = 1202.6 Mpc)
+Nuclear Offset      : 0.29 arcsec (dead-center nuclear)
+Reporting Group     : <YOUR_TNS_GROUP>
+Reporter            : Thomas L. Chen (Independent Archival Astrophysics Observatory)
+
+--- Remarks (Copy/Paste into TNS Remarks Box) ---
+Previously unreported, radio- and X-ray-quiet nuclear brightening in the
+merging z = 0.2399 spiral galaxy SDSS J163123.64+393735.4 (GLADE+ 16331728;
+nuclear offset 0.29"). Across 4,437 direct IRSA ZTF DR PSF measurements
+(2018-2025), the galaxy maintained a steady six-year baseline (g = 20.46,
+r = 19.47, i = 19.01) before initiating a smooth +0.98 mag g-band
+(20.46 -> 19.47) and +0.55 mag r-band (19.47 -> 18.93) nuclear turn-on in
+early 2024, peaking March 2025 (MJD 60750.5, alert m_r = 19.91 AB,
+M_abs = -20.26, log10 L_opt = 43.48 erg/s, persistently blue with zero
+cooling over 100 days) and remaining elevated through late 2025. Onset was
+also captured in the final July 2024 NEOWISE-R visit (MJD 60516,
+Delta W2 = +0.21 mag, T_dust ~ 643 K). Clean across 18 multi-wavelength
+archive catalogs (VLASS, FIRST, NVSS, eRASS1, 4XMM, 2SXPS, CSC2, 2RXS,
+Milliquas v8, Assef WISE AGN, Jiang+21 MirONG) with 0 TNS matches within 30".
+Candidate Changing-Look AGN (CL-AGN) turn-on or Ambiguous Nuclear Transient
+(ANT); optical classification spectroscopy is encouraged. Full multi-wavelength
+vetting report & figures: https://doi.org/10.5281/zenodo.25516086.
+==============================================================================

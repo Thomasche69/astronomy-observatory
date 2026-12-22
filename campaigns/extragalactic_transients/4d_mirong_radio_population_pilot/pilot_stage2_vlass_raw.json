@@ -1,0 +1,831 @@
+{
+  "J112018.31+193345.8": {
+    "name": "J112018.31+193345.8",
+    "ra": 170.0762,
+    "dec": 19.5627,
+    "epochs": {
+      "VLASS2.2": {
+        "date": "2021-11-21",
+        "peak_mjy": 0.596,
+        "rms_mjy": 0.136,
+        "snr": 4.4,
+        "is_se": false
+      },
+      "VLASS1.2": {
+        "date": "2019-04-19",
+        "peak_mjy": 0.787,
+        "rms_mjy": 0.128,
+        "snr": 6.2,
+        "is_se": false
+      },
+      "VLASS3.2": {
+        "date": "2024-05-01",
+        "peak_mjy": 0.426,
+        "rms_mjy": 0.141,
+        "snr": 3.0,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "J100955.70+220949.3": {
+    "name": "J100955.70+220949.3",
+    "ra": 152.482,
+    "dec": 22.1636,
+    "epochs": {
+      "VLASS2.2": {
+        "date": "2021-12-01",
+        "peak_mjy": 0.679,
+        "rms_mjy": 0.118,
+        "snr": 5.7,
+        "is_se": false
+      },
+      "VLASS3.2": {
+        "date": "2024-04-30",
+        "peak_mjy": 0.578,
+        "rms_mjy": 0.112,
+        "snr": 5.2,
+        "is_se": true
+      },
+      "VLASS1.2": {
+        "date": "2019-04-18",
+        "peak_mjy": 0.553,
+        "rms_mjy": 0.131,
+        "snr": 4.2,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "J020552.16+000411.8": {
+    "name": "J020552.16+000411.8",
+    "ra": 31.46733,
+    "dec": 0.06994,
+    "epochs": {
+      "VLASS4.1": {
+        "date": "2025-11-07",
+        "peak_mjy": 0.405,
+        "rms_mjy": 0.131,
+        "snr": 3.1,
+        "is_se": false
+      },
+      "VLASS3.1": {
+        "date": "2023-03-06",
+        "peak_mjy": 0.441,
+        "rms_mjy": 0.136,
+        "snr": 3.2,
+        "is_se": false
+      },
+      "VLASS2.1": {
+        "date": "2020-07-17",
+        "peak_mjy": 0.481,
+        "rms_mjy": 0.148,
+        "snr": 3.2,
+        "is_se": false
+      },
+      "VLASS1.1": {
+        "date": "2017-11-30",
+        "peak_mjy": 0.524,
+        "rms_mjy": 0.132,
+        "snr": 4.0,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "CGCG_009-041": {
+    "name": "CGCG_009-041",
+    "ra": 156.72749,
+    "dec": -0.5415,
+    "epochs": {
+      "VLASS3.1": {
+        "date": "2023-01-31",
+        "peak_mjy": 1.227,
+        "rms_mjy": 0.144,
+        "snr": 8.5,
+        "is_se": false
+      },
+      "VLASS1.1": {
+        "date": "2018-01-06",
+        "peak_mjy": 2.977,
+        "rms_mjy": 0.152,
+        "snr": 19.5,
+        "is_se": false
+      },
+      "VLASS2.1": {
+        "date": "2020-09-12",
+        "peak_mjy": 1.708,
+        "rms_mjy": 0.147,
+        "snr": 11.6,
+        "is_se": true
+      },
+      "VLASS4.1": {
+        "date": "2025-11-15",
+        "peak_mjy": 1.195,
+        "rms_mjy": 0.156,
+        "snr": 7.6,
+        "is_se": false
+      }
+    },
+    "alpha_se": {
+      "VLASS2.1": {
+        "alpha": -1.48,
+        "err": 0.48
+      }
+    }
+  },
+  "IC_1011": {
+    "name": "IC_1011",
+    "ra": 217.0189,
+    "dec": 1.00634,
+    "epochs": {
+      "VLASS1.2": {
+        "date": "2019-04-02",
+        "peak_mjy": 0.487,
+        "rms_mjy": 0.155,
+        "snr": 3.1,
+        "is_se": false
+      },
+      "VLASS3.2": {
+        "date": "2024-06-11",
+        "peak_mjy": 0.584,
+        "rms_mjy": 0.121,
+        "snr": 4.8,
+        "is_se": false
+      },
+      "VLASS2.2": {
+        "date": "2021-10-19",
+        "peak_mjy": 0.68,
+        "rms_mjy": 0.145,
+        "snr": 4.7,
+        "is_se": true
+      }
+    },
+    "alpha_se": {}
+  },
+  "J120057.93+064823.1": {
+    "name": "J120057.93+064823.1",
+    "ra": 180.2413,
+    "dec": 6.80641,
+    "epochs": {
+      "VLASS2.2": {
+        "date": "2021-10-17",
+        "peak_mjy": 1.744,
+        "rms_mjy": 0.133,
+        "snr": 13.1,
+        "is_se": false
+      },
+      "VLASS1.2": {
+        "date": "2019-05-01",
+        "peak_mjy": 2.319,
+        "rms_mjy": 0.217,
+        "snr": 10.7,
+        "is_se": false
+      },
+      "VLASS3.2": {
+        "date": "2024-06-26",
+        "peak_mjy": 1.81,
+        "rms_mjy": 0.139,
+        "snr": 13.0,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "J010320.42+140149.8": {
+    "name": "J010320.42+140149.8",
+    "ra": 15.83508,
+    "dec": 14.0305,
+    "epochs": {
+      "VLASS2.1": {
+        "date": "2020-07-16",
+        "peak_mjy": 1.527,
+        "rms_mjy": 0.179,
+        "snr": 8.5,
+        "is_se": false
+      },
+      "VLASS4.1": {
+        "date": "2025-10-14",
+        "peak_mjy": 1.16,
+        "rms_mjy": 0.127,
+        "snr": 9.1,
+        "is_se": false
+      },
+      "VLASS3.1": {
+        "date": "2023-01-31",
+        "peak_mjy": 1.227,
+        "rms_mjy": 0.118,
+        "snr": 10.4,
+        "is_se": true
+      },
+      "VLASS1.1": {
+        "date": "2017-10-08",
+        "peak_mjy": 1.38,
+        "rms_mjy": 0.113,
+        "snr": 12.2,
+        "is_se": false
+      }
+    },
+    "alpha_se": {
+      "VLASS3.1": {
+        "alpha": -0.34,
+        "err": 0.48
+      }
+    }
+  },
+  "J112446.21+045525.4": {
+    "name": "J112446.21+045525.4",
+    "ra": 171.1925,
+    "dec": 4.92372,
+    "epochs": {
+      "VLASS3.1": {
+        "date": "2023-02-13",
+        "peak_mjy": 0.649,
+        "rms_mjy": 0.149,
+        "snr": 4.4,
+        "is_se": true
+      },
+      "VLASS1.1": {
+        "date": "2018-01-03",
+        "peak_mjy": 0.443,
+        "rms_mjy": 0.155,
+        "snr": 2.9,
+        "is_se": false
+      },
+      "VLASS4.1": {
+        "date": "2025-11-17",
+        "peak_mjy": 0.595,
+        "rms_mjy": 0.158,
+        "snr": 3.8,
+        "is_se": false
+      },
+      "VLASS2.1": {
+        "date": "2020-07-22",
+        "peak_mjy": 0.606,
+        "rms_mjy": 0.2,
+        "snr": 3.0,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "J120942.22+320258.8": {
+    "name": "J120942.22+320258.8",
+    "ra": 182.4259,
+    "dec": 32.0496,
+    "epochs": {
+      "VLASS3.1": {
+        "date": "2023-03-23",
+        "peak_mjy": 0.311,
+        "rms_mjy": 0.124,
+        "snr": 2.5,
+        "is_se": true
+      },
+      "VLASS4.1": {
+        "date": "2025-11-08",
+        "peak_mjy": 0.387,
+        "rms_mjy": 0.135,
+        "snr": 2.9,
+        "is_se": false
+      },
+      "VLASS2.1": {
+        "date": "2020-09-12",
+        "peak_mjy": 0.522,
+        "rms_mjy": 0.172,
+        "snr": 3.0,
+        "is_se": false
+      },
+      "VLASS1.1": {
+        "date": "2017-12-02",
+        "peak_mjy": 0.394,
+        "rms_mjy": 0.137,
+        "snr": 2.9,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "J140950.27+105740.2": {
+    "name": "J140950.27+105740.2",
+    "ra": 212.4594,
+    "dec": 10.9611,
+    "epochs": {
+      "VLASS2.2": {
+        "date": "2021-10-04",
+        "peak_mjy": 0.309,
+        "rms_mjy": 0.136,
+        "snr": 2.3,
+        "is_se": false
+      },
+      "VLASS3.2": {
+        "date": "2024-06-27",
+        "peak_mjy": 0.281,
+        "rms_mjy": 0.134,
+        "snr": 2.1,
+        "is_se": false
+      },
+      "VLASS1.2": {
+        "date": "2019-05-08",
+        "peak_mjy": 0.159,
+        "rms_mjy": 0.141,
+        "snr": 1.1,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "J134123.20+151650.4": {
+    "name": "J134123.20+151650.4",
+    "ra": 205.3466,
+    "dec": 15.2806,
+    "epochs": {
+      "VLASS3.2": {
+        "date": "2024-06-20",
+        "peak_mjy": 0.264,
+        "rms_mjy": 0.127,
+        "snr": 2.1,
+        "is_se": false
+      },
+      "VLASS1.2": {
+        "date": "2019-04-11",
+        "peak_mjy": 0.412,
+        "rms_mjy": 0.113,
+        "snr": 3.7,
+        "is_se": true
+      },
+      "VLASS2.2": {
+        "date": "2021-11-15",
+        "peak_mjy": 0.329,
+        "rms_mjy": 0.125,
+        "snr": 2.6,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "J142808.89-023124.8": {
+    "name": "J142808.89-023124.8",
+    "ra": 217.037,
+    "dec": -2.5235,
+    "epochs": {
+      "VLASS2.2": {
+        "date": "2021-10-24",
+        "peak_mjy": 0.63,
+        "rms_mjy": 0.156,
+        "snr": 4.0,
+        "is_se": true
+      },
+      "VLASS1.2": {
+        "date": "2019-05-01",
+        "peak_mjy": 0.546,
+        "rms_mjy": 0.133,
+        "snr": 4.1,
+        "is_se": true
+      },
+      "VLASS3.2": {
+        "date": "2024-06-14",
+        "peak_mjy": 0.605,
+        "rms_mjy": 0.146,
+        "snr": 4.1,
+        "is_se": true
+      }
+    },
+    "alpha_se": {}
+  },
+  "J151345.76+311125.0": {
+    "name": "J151345.76+311125.0",
+    "ra": 228.4406,
+    "dec": 31.1902,
+    "epochs": {
+      "VLASS2.1": {
+        "date": "2020-10-09",
+        "peak_mjy": 0.727,
+        "rms_mjy": 0.131,
+        "snr": 5.5,
+        "is_se": false
+      },
+      "VLASS3.1": {
+        "date": "2023-01-22",
+        "peak_mjy": 0.664,
+        "rms_mjy": 0.116,
+        "snr": 5.7,
+        "is_se": true
+      },
+      "VLASS4.1": {
+        "date": "2025-09-28",
+        "peak_mjy": 0.439,
+        "rms_mjy": 0.153,
+        "snr": 2.9,
+        "is_se": false
+      },
+      "VLASS1.1": {
+        "date": "2017-10-03",
+        "peak_mjy": 0.589,
+        "rms_mjy": 0.134,
+        "snr": 4.4,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "WTP14abnpgk": {
+    "name": "WTP14abnpgk",
+    "ra": 251.477888,
+    "dec": -23.451942,
+    "epochs": {
+      "VLASS2.2": {
+        "date": "2022-02-06",
+        "peak_mjy": 0.216,
+        "rms_mjy": 0.125,
+        "snr": 1.7,
+        "is_se": false
+      },
+      "VLASS3.2": {
+        "date": "2024-09-22",
+        "peak_mjy": 0.395,
+        "rms_mjy": 0.131,
+        "snr": 3.0,
+        "is_se": false
+      },
+      "VLASS1.2": {
+        "date": "2019-07-02",
+        "peak_mjy": 0.261,
+        "rms_mjy": 0.173,
+        "snr": 1.5,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "J154843.06+220812.6": {
+    "name": "J154843.06+220812.6",
+    "ra": 237.1794,
+    "dec": 22.1368,
+    "epochs": {
+      "VLASS3.1": {
+        "date": "2023-01-16",
+        "peak_mjy": 3.466,
+        "rms_mjy": 0.182,
+        "snr": 19.0,
+        "is_se": false
+      },
+      "VLASS4.1": {
+        "date": "2025-08-28",
+        "peak_mjy": 1.86,
+        "rms_mjy": 0.142,
+        "snr": 13.1,
+        "is_se": false
+      },
+      "VLASS1.1": {
+        "date": "2017-09-26",
+        "peak_mjy": 0.344,
+        "rms_mjy": 0.113,
+        "snr": 3.1,
+        "is_se": false
+      },
+      "VLASS2.1": {
+        "date": "2020-07-16",
+        "peak_mjy": 1.43,
+        "rms_mjy": 0.13,
+        "snr": 11.0,
+        "is_se": true
+      }
+    },
+    "alpha_se": {
+      "VLASS2.1": {
+        "alpha": -0.4,
+        "err": 0.49
+      }
+    }
+  },
+  "WTP14acnjbu": {
+    "name": "WTP14acnjbu",
+    "ra": 264.328943,
+    "dec": 19.292112,
+    "epochs": {
+      "VLASS3.2": {
+        "date": "2024-06-16",
+        "peak_mjy": 0.685,
+        "rms_mjy": 0.118,
+        "snr": 5.8,
+        "is_se": true
+      },
+      "VLASS1.2": {
+        "date": "2019-03-31",
+        "peak_mjy": 0.456,
+        "rms_mjy": 0.135,
+        "snr": 3.4,
+        "is_se": true
+      },
+      "VLASS2.2": {
+        "date": "2021-10-09",
+        "peak_mjy": 0.653,
+        "rms_mjy": 0.134,
+        "snr": 4.9,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "WTP14adbjsh": {
+    "name": "WTP14adbjsh",
+    "ra": 342.953459,
+    "dec": -20.608018,
+    "epochs": {
+      "VLASS1.2": {
+        "date": "2019-06-29",
+        "peak_mjy": 0.425,
+        "rms_mjy": 0.151,
+        "snr": 2.8,
+        "is_se": false
+      },
+      "VLASS2.2": {
+        "date": "2022-02-05",
+        "peak_mjy": 0.42,
+        "rms_mjy": 0.133,
+        "snr": 3.2,
+        "is_se": false
+      },
+      "VLASS3.2": {
+        "date": "2024-10-04",
+        "peak_mjy": 0.494,
+        "rms_mjy": 0.147,
+        "snr": 3.4,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "J215648.45+004110.6": {
+    "name": "J215648.45+004110.6",
+    "ra": 329.2018,
+    "dec": 0.68627,
+    "epochs": {
+      "VLASS2.1": {
+        "date": "2020-07-19",
+        "peak_mjy": 1.645,
+        "rms_mjy": 0.133,
+        "snr": 12.3,
+        "is_se": true
+      },
+      "VLASS3.1": {
+        "date": "2023-03-28",
+        "peak_mjy": 1.778,
+        "rms_mjy": 0.156,
+        "snr": 11.4,
+        "is_se": false
+      },
+      "VLASS4.1": {
+        "date": "2025-09-24",
+        "peak_mjy": 1.587,
+        "rms_mjy": 0.128,
+        "snr": 12.4,
+        "is_se": false
+      },
+      "VLASS1.1": {
+        "date": "2017-09-27",
+        "peak_mjy": 1.726,
+        "rms_mjy": 0.098,
+        "snr": 17.5,
+        "is_se": false
+      }
+    },
+    "alpha_se": {
+      "VLASS2.1": {
+        "alpha": 0.3,
+        "err": 0.45
+      }
+    }
+  },
+  "WTP17aaldjb": {
+    "name": "WTP17aaldjb",
+    "ra": 197.064964,
+    "dec": 4.485906,
+    "epochs": {
+      "VLASS2.2": {
+        "date": "2021-12-24",
+        "peak_mjy": 0.213,
+        "rms_mjy": 0.154,
+        "snr": 1.4,
+        "is_se": false
+      },
+      "VLASS3.2": {
+        "date": "2024-07-23",
+        "peak_mjy": 0.431,
+        "rms_mjy": 0.153,
+        "snr": 2.8,
+        "is_se": true
+      },
+      "VLASS1.2": {
+        "date": "2019-05-15",
+        "peak_mjy": 0.275,
+        "rms_mjy": 0.136,
+        "snr": 2.0,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "WTP15acbuuv": {
+    "name": "WTP15acbuuv",
+    "ra": 154.672586,
+    "dec": -13.001884,
+    "epochs": {
+      "VLASS4.1": {
+        "date": "2025-11-02",
+        "peak_mjy": 0.95,
+        "rms_mjy": 0.163,
+        "snr": 5.8,
+        "is_se": false
+      },
+      "VLASS2.1": {
+        "date": "2020-09-18",
+        "peak_mjy": 5.482,
+        "rms_mjy": 0.161,
+        "snr": 34.0,
+        "is_se": false
+      },
+      "VLASS3.1": {
+        "date": "2023-03-15",
+        "peak_mjy": 1.269,
+        "rms_mjy": 0.137,
+        "snr": 9.3,
+        "is_se": false
+      },
+      "VLASS1.1": {
+        "date": "2018-01-30",
+        "peak_mjy": 9.313,
+        "rms_mjy": 0.145,
+        "snr": 64.1,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "WTP16aatsnw": {
+    "name": "WTP16aatsnw",
+    "ra": 254.844458,
+    "dec": 20.8298,
+    "epochs": {
+      "VLASS3.1": {
+        "date": "2023-01-21",
+        "peak_mjy": 0.169,
+        "rms_mjy": 0.114,
+        "snr": 1.5,
+        "is_se": false
+      },
+      "VLASS2.1": {
+        "date": "2020-08-08",
+        "peak_mjy": 0.315,
+        "rms_mjy": 0.126,
+        "snr": 2.5,
+        "is_se": true
+      },
+      "VLASS4.1": {
+        "date": "2025-09-19",
+        "peak_mjy": 0.381,
+        "rms_mjy": 0.161,
+        "snr": 2.4,
+        "is_se": false
+      },
+      "VLASS1.1": {
+        "date": "2017-09-22",
+        "peak_mjy": 0.289,
+        "rms_mjy": 0.127,
+        "snr": 2.3,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "WTP17aalzpx": {
+    "name": "WTP17aalzpx",
+    "ra": 50.856858,
+    "dec": -2.046782,
+    "epochs": {
+      "VLASS2.1": {
+        "date": "2020-08-15",
+        "peak_mjy": 0.448,
+        "rms_mjy": 0.155,
+        "snr": 2.9,
+        "is_se": true
+      },
+      "VLASS3.1": {
+        "date": "2023-03-10",
+        "peak_mjy": 0.537,
+        "rms_mjy": 0.137,
+        "snr": 3.9,
+        "is_se": true
+      },
+      "VLASS1.1": {
+        "date": "2017-11-19",
+        "peak_mjy": 0.385,
+        "rms_mjy": 0.159,
+        "snr": 2.4,
+        "is_se": false
+      },
+      "VLASS4.1": {
+        "date": "2025-12-19",
+        "peak_mjy": 0.634,
+        "rms_mjy": 0.151,
+        "snr": 4.2,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "WTP17aamzew": {
+    "name": "WTP17aamzew",
+    "ra": 146.2357,
+    "dec": 31.097848,
+    "epochs": {
+      "VLASS2.2": {
+        "date": "2021-12-03",
+        "peak_mjy": 0.315,
+        "rms_mjy": 0.17,
+        "snr": 1.9,
+        "is_se": true
+      },
+      "VLASS1.2": {
+        "date": "2019-04-20",
+        "peak_mjy": 0.259,
+        "rms_mjy": 0.268,
+        "snr": 1.0,
+        "is_se": false
+      },
+      "VLASS3.2": {
+        "date": "2024-07-06",
+        "peak_mjy": 0.244,
+        "rms_mjy": 0.179,
+        "snr": 1.4,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "WTP18aampwj": {
+    "name": "WTP18aampwj",
+    "ra": 26.676815,
+    "dec": 32.508168,
+    "epochs": {
+      "VLASS2.2": {
+        "date": "2021-11-04",
+        "peak_mjy": 0.681,
+        "rms_mjy": 0.136,
+        "snr": 5.0,
+        "is_se": false
+      },
+      "VLASS1.2": {
+        "date": "2019-06-09",
+        "peak_mjy": 0.519,
+        "rms_mjy": 0.135,
+        "snr": 3.9,
+        "is_se": false
+      },
+      "VLASS3.2": {
+        "date": "2024-07-20",
+        "peak_mjy": 0.676,
+        "rms_mjy": 0.127,
+        "snr": 5.3,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  },
+  "WTP18aajkmk": {
+    "name": "WTP18aajkmk",
+    "ra": 40.099143,
+    "dec": -2.728314,
+    "epochs": {
+      "VLASS3.1": {
+        "date": "2023-02-25",
+        "peak_mjy": 0.559,
+        "rms_mjy": 0.182,
+        "snr": 3.1,
+        "is_se": false
+      },
+      "VLASS4.1": {
+        "date": "2025-12-17",
+        "peak_mjy": 0.769,
+        "rms_mjy": 0.133,
+        "snr": 5.8,
+        "is_se": false
+      },
+      "VLASS1.1": {
+        "date": "2017-11-20",
+        "peak_mjy": 0.586,
+        "rms_mjy": 0.182,
+        "snr": 3.2,
+        "is_se": false
+      },
+      "VLASS2.1": {
+        "date": "2020-08-16",
+        "peak_mjy": 0.499,
+        "rms_mjy": 0.207,
+        "snr": 2.4,
+        "is_se": false
+      }
+    },
+    "alpha_se": {}
+  }
+}

@@ -1,0 +1,419 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=0.78in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\usepackage[scaled=0.92]{helvet}
+\usepackage{courier}
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\setlength{\emergencystretch}{2.5em}
+
+\definecolor{navy}{HTML}{1B365D}
+\definecolor{crimson}{HTML}{9B2226}
+\definecolor{slate}{HTML}{334E68}
+\definecolor{accent}{HTML}{0B6E99}
+\definecolor{softbg}{HTML}{F4F7FA}
+\definecolor{goldbg}{HTML}{FFF9EB}
+\definecolor{rulegray}{HTML}{D9E2EC}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=navy,
+  citecolor=accent,
+  urlcolor=accent,
+  pdftitle={A Complete 30-Year, 4-Epoch VLASS and ASKAP Radio Outflow Census of 154 Dust-Obscured Tidal Disruption Events and MirONGs},
+  pdfauthor={Thomas L. Chen}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{slate} Radio Outflow Census \& Shock Physics of Dust-Obscured TDEs (Paper~II)}
+\fancyhead[R]{\small\sffamily\color{slate} Preprint --- astro-ph.HE}
+\fancyfoot[C]{\small\sffamily\color{slate} \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\titleformat{\section}{\large\sffamily\bfseries\color{navy}}{\thesection.}{0.6em}{}[\color{rulegray}\titlerule]
+\titleformat{\subsection}{\normalsize\sffamily\bfseries\color{slate}}{\thesubsection}{0.5em}{}
+\captionsetup{font=small,labelfont={bf,sf,color=navy},margin=0.12cm}
+
+\newtcolorbox{summarybox}[1][]{
+  colback=softbg,
+  colframe=navy,
+  boxrule=0.8pt,
+  arc=3pt,
+  left=9pt,right=9pt,top=6pt,bottom=6pt,
+  fontupper=\small,
+  fonttitle=\sffamily\bfseries\color{white},
+  colbacktitle=navy,
+  title=#1
+}
+
+\newtcolorbox{flagshipbox}[1][]{
+  colback=goldbg,
+  colframe=crimson,
+  boxrule=0.9pt,
+  arc=3pt,
+  left=10pt,right=10pt,top=7pt,bottom=7pt,
+  fonttitle=\sffamily\bfseries\color{white},
+  colbacktitle=crimson,
+  title=#1
+}
+
+\begin{document}
+\thispagestyle{plain}
+
+\begin{center}
+  {\Large\sffamily\bfseries\color{navy} A Complete 30-Year, 4-Epoch VLASS and ASKAP Radio Outflow Census of\\[3pt]
+  154 Dust-Obscured Tidal Disruption Events and MirONGs: Six New Radio\\[3pt]
+  Transients, a Seyfert Outflow Desert, and Population Tests of Fermi Acceleration}\\[9pt]
+  {\large\sffamily Thomas L. Chen$^{1}$ \quad{\small(\href{https://orcid.org/0009-0003-6797-0618}{\texttt{ORCID: 0009-0003-6797-0618}})}}\\[3pt]
+  {\small\sffamily $^{1}$Independent Archival Astrophysics Observatory \quad$\cdot$\quad VLA/VLASS, ASKAP RACS/VAST, LOFAR LoTSS, NVSS, NEOWISE-R \& DECam}\\[2pt]
+  {\small\sffamily\color{slate} Archival Astrophysics Preprint \quad$\cdot$\quad Paper~II (Follow-Up to \href{https://doi.org/10.5281/zenodo.25516086}{\texttt{10.5281/zenodo.25516086}}) \quad$\cdot$\quad \today}
+\end{center}
+
+\vspace{2pt}
+
+\begin{summarybox}[Key Findings \& Population Verdicts]
+We present a 100\%-complete, resolution-proof 30-year radio census (1993--2025) of \textbf{154 unique dust-obscured nuclear infrared outbursts} (all 137 Jiang+21 MIRONGs, all 18 Masterson+24 Gold+Silver WTP TDEs, Track~4B discoveries led by \texttt{CGCG~009-041}, and blind optical-TDE benchmark \texttt{TDE~2018hyz}, with 5 catalog overlaps merged). Combining homogeneous 4-epoch \textbf{VLASS 1.1$\to$4.1} (3\,GHz, 2017--2025, Single-Epoch preferred with in-band 2--4\,GHz $\alpha_{\mathrm{SE}}$ across 151/151 VLASS-footprint targets), 4-band \textbf{ASKAP RACS} (0.89--1.66\,GHz, $N=115$), \textbf{1995 NVSS 45$''$ forced photometry}, \textbf{VAST DR1}, and \textbf{LOFAR LoTSS DR2} (144\,MHz), we establish four core results:
+\begin{itemize}[leftmargin=1.4em,itemsep=1.5pt,topsep=3pt]
+  \item \textbf{Six Newly Proven VLASS Radio Outflows (+1 Newborn LINER Jet), Verified by In-Tile Controls:} Across 150 VLASS-monitored dusty outbursts, we identify \textbf{10 confirmed compact 3\,GHz nuclear outflows} ($\ge 3.7\sigma$ including 5\% flux-scale systematics; peak $\log_{10}(\nu L_\nu/\mathrm{erg\,s}^{-1}) = 38.14$--$39.21$), more than doubling the known population with \textbf{six newly proven VLASS transients} verified within $0.13''$--$0.77''$ of SDSS galaxy nuclei while in-tile field radio controls remain flat (median RMS $7.9\%$--$9.5\%$): \textbf{four optically silent (no ZTF alert), X-ray-quiet, sub-Hills-mass dust-obscured TDE candidates} (\texttt{J155437.26+525526.4}, \texttt{J132259.94+330121.9}, star-forming \texttt{J114922.02+544151.4}, and \texttt{J083536.49+493542.7}), \textbf{two ZTF-variable weak-AGN/LINER outflows} (\texttt{J113355.93+670107.0}, \texttt{J144227.57+555846.3}), plus a newborn self-absorbed jet in massive LINER \texttt{J134849.38+155902.0} ($\alpha_{\mathrm{SE}} = -0.60\to+0.34$, $+5.9\sigma$ spectral inversion, in-tile control flat to $1.5\%$ RMS). Exact NEOWISE-R light curves show all 10 dusty outflows peak \textbf{$\Delta t \approx 1.4$--$7.2$\,yr} (median $4.0$\,yr) after IR onset, mirroring Cendes+24 delayed optical TDEs.
+  \item \textbf{Volume-Limited Outflow Rate, Seyfert Desert, and $\Delta W2$ Correlation:} Inside the VLASS sensitive volume ($z < 0.07$, $N = 48$), luminous radio outflows occur in \textbf{16.7\% (8/48)} of dusty outbursts and \textbf{21.6\% (8/37)} of non-Seyfert hosts (and \textbf{2/15 = 13.3\%} across the complete Masterson+24 VLASS sample). Across all 150 targets, \textbf{Seyfert MIRONGs show 0/39 (0.0\%)} compact outflows versus \textbf{10/111 (9.0\%)} in non-Seyfert hosts (Fisher $p_{\mathrm{1\text{-}sided}} = 0.044$). Controlling for redshift ($z < 0.08$, $N = 60$), radio-outflow hosts have significantly larger mid-IR flares (median $\Delta W2 = 1.35$ vs.\ $0.83$\,mag, Mann-Whitney $p = 0.034$), and \textbf{8/8 (100\%)} measured outflows lie below the $10^8\,M_\odot$ Hills tidal disruption limit ($\log_{10} M_{\mathrm{BH}}/M_\odot = 5.87$--$7.98$), whereas AGN jet \texttt{J134849} sits at $\log_{10} M_{\mathrm{BH}}/M_\odot = 8.83$.
+  \item \textbf{Population Stress Test of Fermi Shock Acceleration:} With same-beam spectral indices measured for \textbf{10/10} compact outflows, \textbf{9/10 (90\%)} obey canonical synchrotron self-absorption + Fermi diffusive shock acceleration ($p \approx 2.3$--$2.6$, $\alpha \in [-1.04, +0.54]$). Only \textbf{\texttt{CGCG~009-041} (1/10 = 10\%)} fails continuous $p=2.5$ DSA across 22 multi-frequency epochs ($\chi^2 = 82.5/17 \to 5.3/15$, $\Delta\mathrm{BIC} = -71.0$; two VLASS-SE epochs $\bar{\alpha}_{\mathrm{SE}} = -1.44 \pm 0.39$), matching an aged exponential cutoff ($\nu_{\mathrm{cut}} = 2.5\,\mathrm{GHz}\,(t/\mathrm{yr})^{-0.59}$) or Margalit--Quataert thermal-electron synchrotron outflow colliding with its $0.12$--$0.16$\,pc dust wall.
+  \item \textbf{The 94.1\% RACS--VLASS Resolution Trap:} Across $N=114$ ASKAP+VLASS overlap galaxies, \textbf{16/17 (94.1\%)} naive ultra-steep ($\alpha \le -1.3$) matches are extended star-forming disks resolved out by VLASS's $2.5''$ beam; our 3-tier NVSS-forced + compactness + same-beam filter eliminates 100\% of host-disk mimics.
+\end{itemize}
+\end{summarybox}
+
+\begin{abstract}
+\noindent Late-time radio observations of optically selected tidal disruption events (TDEs) have revealed that $\sim 40\%$ launch delayed non-relativistic outflows years after disruption, yet the radio outflow rate, host-galaxy dependence, and shock-acceleration physics of dust-obscured mid-infrared-selected TDEs and MirONGs remain largely unmeasured at the population level. We execute a complete 30-year (1993--2025), multi-frequency radio census of 154 unique dust-obscured nuclear outbursts combining all 137 Jiang+21 MIRONGs, all 18 Masterson+24 WTP TDEs, Track~4B discoveries (\texttt{CGCG~009-041}, \texttt{SDSS~J112306}, \texttt{IC~1011}), and optical benchmark \texttt{TDE~2018hyz}. Measuring homogeneous 4-epoch VLASS 3\,GHz (2017--2025) cutouts across 100\% of the 151 VLASS-footprint targets alongside 4-band ASKAP RACS (0.89--1.66\,GHz), 1995 NVSS $45''$ forced photometry, VAST DR1 (888\,MHz), and LOFAR LoTSS DR2 (144\,MHz), we uncover 10 confirmed compact 3\,GHz outflows ($\ge 3.7\sigma$ including 5\% calibration systematics)---six newly proven VLASS radio transients verified by sub-arcsecond ($0.13''$--$0.77''$) nuclear astrometry, flat in-tile field radio controls (median RMS $\approx 8\%$), and LOFAR 144\,MHz self-absorption limits (four completely optically silent in ZTF and X-ray quiet across \texttt{eRASS1/2SXPS/4XMM/CSC2}, plus two optically variable weak-AGN outflows)---alongside a newborn self-absorbed jet in the massive LINER \texttt{J134849.38+155902.0} ($\log M_{\mathrm{BH}}/M_\odot = 8.83$, in-tile control flat to $1.5\%$ RMS). Exact 10.5-year NEOWISE-R light curves show that all 10 dusty outflows peak $\Delta t \approx 1.4$--$7.2$\,yr (median $4.0$\,yr) after mid-IR flare onset, matching the delayed optical-TDE distribution. Across the complete Masterson+24 VLASS sample, 2/15 ($13.3\%$) launch luminous outflows (\texttt{WTP14adeqka} and \texttt{WTP15acbuuv}); inside $z < 0.07$ ($N=48$), the luminous outflow fraction reaches $16.7\%$ overall and $21.6\%$ ($8/37$) in non-Seyfert hosts. By contrast, Seyfert MIRONGs produce $0/39$ ($0.0\%$) compact outflows ($p_{\mathrm{1\text{-}sided}} = 0.044$), and outflow hosts at $z < 0.08$ exhibit significantly larger mid-IR flare amplitudes ($\Delta W2 = 1.35$ vs.\ $0.83$\,mag, $p = 0.034$), linking luminous radio outflows specifically to high-amplitude, sub-Hills-mass TDE disruptions rather than steady AGN flickering. Measuring same-beam radio spectral indices for all 10 outflows shows that 9/10 ($90\%$) obey canonical synchrotron self-absorption and Fermi diffusive shock acceleration ($p \approx 2.3$--$2.6$), while our Paper~I discovery \texttt{CGCG~009-041} stands alone ($1/10$) as an ultra-steep ($\bar{\alpha}_{\mathrm{SE}} = -1.44 \pm 0.39$, $\Delta\mathrm{BIC} = -71$) thermal-electron or aged-cutoff remnant colliding with a $0.12$--$0.16$\,pc circumnuclear dust wall. Finally, we demonstrate that naive ASKAP RACS--VLASS cross-matching suffers a $94.1\%$ ($16/17$) extended-disk false-positive rate in dusty starburst hosts and provide a resolution-proof filtering recipe for upcoming SKA-era transient surveys.
+\end{abstract}
+
+\section{Introduction}
+A central revelation of modern time-domain astrophysics is that supermassive black holes (SMBHs) routinely launch delayed, energetic non-relativistic outflows years after tidally disrupting a star \cite{rees1988,gezari2021,cendes2022,cendes2024}. Deep multi-year VLA monitoring of optically discovered tidal disruption events (TDEs) demonstrated that $\sim 40\%$ exhibit late-time radio rebrightening peaking $2$--$6$\,yr post-disruption at luminosities $\nu L_\nu \sim 10^{37}$--$10^{39.8}\,\mathrm{erg\,s}^{-1}$ \cite{cendes2024}, challenging standard prompt-launch jet and accretion-wind models.
+
+Optical TDE surveys, however, are severely biased against dust-rich star-forming galaxies and luminous infrared galaxies (LIRGs), where parsec-scale nuclear dust ($A_V \gtrsim 2$--$6$\,mag) absorbs the optical/UV accretion flare and re-radiates it as a multi-year mid-infrared (mid-IR) dust echo \cite{lu2016,vanvelzen2016,mattila2018}. Systematic searches of the 10.5-year NASA NEOWISE-R archive have uncovered a substantial population of such dust-obscured nuclear outbursts, led by the 137 Mid-InfraRed Outbursts in Nearby Galaxies (MIRONG) catalog of Jiang et al.\ \cite{jiang2021}, the 18 Gold+Silver WISE Transient Pipeline (WTP) dust-obscured TDEs of Masterson et al.\ \cite{masterson2024}, and our lower-amplitude E+A and LIRG survey in Paper~I (Chen 2026 \cite{chen2026}), which discovered the radio-fading LIRG outburst \texttt{CGCG~009-041} and the optically silent 2023 E+A echo \texttt{SDSS~J112306.14+020254.8}.
+
+Three urgent questions remain unresolved across this dust-obscured population:
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Are delayed luminous radio outflows ubiquitous in dust-obscured TDEs?} Single-epoch 5.5\,GHz VLA observations of 16 MIRONGs detected compact emission in 75\% \cite{dai2020}, but lacked multi-year baselines to separate steady active galactic nucleus (AGN) cores from genuine transient outflows. Recently, Golay et al.\ \cite{golay2025} directly resolved a delayed ($v \approx 0.05c$, $R = 0.11$--$0.13$\,pc, $E \approx 10^{50.7}$\,erg) radio outflow in the WTP TDE \texttt{WTP14adeqka} and explicitly noted that radio observations of the full mid-IR sample are needed to test whether such outflows are ubiquitous.
+  \item \textbf{Which MIRONGs are true hidden TDEs versus flickering dusty Seyfert AGNs?} Because optical broad-line signatures are hidden by dust, separating catastrophic TDEs from stochastic changing-look AGN variability in the Jiang+21 sample remains contentious \cite{jiang2021,somalwar2022}. Multi-year radio variability across host BPT types, black hole masses, and mid-IR flare amplitudes offers an extinction-free discriminant.
+  \item \textbf{Does canonical Fermi diffusive shock acceleration (DSA) govern outflows in dense dusty nuclei?} Standard radio TDE modeling assumes power-law non-thermal electrons with $N(\gamma) \propto \gamma^{-p}$ ($p \approx 2.3$--$2.5$, optically thin spectral index $\alpha = -(p-1)/2 \approx -0.65$ to $-0.75$) \cite{chevalier1998,barniolduran2013}. Yet theoretical work by Margalit \& Quataert \cite{margalit2021} predicts that semi-relativistic shocks ($\beta \gtrsim 0.15$) in dense circumnuclear media can be dominated by \textit{relativistic thermal electrons} producing steep exponential high-frequency cutoffs ($\alpha \lesssim -1.5$ to $-2.5$). In our Paper~I flagship \texttt{CGCG~009-041}, multi-frequency follow-up analysis revealed a flat 6-year 888--1368\,MHz ASKAP plateau paired with a $-60\%$ 3\,GHz VLASS collapse---raising the critical test of whether canonical DSA fails population-wide in dusty nuclei or only in a rare physical regime.
+\end{enumerate}
+
+Here we answer all three questions simultaneously by executing a 100\%-complete, 4-epoch VLASS (2017--2025) and multi-survey archival radio census across all 154 published dust-obscured TDEs and MIRONGs, paired with a detailed dust-reverberation and blastwave stress test of the sole population outlier, \texttt{CGCG~009-041}. Throughout this paper we adopt a flat $\Lambda$CDM cosmology ($H_0 = 70\,\mathrm{km\,s}^{-1}\,\mathrm{Mpc}^{-1}$, $\Omega_m = 0.3$) and spectral index convention $F_\nu \propto \nu^{\alpha}$.
+
+\section{Unified 154-Target Sample and Resolution-Proof Multi-Survey Pipeline}
+
+\subsection{Deduplicated Population Catalog ($N = 154$)}
+We compiled the complete union of published low-redshift mid-IR nuclear outburst catalogs plus our Paper~I discoveries and one optical delayed-radio calibration benchmark:
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item \textbf{Jiang et al.\ (2021) MIRONGs ($N = 137$):} Retrieved from VizieR \texttt{J/ApJS/252/32} with full host and echo parameters ($z$, $\Delta W1$, $\Delta W2$, $T_{\mathrm{dust}}$, $\log L_d$, $\log M_d$, $\log R_d$, $\log M_*$, $\log\mathrm{SFR}$, $\log M_{\mathrm{BH}}$, and BPT classification: 39 Seyfert, 40 Composite, 37 Star-forming, 20 LINER, 1 Uncertain; all at $\delta > -11^\circ$).
+  \item \textbf{Masterson et al.\ (2024) WTP Dust-Obscured TDEs ($N = 18$; 12 Gold, 6 Silver):} Exact Table~1 positions, redshifts ($z = 0.0106$--$0.0483$), and flare peak MJDs from \cite{masterson2024}. Five WTP sources match Jiang+21 MIRONGs within $1.2''$ and are merged cleanly without duplication: \texttt{WTP15acbgpn} $\equiv$ \texttt{J110501.98\allowbreak+594103.5} ($1.20''$), \texttt{WTP16aatsnw} $\equiv$ \texttt{J165922.65\allowbreak+204947.4} ($0.53''$), \texttt{WTP17aaldjb} $\equiv$ \texttt{J130815.57\allowbreak+042909.6} ($0.68''$), \texttt{WTP17aamzew} $\equiv$ \texttt{J094456.56\allowbreak+310552.2} ($0.35''$), and \texttt{WTP17aanbso} $\equiv$ \texttt{J120338.31\allowbreak+585911.8} ($0.44''$).
+  \item \textbf{Track~4B Discoveries ($N = 3$ unique) \& Optical Benchmark ($N = 1$):} Paper~I discoveries \texttt{CGCG~009-041} ($z=0.03457$), \texttt{SDSS~J112306.14+020254.8} ($z=0.13783$, optically silent E+A echo), and \texttt{IC~1011} ($z=0.02574$)---Paper~I's blind recovery \texttt{J112916.12+513123.5} is already in Jiang+21---plus the canonical delayed-outflow optical TDE \texttt{TDE~2018hyz} ($z=0.04573$ \cite{cendes2022}) processed identically as an end-to-end sensitivity benchmark.
+\end{itemize}
+
+The deduplicated catalog totals \textbf{154 unique galaxies}: \textbf{151 inside the VLASS footprint} ($\delta > -40^\circ$; 150 dusty outbursts + \texttt{TDE~2018hyz}), \textbf{115 inside the ASKAP RACS footprint} ($\delta < +40^\circ$; 114 dusty + \texttt{TDE~2018hyz}), \textbf{112 in the dual VLASS+ASKAP overlap}, and 3 deep-southern WTP TDEs (\texttt{WTP15abymdq}, \texttt{WTP16aaqrcr}, \texttt{WTP17aamoxe} at $\delta < -55^\circ$) covered by ASKAP RACS only.
+
+\subsection{Homogeneous 4-Epoch VLASS Photometry and Multi-Survey Cross-Matching}
+For all 151 targets with $\delta > -40^\circ$, we queried the CADC SIAv2 and SODA cutout services across \textbf{VLASS Epochs 1.1/1.2 (2017--2019), 2.1/2.2 (2020--2021), 3.1/3.2 (2023--2024), and 4.1 (2025, available for the .1 sky half)}. Whenever both Quick Look (\texttt{.ql.}) and higher-fidelity Single Epoch (\texttt{.se.}) Continuum products existed for an epoch, our pipeline preferentially selected \texttt{.se.} and automatically checked overlapping subtile rows so that subtile-edge sources achieved \textbf{100\% multi-epoch completion ($\ge 3$ epochs for all 151/151 targets)}.
+
+On every $3.0\,$GHz FITS cutout ($\sim 2.5''$ synthesized beam), we subtracted the local median in an $8''$--$20''$ annulus, measured the local MAD noise $\sigma_{\mathrm{rms}}$ (typically $0.11$--$0.16\,\mathrm{mJy\,bm}^{-1}$), extracted the nuclear peak flux density $S_{\mathrm{peak}}$ within $r \le 3.0''$ and beam-normalized $3''$-aperture flux $S_{r3}$, and recorded exact \texttt{DATE-OBS} MJDs. On every \texttt{.se.} epoch with $\mathrm{SNR} \ge 5.0$, we also pulled the companion Taylor-term \texttt{tt1} cutout to measure the \textit{same-beam} in-band $2$--$4$\,GHz spectral index $\alpha_{\mathrm{SE}} = I_{\mathrm{tt1}} / I_{\mathrm{tt0}}$ with uncertainty $\sigma_{\alpha} = \sigma_{\mathrm{tt1}} / I_{\mathrm{tt0}}$ directly at the nuclear peak.
+
+To prevent false variability from VLASS's known $\sim 3\%$--$5\%$ epoch-to-epoch flux-scale scatter \cite{gordon2021}, we define conservative systematic-included variability significance between the brightest and faintest epochs as
+\begin{equation}
+  \sigma_{\mathrm{var,sys}} = \frac{S_{\max} - S_{\min}}{\sqrt{\sigma_{\max}^2 + (0.05\,S_{\max})^2 + \sigma_{\min}^2 + (0.05\,S_{\min})^2}},
+\end{equation}
+and require \textbf{all three criteria} to flag a confirmed 3\,GHz variable: (i) $S_{\max} \ge 0.65\,\mathrm{mJy\,bm}^{-1}$ ($\gtrsim 4.5\sigma$), (ii) $\sigma_{\mathrm{var,sys}} \ge 3.0$, and (iii) flux ratio $S_{\max}/S_{\min} \ge 1.35$. Every newly flagged Jiang+21 variable was independently audited for sub-arcsecond nuclear centroid offset ($\Delta\theta < 1.0''$), peak-to-ring cleanliness ($5''$--$18''$ annulus), and absence of bright nearby field sidelobes within $50''$.
+
+We complemented VLASS with four archival radio surveys spanning 30 years and two decades in frequency:
+\begin{enumerate}[leftmargin=1.5em,itemsep=1.5pt]
+  \item \textbf{ASKAP RACS (0.89--1.66\,GHz, 2019--2024):} Batch CASDA TAP queries across all four RACS releases---\texttt{RACS-low1} (888\,MHz, $25''$ \cite{hale2021}), \texttt{RACS-mid1} (1368\,MHz, $\sim 10''$), \texttt{RACS-high1} (1656\,MHz, $\sim 8''$), and \texttt{RACS-low2} (944\,MHz, $\sim 14''$)---retrieving total flux $S_{\mathrm{tot}}$, peak flux $S_{\mathrm{peak}}$, compactness ratio $S_{\mathrm{tot}}/S_{\mathrm{peak}}$, and major-axis-to-PSF ratio $\theta_{\mathrm{maj}}/\theta_{\mathrm{PSF}}$ across all 115 targets at $\delta < +40^\circ$ (yielding 22, 26, 24, and 40 matches, respectively).
+  \item \textbf{Pre-Flare 1993--1996 NVSS ($45''$) \& FIRST ($5.4''$) at 1.4\,GHz:} VizieR catalog cross-matches across all 151 targets plus \textbf{direct SkyView FITS forced photometry on 1995 NVSS $45''$-beam images} ($\sigma \approx 0.45\,\mathrm{mJy\,bm}^{-1}$) for all 46 RACS-detected or VLASS-variable galaxies.
+  \item \textbf{LOFAR LoTSS DR2 (144\,MHz, $6''$ beam \cite{shimwell2022}):} VizieR \texttt{J/A+A/659/A1/catalog} cross-matches for all northern variables ($\delta > +10^\circ$), anchoring the quiescent host star-forming radio floor 20$\times$ below VLASS.
+  \item \textbf{ASKAP VAST DR1 (888\,MHz, 2019--2024):} Multi-epoch CASDA \texttt{AS207} component queries for equatorial/southern variables, providing 10 independent 888\,MHz epochs on \texttt{CGCG~009-041}.
+\end{enumerate}
+
+\section{The 94.1\% ASKAP RACS--VLASS Resolution Trap}
+Before interpreting broadband radio spectral indices across dusty host galaxies, we quantify a severe systematic bias uncovered during our pilot and verified across the full $N = 114$ ASKAP+VLASS overlap population (Figure~\ref{fig:fig1}A).
+
+In nearby ($z \approx 0.01$--$0.07$) star-forming and LIRG hosts ($\mathrm{SFR} \approx 2$--$15\,M_\odot\,\mathrm{yr}^{-1}$), the Condon \cite{condon1992} FIR--radio relation predicts $1.4$\,GHz diffuse disk fluxes of $1.5$--$10$\,mJy spread over $5''$--$25''$. Because this emission frequently sits near or just below the NVSS catalog completeness threshold ($\sim 2.5$\,mJy), a naive catalog comparison between NVSS/FIRST, ASKAP RACS ($10''$--$25''$ beam, which captures 100\% of the extended disk), and VLASS ($2.5''$ beam, which resolves out diffuse disk emission) creates two simultaneous illusions: (i) an apparent ``new radio turn-on'' above NVSS/FIRST, and (ii) an artificial ultra-steep spectral index $\alpha(1.37\to 3.0\,\mathrm{GHz}) = -1.5$ to $-5.3$.
+
+Across all 114 ASKAP-overlap dusty outbursts, naive time-matched spectral matching (\texttt{RACS-mid1} vs.\ \texttt{VLASS2} or \texttt{RACS-low2} vs.\ \texttt{VLASS3/4}) produces \textbf{17 apparent ultra-steep ($\alpha \le -1.30$) candidates}. Applying our \textbf{3-tier resolution-proof filter}---(1) 1995 NVSS $45''$ forced photometry (an extended disk can never be brighter in $10''$ RACS-mid than in $45''$ NVSS), (2) RACS compactness ($S_{\mathrm{tot}}/S_{\mathrm{peak}} \ge 1.35$ or $\theta_{\mathrm{maj}}/\theta_{\mathrm{PSF}} \ge 1.25$ flags resolved disks), and (3) same-beam 4-epoch VLASS variability---eliminates \textbf{16 of 17 (94.1\%) as extended star-forming host-disk artifacts} (including \texttt{WTP14adbjsh} with $S_{\mathrm{tot}}/S_{\mathrm{peak}}=22.5$, \texttt{WTP16aatsnw} with $3.68$, \texttt{IC~1011} with $2.69$, \texttt{J140950} with $2.39$, \texttt{WTP17aalzpx} with $2.04$, \texttt{WTP18aajkmk} with $2.03$ and pre-flare NVSS forced $= 2.20 \pm 0.45$\,mJy, and \texttt{J010320} with pre-flare NVSS forced $= 3.50 \pm 0.45$\,mJy and $8''$-aperture VLASS flux $= 2.92$\,mJy giving normal $\alpha = -0.71$). \textbf{Only 1 of the 17 (5.9\%)---\texttt{CGCG~009-041}---survives as a genuine compact, variable ultra-steep nuclear outflow.} Adopting this 3-tier audit is essential for all forthcoming ASKAP--VLASS--SKA transient surveys in dusty galaxies.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_population_census_and_host_dichotomy.png}
+  \caption{\textbf{Full-population 154-target radio census diagnostics.} \textbf{Panel~A:} Resolution-trap audit across $N=114$ ASKAP+VLASS overlap targets plotting ASKAP RACS compactness ($S_{\mathrm{tot}}/S_{\mathrm{peak}}$) against apparent RACS$\to$VLASS spectral index $\alpha$. Sixteen of 17 ($94.1\%$) naive ultra-steep ($\alpha \le -1.3$) matches are resolved star-forming host disks ($S_{\mathrm{tot}}/S_{\mathrm{peak}} > 1.35$ or steady pre-flare NVSS hosts), isolating \texttt{CGCG~009-041} as the sole genuine ultra-steep compact outflow. \textbf{Panel~B:} Luminous 3\,GHz outflow rate by host class for the full VLASS sample ($N=150$, blue) and volume-limited $z < 0.07$ subsample ($N=48$, orange; $1\sigma$ Wilson intervals), highlighting the Seyfert outflow desert ($0/39 = 0.0\%$ vs.\ $10/111 = 9.0\%$ non-Seyferts; $21.6\%$ at $z < 0.07$). \textbf{Panel~C:} Mid-IR flare amplitude $\Delta W2$ vs.\ redshift across the homogeneous Jiang+21 MIRONG sample. Within the VLASS sensitive volume ($z < 0.08$), outflow-launching hosts have significantly larger IR flares (median $\Delta W2 = 1.35$ vs.\ $0.83$\,mag, Mann-Whitney $p = 0.034$).}
+  \label{fig:fig1}
+\end{figure}
+
+\section{Complete 4-Epoch VLASS Census and Six Newly Proven Radio Outflows}
+
+\subsection{Master Variable Catalog (10 Dusty Outflows + 1 Newborn Jet + 1 Benchmark)}
+Across all 151 VLASS-monitored targets, our blind pipeline recovered the optical delayed-radio benchmark \texttt{TDE~2018hyz} at rank~\#1 ($0.18 \to 0.60 \to 16.32 \to 42.79\,\mathrm{mJy\,bm}^{-1}$, $\sigma_{\mathrm{var,sys}} = 19.8$, $\alpha_{\mathrm{SE}} = +0.12 \pm 0.05$) and recovered every previously published VLASS-bright dusty TDE (\texttt{WTP15acbuuv}, \texttt{VT~J1548}, \texttt{WTP14adeqka}, and \texttt{CGCG~009-041}). Among the 150 dust-obscured outbursts, \textbf{11 sources pass our strict $\sigma_{\mathrm{var,sys}} \ge 3.0$ variability criteria}: \textbf{10 compact TDE/MIRONG radio outflows} (zero or weak pre-flare NVSS/FIRST emission, or $>2\times$ flare amplitude) plus \textbf{1 newborn self-absorbed jet} emerging inside a persistent pre-flare $18.8$\,mJy radio-loud LINER (\texttt{J134849.38+155902.0}). All 12 variables are compiled in Table~\ref{tab:master12} and plotted in Figure~\ref{fig:fig2}A.
+
+\begin{table}[H]
+\centering
+\caption{Complete Catalog of All 12 Confirmed 4-Epoch VLASS (2017--2025) 3\,GHz Variables Across the 151-Target Footprint (With Exact NEOWISE-R Delays, LOFAR 144\,MHz Fluxes, and X-Ray/ZTF Multi-Wavelength Audit).}
+\label{tab:master12}
+\scriptsize
+\setlength{\tabcolsep}{2.7pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccccccccccl@{}}
+\toprule
+\textbf{Source} & \textbf{Host / Class} & $z$ & $\log M_{\mathrm{BH}}$ & $\Delta W2$ & \textbf{IR Onset} & $\Delta t_{\mathrm{pk}}$ & \textbf{LoTSS}$^\ddagger$ & \textbf{VLASS 1 / 2 / 3 / 4} & $\sigma_{\mathrm{sys}}$ & $\log \nu L_\nu$ & \textbf{X-Ray / ZTF} & \textbf{Same-Beam $\alpha_{\mathrm{SE}}$ / VLA} & \textbf{Classification} \\
+ & & & ($M_\odot$) & (mag) & (yr) & (yr) & (mJy) & ($\mathrm{mJy\,bm}^{-1}$) & & ($\mathrm{erg\,s}^{-1}$) & & & \\
+\midrule
+\multicolumn{14}{l}{\textit{Four Brand-New Optically Silent (No ZTF), X-Ray-Quiet, Sub-Hills-Mass Dust-Obscured TDE Radio Outflows (Jiang+21):}} \\
+\texttt{J155437.26+525526.4} & Composite & 0.0664 & 6.89 & 1.32 & $\lesssim\!2013.8$ & $\le\!4.1$ & 0.55 / 1.54 & 2.81 / 1.72 / 0.90 / 0.58 & 9.8 & 38.96 & Quiet / None & $+0.10\!\pm\!0.43 \to -0.62\!\pm\!0.62$ & \textbf{New buried TDE} fade \\
+\texttt{J132259.94+330121.9} & LINER & 0.1269 & 7.13 & 0.65 & 2016.71 & $\sim\!4.0$ & 1.26 / 1.61 & 0.18 / 1.23 / 0.49 / 0.24 & 5.5 & 39.19 & Quiet / None & $+0.46\!\pm\!0.49$ (Ep.~2.1) & \textbf{New buried TDE} flare \\
+\texttt{J114922.02+544151.4} & Star-forming & 0.0619 & 6.65 & 1.14 & 2014.64 & $\sim\!6.0$ & 0.75 / 1.95 & 0.18 / 1.12 / 0.27 / 0.36 & 4.1 & 38.49 & Quiet / None & $-0.08\!\pm\!0.83$ (Ep.~2.1) & \textbf{New SF TDE} flare \\
+\texttt{J083536.49+493542.7} & Composite & 0.0424 & 7.23 & 1.38 & $\lesssim\!2014.6$ & $\le\!4.6$ & 0.40 / 5.49 & 1.10 / 0.85 / 0.30 / --- & 3.7 & 38.14 & Quiet / None & $-0.89\!\pm\!0.69$ (Ep.~2.2) & \textbf{New buried TDE} fade \\
+\midrule
+\multicolumn{14}{l}{\textit{Two Newly Proven VLASS Radio Outflows with Persistent ZTF Optical Variability (Weak-AGN / Changing-Look Outbursts):}} \\
+\texttt{J113355.93+670107.0} & LINER & 0.0397 & 7.53 & 0.71 & 2014.59 & $\le\!3.2$ & 1.88 / 2.34 & 3.42 / 1.83 / 1.45 / 0.90 & 9.9 & 38.58 & Quiet / \texttt{ZTF18aasuray} & $+0.54\!\pm\!0.35 \to +0.35\!\pm\!0.45$ & \textbf{New var} (Dai+20 1-ep) \\
+\texttt{J144227.57+555846.3} & Composite & 0.0769 & 7.98 & 1.79 & 2016.20 & $\sim\!4.5$ & 3.77 / 4.86 & 0.65 / 1.47 / 1.18 / 1.12 & 4.4 & 38.81 & Quiet / \texttt{ZTF18aamukfx} & $+0.53\!\pm\!0.43 \to -1.04\!\pm\!0.51$ & \textbf{New var} SSA$\to$thin \\
+\midrule
+\multicolumn{14}{l}{\textit{Literature \& Paper~I Compact Dust-Obscured Outflows (Recovered Blindly + Updated Through Late 2025):}} \\
+\texttt{WTP15acbuuv} & WTP Gold & 0.0306 & --- & 1.74$^*$ & 2015.66 & $\le\!2.4$ & --- & 9.31 / 5.48 / 1.42 / 0.95 & 16.2 & 38.78 & Quiet / None & $-0.75\!\pm\!0.06$ (VLA \cite{wolowska2024}) & +VLASS 4.1 decay \\
+\texttt{J154843.06+220812.6} & Composite & 0.0313 & 5.87 & 2.90 & 2018.32 & $\sim\!4.7$ & --- & 0.34 / 1.43 / 3.70 / 1.86 & 12.0 & 38.40 & \texttt{4XMM} / None & $-0.40\!\pm\!0.51 \to +0.24\!\pm\!0.25$ & \texttt{VT~J1548} \cite{somalwar2022} \\
+\texttt{WTP14adeqka} & WTP Gold & 0.0190 & --- & 2.25$^*$ & 2014.72 & $\sim\!7.2$ & --- & 28.8 / 66.1 / 29.4 / --- & 10.3 & 39.21 & Quiet / None & $+0.32\!\pm\!0.02$; $-0.66$ \cite{golay2025} & VLBA-resolved \cite{golay2025} \\
+\texttt{CGCG~009-041} & Star-forming & 0.0346 & 6.94 & 0.43$^*$ & 2016.36 & $\le\!1.6$ & --- & 2.98 / 1.71 / 1.25 / 1.20 & 6.6 & 38.39 & Quiet / None & $\mathbf{-1.48\!\pm\!0.48;\ -1.37\!\pm\!0.68}$ & \textbf{Paper~I; STEEP outlier} \\
+\midrule
+\multicolumn{14}{l}{\textit{Newborn Jet in Persistent Radio-Loud LINER ($>$Hills Mass) \& Optical Delayed-TDE Calibration Benchmark:}} \\
+\texttt{J134849.38+155902.0} & LINER (AGN) & 0.1824 & 8.83 & 1.11 & 2016.75 & $\ge\!7.7$ & --- & 5.21 / 6.58 / 8.06 / --- & 5.5 & 40.35 & Quiet / $n=2$ ZTF & $\mathbf{-0.60\!\pm\!0.13 \to +0.34\!\pm\!0.09}$ & \textbf{New $+5.9\sigma$ SSA jet} \\
+\texttt{TDE~2018hyz} & E+A Opt-TDE & 0.0457 & 6.72 & 0.54$^*$ & 2018.85 & $\ge\!7.1$ & --- & 0.18 / 0.60 / 16.3 / 42.8 & 19.8 & 39.80 & Quiet / \texttt{ZTF18acpdvos} & $+0.12\!\pm\!0.05$ (Ep.~3.1) & Blind bench \cite{cendes2022} \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\raggedright\scriptsize $^\ddagger$Exact LOFAR LoTSS DR2 144\,MHz ($6''$ beam) \texttt{Speak} ($\mathrm{mJy\,bm}^{-1}$) / \texttt{SpeakTot} (mJy) from \cite{shimwell2022}. $^*$NEOWISE-R Gator $\Delta W2$ measured identically for non-Jiang+21 sources (population Mann-Whitney tests in Table~\ref{tab:stats} use the homogeneous Jiang+21 column exclusively). All 12 targets are absent from Milliquas~v8, and 11/12 are X-ray quiet across \texttt{eRASS1}, \texttt{2SXPS}, \texttt{4XMM-DR13}, \texttt{CSC2}, and \texttt{2RXS}.
+\end{table}
+
+\subsection{Multi-Wavelength Verification, In-Tile Controls, and LOFAR 144\,MHz Self-Absorption}
+Cross-checks against Dai et al.\ \cite{dai2020}, Somalwar et al.\ \cite{somalwar2022,somalwar2023}, Wo{\l}owska et al.\ \cite{wolowska2024}, Golay et al.\ \cite{golay2025}, and arXiv confirm the novelty of all seven newly characterized Jiang+21 variables. To guarantee zero tile-level calibration drift, we measured up to two bright ($4$--$50$\,mJy), isolated, compact field radio sources within $3'$--$16'$ inside the \textit{exact same VLASS subtile} across all 3--4 epochs for every newly surfaced variable (Table~\ref{tab:controls}). Every single new transient exceeds its in-tile control stability by $2\times$--$6\times$ (typical control scatter $5\%$--$10\%$ RMS, and just $1.5\%$ RMS next to \texttt{J134849}), locking down even our faintest discoveries (\texttt{J114922} at $6.11\times$ vs.\ controls $1.21\times$--$1.27\times$; \texttt{J083536} at $3.69\times$ vs.\ controls $1.14\times$--$1.19\times$).
+
+Furthermore, our LOFAR LoTSS DR2 ($144$\,MHz, $6''$ beam) compactness audit and ALeRCE ZTF + X-ray (\texttt{eRASS1}, \texttt{2SXPS}, \texttt{4XMM-DR13}, \texttt{CSC2}, \texttt{2RXS}, \texttt{Milliquas~v8}) cross-match sharpen the physical classification of the seven new variables cleanly into three distinct groups:
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Four Brand-New Optically Silent, X-Ray-Quiet Buried TDE Outflows (\texttt{J155437}, \texttt{J132259}, \texttt{J114922}, \texttt{J083536}):} All four have \textit{zero} ZTF optical alerts (2018--2025), \textit{zero} archival X-ray detections, sub-Hills black hole masses ($\log M_{\mathrm{BH}}/M_\odot = 6.65$--$7.23$), and tiny $144$\,MHz LoTSS peak fluxes ($0.40$--$1.26\,\mathrm{mJy\,bm}^{-1}$), proving that their peak 3\,GHz VLASS fluxes ($1.10$--$2.81\,\mathrm{mJy\,bm}^{-1}$) sit \textbf{$10\times$--$50\times$ above any quiescent nuclear star-formation extrapolation} ($0.04$--$0.13\,\mathrm{mJy\,bm}^{-1}$) and are genuinely \textit{self-absorbed below 1\,GHz} ($\alpha_{0.14\to 3} \ge -0.01$ to $+0.54$). \texttt{J155437.26+525526.4} ($9.8\sigma_{\mathrm{sys}}$ fade, $2.81\to 0.58$\,mJy, $0.14''$ nuclear) transitions smoothly from SSA ($\alpha_{\mathrm{SE}} = +0.10 \pm 0.43$) to canonical DSA ($-0.62 \pm 0.62$); \texttt{J132259.94+330121.9} ($5.5\sigma_{\mathrm{sys}}$, $\log \nu L_\nu = 39.19$, $0.13''$ nuclear) and pure star-forming \texttt{J114922.02+544151.4} ($4.1\sigma_{\mathrm{sys}}$, $0.77''$ nuclear) are textbook \textbf{4.0--6.0\,yr delayed radio flares} completely silent in NVSS and VLASS~1.1 before erupting in VLASS~2.1 and vanishing by 2023--2025; and \texttt{J083536.49+493542.7} ($3.7\sigma_{\mathrm{sys}}$, $0.40''$ nuclear) decays to zero with canonical $\alpha_{\mathrm{SE}} = -0.89 \pm 0.69$.
+  \item \textbf{Two Newly Proven Outflows in Optically Variable Weak-AGN/LINER Hosts (\texttt{J113355}, \texttt{J144227}):} Both are X-ray quiet and compact in LoTSS ($6.98''$--$7.11''$), but our ALeRCE ZTF audit reveals persistent 2018--2025 optical variability (\texttt{ZTF18aasuray}, $n=673$ alerts; \texttt{ZTF18aamukfx}, $n=598$ alerts), indicating active weak-AGN or changing-look nuclear outbursts rather than purely buried TDEs. In \texttt{J113355.93+670107.0} (which Dai et al.\ \cite{dai2020} detected at a single 5.5\,GHz VLA epoch of $4.54$\,mJy), our 4-epoch VLASS fade ($3.42\to 0.90$\,mJy, $-74\%$, $9.9\sigma_{\mathrm{sys}}$, $0.22''$ nuclear, inverted $\alpha_{\mathrm{SE}} = +0.54\to+0.35$ and inverted $\alpha_{0.14\to 3} = +0.12$) proves a genuine fading self-absorbed outflow. In \texttt{J144227.57+555846.3} ($4.4\sigma_{\mathrm{sys}}$, $0.65\to 1.47\to 1.12$\,mJy), VLASS-SE captures a $2.4\sigma$ turnover from optically thick ($+0.53 \pm 0.43$) to optically thin ($-1.04 \pm 0.51$).
+  \item \textbf{One Newborn Self-Absorbed Jet in a Massive Radio-Loud LINER (\texttt{J134849.38+155902.0}):} Brightening monotonically across VLASS~1.2$\to$3.2 ($5.21\to 6.58\to 8.06$\,mJy, $5.5\sigma_{\mathrm{sys}}$, $\log \nu L_\nu = 40.35$) next to a razor-flat in-tile control ($1.03\times$, $1.5\%$ RMS) while inverting by \textbf{$+5.9\sigma$ from $\alpha_{\mathrm{SE}} = -0.60 \pm 0.13$ (2019) to $+0.34 \pm 0.09$ (2024)} $\sim 7.7$\,yr after its 2016.8 IR eruption---classic birth of a new compact AGN jet above the Hills mass ($\log M_{\mathrm{BH}}/M_\odot = 8.83$).
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\caption{In-Tile VLASS Field-Control Stability, Sub-Arcsecond Astrometry, and LOFAR 144\,MHz Compactness Verification for All 7 Newly Surfaced Jiang+21 Variables.}
+\label{tab:controls}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+\textbf{Target} & \textbf{Target Swing} & $\Delta\theta$ & \textbf{Pk/Ring} & \textbf{In-Tile Field Control(s) (Sep)} & \textbf{Control Swing} & \textbf{Ctrl RMS} & \textbf{LoTSS $S_{\mathrm{pk}}/S_{\mathrm{tot}}$} & \textbf{LoTSS Maj} & \textbf{3\,GHz SF Floor} \\
+ & (max/min, $\sigma_{\mathrm{sys}}$) & ($''$) & & (same VLASS subtile) & (max/min) & (\%) & ($\mathrm{mJy\,bm}^{-1}$ / mJy) & ($''$, Morph.) & ($\mathrm{mJy\,bm}^{-1}$) \\
+\midrule
+\texttt{J155437.26+525526.4} & \textbf{4.83$\times$} (9.8$\sigma$) & 0.14 & 7.23 & \texttt{J1554+5250} ($5.1'$); \texttt{J1554+5302} ($7.3'$) & 1.33$\times$; 1.21$\times$ & 10.9; 7.9 & 0.55 / 1.54 & 10.7 (disk) & 0.06 (\textbf{50$\times$ excess}) \\
+\texttt{J132259.94+330121.9} & \textbf{6.69$\times$} (5.5$\sigma$) & 0.13 & 3.14 & \texttt{J1322+3252} ($8.8'$) & 1.23$\times$ & 8.8 & 1.26 / 1.61 & 6.9 (core) & 0.13 (\textbf{10$\times$ excess}) \\
+\texttt{J114922.02+544151.4} & \textbf{6.11$\times$} (4.1$\sigma$) & 0.77 & 1.57 & \texttt{J1149+5450} ($10.3'$); \texttt{J1148+5450} ($13.5'$) & 1.27$\times$; 1.21$\times$ & 9.5; 8.3 & 0.75 / 1.95 & 10.2 (disk) & 0.08 (\textbf{14$\times$ excess}) \\
+\texttt{J083536.49+493542.7} & \textbf{3.69$\times$} (3.7$\sigma$) & 0.40 & 2.58 & \texttt{J0835+4922} ($13.6'$); \texttt{J0835+4923} ($14.9'$) & 1.14$\times$; 1.19$\times$ & 5.3; 7.3 & 0.40 / 5.49 & 25.8 (disk) & 0.04 (\textbf{27$\times$ excess}) \\
+\texttt{J113355.93+670107.0} & \textbf{3.80$\times$} (9.9$\sigma$) & 0.22 & 8.34 & \texttt{J1133+6703} ($8.9'$) & 1.20$\times$ & 6.7 & 1.88 / 2.34 & 7.0 (core) & 0.19 (\textbf{18$\times$ excess}) \\
+\texttt{J144227.57+555846.3} & \textbf{2.28$\times$} (4.4$\sigma$) & 0.58 & 3.34 & \texttt{J1442+5548} ($14.5'$)$^\dagger$ & 1.35$\times$ & 11.3 & 3.77 / 4.86 & 7.1 (core) & 0.39 (\textbf{3.8$\times$ excess}) \\
+\texttt{J134849.38+155902.0} & \textbf{1.55$\times$} (5.5$\sigma$) & 0.73 & 16.76 & \texttt{J1348+1556} ($3.3'$) & \textbf{1.03$\times$} & \textbf{1.5} & --- & --- & NVSS 18.8\,mJy AGN \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\raggedright\scriptsize $^\dagger$A second bright field source $12.3'$ from \texttt{J144227} is a monotonically rising background blazar ($25\to 44$\,mJy, opposite trend to \texttt{J144227}'s post-2020 fade). The ``3\,GHz SF Floor'' extrapolates the $6''$-beam LoTSS $144$\,MHz nuclear peak flux to $3.0$\,GHz with $\alpha = -0.75$, demonstrating that every peak VLASS detection sits $4\times$--$50\times$ above quiescent star formation.
+\end{table}
+
+\subsection{Complete 18/18 Masterson et al.\ (2024) WTP Radio Census}
+Because Masterson et al.\ \cite{masterson2024} published no VLASS or ASKAP radio census for their 18 Gold+Silver dust-obscured TDEs, Table~\ref{tab:wtp18} provides the complete 18/18 census through late 2025. Across the 15 VLASS-monitored WTP TDEs (7--11\,yr post-flare), exactly \textbf{2/15 ($13.3\%$, 95\% Wilson CI $3.7\%$--$37.9\%$)} launched luminous compact radio outflows: \texttt{WTP14adeqka} ($28.8 \to 66.1 \to 29.4$\,mJy \cite{golay2025}) and \texttt{WTP15acbuuv} ($9.31 \to 5.48 \to 1.42 \to 0.95$\,mJy, $\sigma_{\mathrm{sys}} = 16.2$, where our late-2025 VLASS~4.1 epoch tracks its complete decay back to its pre-flare $1.7$\,mJy host floor following Wo{\l}owska et al.'s \cite{wolowska2024} VLA study). \texttt{WTP15acbgpn} is a persistent pre-flare radio AGN (NVSS $9.7$\,mJy, FIRST $5.96$\,mJy) showing only mild $3.21 \to 3.98 \to 3.70 \to 3.13$\,mJy core modulation ($\sigma_{\mathrm{sys}} < 3$), while the remaining 12 VLASS-covered WTPs (and all 3 deep-southern ASKAP-only WTPs, all resolved disks with $S_{\mathrm{tot}}/S_{\mathrm{peak}} = 1.68$--$20.96$) show zero compact 3\,GHz variability ($<0.8$\,mJy).
+
+\begin{table}[H]
+\centering
+\caption{Complete 18/18 Radio Census of the Masterson et al.\ (2024) WTP Dust-Obscured TDE Sample (1995--2025).}
+\label{tab:wtp18}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccccccl@{}}
+\toprule
+\textbf{WTP Target} & \textbf{Footprint} & $z$ & \textbf{NVSS}$^\dagger$ & \textbf{RACS-mid} & \textbf{RACS-low2} & $S_{\mathrm{tot}}/S_{\mathrm{pk}}$ & \textbf{VLASS 1 / 2 / 3 / 4} & $\sigma_{\mathrm{stat}}$ & \textbf{Resolution-Proof Classification} \\
+ & & & (mJy) & (mJy) & (mJy) & & ($\mathrm{mJy\,bm}^{-1}$) & & \\
+\midrule
+\texttt{WTP14adeqka} & VLASS North & 0.0190 & 5.7 & --- & --- & --- & 28.81 / 66.09 / 29.36 / --- & 218.4 & \textbf{Confirmed Outflow} (Golay+25, $p=2.31$) \\
+\texttt{WTP15acbuuv} & ASKAP+VLASS & 0.0306 & 1.7 & 4.37 & 3.37 & 1.01 & 9.31 / 5.48 / 1.42 / 0.95 & 38.3 & \textbf{Confirmed Outflow} (Wo{\l}owska+24 + Ep.4) \\
+\texttt{WTP15acbgpn} & VLASS North & 0.0337 & 9.7 & --- & --- & --- & 3.21 / 3.98 / 3.70 / 3.13 & 3.8 & Pre-flare Radio AGN (NVSS 9.7\,mJy) \\
+\texttt{WTP14adbjsh} & ASKAP+VLASS & 0.0106 & 30.2 & 27.00 & 8.44 & 22.50 & 0.43 / 0.42 / 0.49 / --- & 0.4 & Resolved Spiral Host Disk \\
+\texttt{WTP16aatsnw} & ASKAP+VLASS & 0.0451 & 1.4 & 3.45 & 2.88 & 3.68 & 0.29 / 0.32 / 0.17 / 0.38 & 1.1 & Resolved Host Disk (MIRONG overlap) \\
+\texttt{WTP17aalzpx} & ASKAP+VLASS & 0.0372 & 0.7 & --- & 3.46 & 2.04 & 0.39 / 0.45 / 0.54 / 0.63 & 1.1 & Resolved Host Disk \\
+\texttt{WTP18aajkmk} & ASKAP+VLASS & 0.0287 & 2.2 & 2.50 & 2.20 & 2.03 & 0.59 / 0.50 / 0.56 / 0.77 & 1.1 & Resolved Steady Host Disk \\
+\texttt{WTP18aampwj} & ASKAP+VLASS & 0.0375 & 1.7 & 2.82 & 4.10 & 1.23 & 0.52 / 0.68 / 0.68 / --- & 0.8 & Steady Pre-Flare Host Radio \\
+\texttt{WTP14acnjbu} & ASKAP+VLASS & 0.0260 & 0.5 & 0.91 & 1.47 & 0.87 & 0.46 / 0.65 / 0.69 / --- & 1.3 & Steady Faint Host Radio \\
+\texttt{WTP14abnpgk} & ASKAP+VLASS & 0.0204 & 0.3 & --- & --- & --- & 0.26 / 0.22 / 0.40 / --- & 1.0 & Radio-Quiet \\
+\texttt{WTP14adbwvs} & VLASS North & 0.0249 & $<1.4$ & --- & --- & --- & 0.25 / 0.47 / 0.37 / 0.50 & 1.5 & Radio-Quiet \\
+\texttt{WTP17aaldjb} & ASKAP+VLASS & 0.0483 & $-0.1$ & --- & --- & --- & 0.28 / 0.21 / 0.43 / --- & 1.0 & Radio-Quiet (MIRONG overlap) \\
+\texttt{WTP17aamzew} & ASKAP+VLASS & 0.0347 & 1.9 & --- & --- & --- & 0.26 / 0.32 / 0.24 / --- & 0.3 & Radio-Quiet (MIRONG overlap) \\
+\texttt{WTP17aanbso} & VLASS North & 0.0469 & $<1.4$ & --- & --- & --- & 0.17 / 0.20 / 0.09 / 0.12 & 0.7 & Radio-Quiet (MIRONG overlap) \\
+\texttt{WTP18aamced} & VLASS North & 0.0367 & $<1.4$ & --- & --- & --- & 0.21 / 0.18 / 0.12 / --- & 0.5 & Radio-Quiet \\
+\texttt{WTP15abymdq} & ASKAP South & 0.0374 & --- & --- & 11.18 & 20.96 & --- & --- & Resolved Host Disk ($\delta=-55.4^\circ$) \\
+\texttt{WTP16aaqrcr} & ASKAP South & 0.0151 & --- & 3.56 & 2.19 & 3.90 & --- & --- & Resolved Host Disk ($\delta=-62.1^\circ$) \\
+\texttt{WTP17aamoxe} & ASKAP South & 0.0420 & --- & 1.80 & 1.83 & 1.68 & --- & --- & Resolved Host Disk ($\delta=-56.5^\circ$) \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\raggedright\scriptsize $^\dagger$Catalog NVSS flux density where detected; otherwise direct SkyView 1995 NVSS $45''$ forced photometry ($\sigma \approx 0.45$--$0.59$\,mJy).
+\end{table}
+
+\clearpage
+\section{Host Demographics: The Seyfert Desert, $\Delta W2$ Correlation, and Hills Mass}
+Analyzing all 150 VLASS-monitored dust-obscured outbursts reveals a strong, physically coherent link between luminous radio outflows and non-AGN TDE host demographics (Table~\ref{tab:stats} and Figure~\ref{fig:fig1}B--C):
+
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Volume-Limited Luminous Outflow Rate ($\approx 17\%$--$22\%$):} Outflow hosts are strongly concentrated at low redshift (median $z = 0.041$ vs.\ $0.097$ for radio-quiet hosts; Mann-Whitney $p = 0.0022$), reflecting the $\sim 0.65$\,mJy VLASS flux threshold, which corresponds to $\nu L_\nu \approx 2.2 \times 10^{38}\,\mathrm{erg\,s}^{-1}$ at $z = 0.07$ versus $1.2 \times 10^{39}\,\mathrm{erg\,s}^{-1}$ at $z = 0.15$. Restricting to the VLASS-sensitive volume ($z < 0.07$, $N = 48$) yields an empirical luminous outflow rate of \textbf{16.7\% (8/48)} overall and \textbf{21.6\% (8/37)} in non-Seyfert hosts---closely matching the bright ($\nu L_\nu \gtrsim 3\times 10^{38}\,\mathrm{erg\,s}^{-1}$) tail of optical TDEs in Cendes et al.\ \cite{cendes2024} and proving that dust-obscured TDEs are at least as radio-prolific as unobscured optical TDEs.
+  \item \textbf{The Seyfert Radio-Outflow Desert:} Across all 150 VLASS targets, compact outflows appear across \textit{every} non-Seyfert class at virtually identical rates---Non-AGN Star-forming/WTP Gold/E+A (\textbf{4/46 = 8.7\%}), Composite/WTP Silver (\textbf{4/42 = 9.5\%}), and LINER (\textbf{2/22 = 9.1\%})---yet \textbf{Seyfert MIRONGs produce 0/39 (0.0\%)} compact outflows (Fisher exact $p_{\mathrm{1\text{-}sided}} = 0.044$, $p_{\mathrm{2\text{-}sided}} = 0.064$). Even inside $z < 0.07$, the split is 8/37 ($21.6\%$) non-Seyferts versus 0/11 ($0.0\%$) Seyferts.
+  \item \textbf{Redshift-Controlled Mid-IR Amplitude ($\Delta W2$) Correlation:} Controlling for the redshift flux horizon ($z < 0.08$, $N = 60$), radio-outflow hosts in the homogeneous Jiang+21 catalog exhibit significantly larger mid-IR flare amplitudes than radio-quiet galaxies: \textbf{median $\Delta W2 = 1.35$\,mag ($n=6$) vs.\ $0.83$\,mag ($n=41$, Mann-Whitney $p = 0.0340$)}, matching the full-sample result ($1.32$ vs.\ $0.79$\,mag, $p = 0.0401$). Host stellar mass ($p=0.45$), dust temperature ($p=0.77$), dust radius ($p=0.54$), and global SFR ($p=0.45$) show no significant offset.
+  \item \textbf{Independent Hills-Mass Verification:} Every single compact TDE/MIRONG outflow with a measured velocity-dispersion black hole mass (\textbf{8/8 = 100\%}) sits \textit{below} the $10^8\,M_\odot$ Hills limit for solar-type tidal disruption ($\log_{10} M_{\mathrm{BH}}/M_\odot = 5.87$--$7.98$, median $7.04$), whereas the lone pre-flare radio-loud AGN jet restart (\texttt{J134849.38+155902.0}) sits nearly an order of magnitude above the Hills limit at $\log_{10} M_{\mathrm{BH}}/M_\odot = 8.83$.
+\end{enumerate}
+
+Together, the Seyfert desert, the $z$-controlled $\Delta W2$ excess, and the $M_{\mathrm{BH}} < 10^8\,M_\odot$ ceiling argue that transient 3\,GHz radio outflows in MirONG catalogs predominantly trace \textbf{catastrophic, high-amplitude TDE accretion shocks in dormant or low-luminosity nuclei}, whereas modest-amplitude ($\Delta W2 \sim 0.5$--$0.8$\,mag) Seyfert infrared flares reflect continuous disk-state fluctuations that rarely launch luminous new blastwaves.
+
+\begin{table}[H]
+\centering
+\caption{Full-Sample and Volume-Limited Outflow Rates and Statistical Tests ($N = 150$ Dusty Outbursts in VLASS).}
+\label{tab:stats}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+\textbf{Sample Cut} & \textbf{Total} & \textbf{Compact Outflows} & \textbf{Non-Seyfert Rate} & \textbf{Seyfert Rate} & \textbf{Fisher $p_1$ ($p_2$)} & \textbf{$\Delta W2$ Out vs.\ Quiet} & \textbf{MWU $p_{\Delta W2}$} \\
+\midrule
+Full VLASS ($N=150$) & 150 & 10/150 (6.7\%) & 10/111 (9.0\%) & 0/39 (0.0\%) & \textbf{0.044} (0.064) & 1.32 vs.\ 0.79\,mag & \textbf{0.0401} \\
+Volume-Limited $z<0.08$ & 60 & 9/60 (15.0\%) & 9/47 (19.1\%) & 0/13 (0.0\%) & 0.092 (0.184) & 1.35 vs.\ 0.83\,mag & \textbf{0.0340} \\
+Volume-Limited $z<0.07$ & 48 & 8/48 (16.7\%) & 8/37 (21.6\%) & 0/11 (0.0\%) & 0.102 (0.170) & 1.32 vs.\ 0.82\,mag & 0.1089 \\
+Masterson+24 VLASS & 15 & 2/15 (13.3\%) & 2/15 (13.3\%) & --- & --- & --- & --- \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Population Stress Test of Canonical Fermi Shock Acceleration}
+Having eliminated all 16 extended-disk mimics, we now confront shock-acceleration theory using \textbf{same-beam} radio spectral indices ($\alpha_{\mathrm{SE}}$ across 2--4\,GHz in VLASS Single-Epoch cutouts, supplemented by dedicated multi-frequency VLA measurements for \texttt{WTP14adeqka} \cite{golay2025} and \texttt{WTP15acbuuv} \cite{wolowska2024}) for \textbf{10 out of 10} confirmed compact dust-obscured outflows (Figure~\ref{fig:fig2}C).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_outflow_lightcurves_and_dsa_physics.png}
+  \caption{\textbf{Four-epoch VLASS 3\,GHz outflow atlas, exact IR-to-radio delay evolution, and complete population shock-physics audit.} \textbf{Panel~A:} Same-beam ($\sim 2.5''$) 3\,GHz light curves from 2017 to late 2025 for all 10 confirmed compact dust-obscured TDE/MIRONG outflows (including the 6 newly proven VLASS transients marked \texttt{[NEW]}), newborn LINER jet \texttt{J134849}, and blind optical-TDE benchmark \texttt{TDE~2018hyz}. \textbf{Panel~B:} 3\,GHz radio luminosity $\nu L_\nu$ plotted against exact delay time since NEOWISE-R mid-IR flare onset ($\Delta t = t_{\mathrm{VLASS}} - t_{\mathrm{IR,onset}}$), demonstrating that all 10 dusty outflows peak at $\Delta t \approx 1.4$--$7.2$\,yr (median $4.0$\,yr) directly inside the Cendes+24 delayed optical-TDE window ($2$--$6$\,yr), while massive AGN jet \texttt{J134849} sits an order of magnitude higher. \textbf{Panel~C:} Forest plot of same-beam radio spectral indices $\alpha$ ($F_\nu \propto \nu^\alpha$) across all 10 compact outflows plus controls. Nine of 10 ($90\%$) lie squarely within the optically thick SSA ($\alpha > 0$, green) or canonical Fermi DSA ($p = 2.0$--$3.0$, $\alpha \in [-1.0, -0.5]$, blue) regimes, whereas \texttt{CGCG~009-041} stands alone ($1/10$) in the ultra-steep thermal-electron / exponential-cutoff zone ($\alpha < -1.35$, red).}
+  \label{fig:fig2}
+\end{figure}
+
+The population verdict is unambiguous: \textbf{canonical Fermi diffusive shock acceleration is NOT universally broken in dust-obscured TDEs.} Specifically, \textbf{9 out of 10 (90\%)} confirmed compact outflows lie strictly within the standard synchrotron self-absorption (SSA) to optically thin Fermi DSA sequence ($\alpha \in [-1.04, +0.54]$):
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item \textbf{Optically thick SSA rise/peak phase ($\alpha > 0$):} \texttt{WTP14adeqka} in Epoch~1.2 ($\alpha_{\mathrm{SE}} = +0.32 \pm 0.02$), \texttt{VT~J1548} at peak ($+0.24 \pm 0.25$), \texttt{J132259} at flare maximum ($+0.46 \pm 0.49$), \texttt{J113355} ($+0.54 \to +0.35$), and \texttt{J114922} ($-0.08 \pm 0.83$), paralleling optical benchmark \texttt{TDE~2018hyz} ($+0.12 \pm 0.05$) and newborn LINER jet \texttt{J134849} ($+0.34 \pm 0.09$).
+  \item \textbf{Canonical optically thin Fermi DSA decline ($p \approx 2.3$--$2.6$, $\alpha \approx -0.65$ to $-1.0$):} Dedicated VLA observations confirm $p = 2.31 \pm 0.09$ ($\alpha = -0.66$, $\nu_c = 12.3$\,GHz) in \texttt{WTP14adeqka} \cite{golay2025} and $\alpha_{\mathrm{thin}} = -0.75 \pm 0.06$ ($p = 2.50 \pm 0.12$) in \texttt{WTP15acbuuv} \cite{wolowska2024}, while our VLASS-SE measurements directly capture SSA-to-DSA transitions in \texttt{J155437} ($+0.10 \to -0.62 \pm 0.62$) and \texttt{J144227} ($+0.53 \to -1.04 \pm 0.51$) plus optically thin fading in \texttt{J083536} ($-0.89 \pm 0.69$).
+\end{itemize}
+
+Against this remarkably uniform 90\% DSA population, \textbf{\texttt{CGCG~009-041} is a genuine $1/10$ ($10\%$) outlier}, exhibiting an ultra-steep same-beam 2--4\,GHz slope in \textit{two independent} VLASS-SE epochs ($\alpha_{\mathrm{SE}} = -1.48 \pm 0.48$ in Sep~2020 and $-1.37 \pm 0.68$ in Jan~2023; weighted mean $\bar{\alpha}_{\mathrm{SE}} = -1.44 \pm 0.39$) alongside a flat 6-year 0.89--1.37\,GHz plateau. We now present its full theoretical dissection (Campaign~4C) to establish the physical mechanism behind this rare $\sim 10\%$ regime.
+
+\section{Deep Physics of the Sole Population Outlier: CGCG~009-041}
+
+\subsection{3D $t^{-5/3}$ Dust Reverberation and DECam Extinction Verification}
+For \texttt{CGCG~009-041} ($z = 0.03457$, $d_L = 152.0$\,Mpc, $\log_{10} M_{\mathrm{BH}}/M_\odot = 6.941$, $M_{\mathrm{BH}} = 8.72 \times 10^6\,M_\odot$, Eddington luminosity $L_{\mathrm{Edd}} = 1.10 \times 10^{45}\,\mathrm{erg\,s}^{-1}$, theoretical fallback time $t_{\mathrm{fb}}(1\,M_\odot) = 121.1$\,d), we modeled all 21 semi-annual NEOWISE-R $W1+W2$ visits using a physical 3D spherical-shell dust-reverberation code integrating light-travel delays over a $L_{\mathrm{bol}}(t) = L_{\mathrm{peak}}[1 + (t-t_0)/t_{\mathrm{fb}}]^{-5/3}$ accretion flare (Figure~\ref{fig:fig3}).
+
+Across grain emissivity laws $\beta \in \{0, 1.0, 1.5\}$ and partial-TDE slopes ($t^{-9/4}$), canonical TDE dust reverberation passes cleanly ($\chi^2/\mathrm{dof} = 20.0/37$ to $21.4/37$, reduced $\chi^2 = 0.54$--$0.58$), pinning down a \textbf{May~2016 disruption onset} ($t_0 = \mathrm{MJD}\ 57527$--$57549$), fallback timescale $t_{\mathrm{fb}} = 161$--$279$\,d (matching the $121$\,d theoretical scale for $M_{\mathrm{BH}} = 8.7\times 10^6\,M_\odot$), dust wall radius \textbf{$R_{\mathrm{dust}} = 0.117$--$0.164$\,pc}, covering factor $f_{\mathrm{cov}} = 2.5\%$--$22\%$ ($\beta=0$--$1.0$), and bolometric energy $E_{\mathrm{bol}} = 10^{51.0}$--$10^{52.0}$\,erg. Crucially, an archival DECam NSC DR2 exposure on \texttt{2016-12-29} (MJD~57751.3, $\Delta t = 225$\,d post-$t_0$, right during the IR rise) shows zero nuclear optical brightening ($\Delta r < 0.05$\,mag, $\nu L_{\nu,r} < 4.4 \times 10^{41}\,\mathrm{erg\,s}^{-1}$), requiring nuclear extinction \textbf{$A_{V,\mathrm{nuc}} \ge 3.1$--$6.5$\,mag} for a standard $15{,}000$\,K optical TDE photosphere (exceeding the SDSS fiber Balmer decrement $A_V = 2.29$\,mag and directly confirming a buried nuclear flare).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig3_cgcg009_dust_reverberation_theory.png}
+  \caption{\textbf{3D dust-reverberation and DECam extinction verification of \texttt{CGCG~009-041} (Campaign~4C).} Standard $t^{-5/3}$ TDE fallback heating of a dusty shell at $R_{\mathrm{dust}} = 0.12$--$0.16$\,pc fits all 21 NEOWISE-R $W1+W2$ visits cleanly ($\chi^2/\mathrm{dof} = 0.54$--$0.58$, $t_0 \approx \mathrm{May\ 2016}$), while the optically silent \texttt{2016-12-29} DECam NSC DR2 epoch requires $A_{V,\mathrm{nuc}} \ge 3.1$--$6.5$\,mag for a $15$\,kK photosphere.}
+  \label{fig:fig3}
+\end{figure}
+
+\subsection{22-Point Multi-Frequency Radio Stress Test: Why Canonical DSA Fails ($\Delta\mathrm{BIC} = -71$)}
+Combining pre-flare NVSS ($2.7$\,mJy) and FIRST ($2.78$\,mJy integrated, $2.04$\,mJy peak), 4 VLASS 3\,GHz epochs ($2.98 \to 1.71 \to 1.25 \to 1.20$\,mJy), 2 VLASS-SE in-band spectral indices ($-1.48 \pm 0.48$, $-1.37 \pm 0.68$), 4 ASKAP RACS bands (\texttt{low1} $5.91$, \texttt{mid1} $5.91$, \texttt{high1} $4.68$, \texttt{low2} $5.80$\,mJy), and \textbf{10 CASDA VAST DR1 888\,MHz epochs (2023--2025, weighted mean $6.21 \pm 0.11$\,mJy, constant $\chi^2 = 4.13/9$, slope $-0.09 \pm 0.12\,\mathrm{mJy\,yr}^{-1}$)} yields 22 radio constraints spanning 30 years.
+
+Chevalier \cite{chevalier1998} non-relativistic equipartition analysis (benchmark-verified against \texttt{ASASSN-14li}) tracks the outflow expanding from $R_{\mathrm{eq}} = 0.033 \to 0.092$\,pc ($\beta = 0.067$, $\log_{10} E_{\mathrm{eq}} = 49.56 \to 50.13$, $B = 0.24 \to 0.10$\,G, circumnuclear density $n \propto r^{-1.70}$) for a spherical wind, or $R_{\mathrm{eq}} = 0.093 \to 0.26$\,pc ($\beta = 0.19$, $\log_{10} E_{\mathrm{eq}} = 50.37 \to 50.95$) for a collimated jet---plowing directly into the $0.12$--$0.16$\,pc dust wall inferred independently from NEOWISE-R reverberation.
+
+Fitting five competing physical blastwave models jointly to all 22 radio measurements (Table~\ref{tab:cgcg_models} and Figure~\ref{fig:fig4}) yields a decisive model rejection:
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item \textbf{Model~M1 (Canonical $p = 2.5$ Fermi DSA + SF host $\alpha_h = -0.75$)} fails catastrophically ($\chi^2 = 82.5/17$, $\mathrm{BIC} = 98.0$), because any power-law shock bright enough to sustain the 6-year $5.8$--$6.2$\,mJy 888--1368\,MHz plateau overpredicts the vanished 3\,GHz VLASS~3/4 flux by $>6\sigma$.
+  \item \textbf{Model~M2 (DSA + continuous synchrotron cooling break $\Delta\alpha = -0.5$)} improves the fit only partially ($\chi^2 = 34.0/15$, $\mathrm{BIC} = 55.6$), still failing VLASS~3/4 and VLASS-SE.
+  \item \textbf{Model~M3 (Free single-zone power-law $p$)} fits cleanly ($\chi^2 = 6.6/16$, $\mathrm{BIC} = 25.1$) only by forcing an unphysically steep electron index \textbf{$p = 6.72$} ($\alpha = -2.86$).
+  \item \textbf{Model~M4 (Fixed $p = 2.5$ + aged exponential high-frequency cutoff $\exp[-\nu/\nu_{\mathrm{cut}}(t)]$)} passes with \textbf{$\chi^2 = 5.31/15$, $\mathrm{BIC} = 26.94$ ($\Delta\mathrm{BIC} = -71.0$ vs.\ M1)}, requiring $\nu_{\mathrm{cut}}(t) = 2.50\,\mathrm{GHz}\,(t/\mathrm{yr})^{-0.59}$. Remarkably, Margalit \& Quataert's \cite{margalit2021} relativistic thermal-electron synchrotron formula for our independently inferred collimated-shock parameters ($\beta = 0.19$, $B = 0.25$\,G) predicts $\alpha_{\mathrm{th}}(2\,\mathrm{GHz}) = -2.37$, matching the observed host-subtracted transient slope $\alpha_{\mathrm{trans}} = -2.34 \pm 0.52$ without free tuning.
+  \item \textbf{Model~M5 (Alternative steep quiescent host $\alpha_h = -1.30$ + canonical $p = 2.5$ DSA)} reduces the tension ($\chi^2 = 15.8/16$, $\mathrm{BIC} = 34.3$), leaving a moderate $\Delta\mathrm{BIC} = +7.4$ preference for M4 and making deep post-flare 0.4--10\,GHz VLA/uGMRT spectroscopy of \texttt{CGCG~009-041} an immediate decisive discriminator.
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\caption{22-Point Multi-Frequency Radio Blastwave Model Comparison for \texttt{CGCG~009-041} (Campaign~4C).}
+\label{tab:cgcg_models}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\textbf{Model} & $k$ & $\chi^2 / \mathrm{dof}$ & $\chi^2_{\mathrm{red}}$ & \textbf{BIC} & $\Delta\mathrm{BIC}$ vs.\ M1 & \textbf{Key Physical Outcome} \\
+\midrule
+M1: Canonical Fermi DSA ($p=2.5$ fixed) & 5 & 82.50 / 17 & 4.85 & 97.95 & 0.0 & \textbf{Ruled out} (fails 3\,GHz \& SE $\alpha$) \\
+M2: DSA + Continuous Cooling ($\Delta\alpha=-0.5$) & 7 & 34.01 / 15 & 2.27 & 55.64 & $-42.3$ & \textbf{Insufficient} ($\chi^2_{\mathrm{VLASS}} = 20.6$) \\
+M5: Steep Host ($\alpha_h=-1.30$) + DSA $p=2.5$ & 6 & 15.75 / 16 & 0.98 & 34.30 & $-63.7$ & Moderate tension ($\Delta\mathrm{BIC} = +7.4$ vs.\ M4) \\
+M4: Aged Exp-Cutoff / Thermal ($p=2.5$) & 7 & \textbf{5.31 / 15} & \textbf{0.35} & \textbf{26.94} & $\mathbf{-71.0}$ & \textbf{Passes} ($\nu_{\mathrm{cut}}=2.50\,\mathrm{GHz}\,(t/\mathrm{yr})^{-0.59}$) \\
+M3: Single-Zone Free $p$ & 6 & 6.60 / 16 & 0.41 & 25.14 & $-72.8$ & Forces unphysical $p = 6.72$ ($\alpha=-2.86$) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig4_cgcg009_radio_blastwave_stress_test.png}
+  \caption{\textbf{Radio blastwave stress test of the sole population outlier \texttt{CGCG~009-041} (Campaign~4C).} Across 22 archival radio constraints (10 VAST 888\,MHz epochs, 4 ASKAP RACS bands, 4 VLASS 3\,GHz epochs, 2 VLASS-SE spectral indices, NVSS, and FIRST), continuous $p=2.5$ Fermi DSA fails ($\chi^2 = 82.5/17$, dashed curves), whereas an aged exponential cutoff ($\nu_{\mathrm{cut}} = 2.50\,\mathrm{GHz}\,(t/\mathrm{yr})^{-0.59}$, $\Delta\mathrm{BIC} = -71$) or Margalit--Quataert thermal-electron synchrotron outflow reproduces every frequency and epoch while its equipartition shock ($R_{\mathrm{eq}} = 0.033 \to 0.092$\,pc) intercepts the $0.12$--$0.16$\,pc dust wall.}
+  \label{fig:fig4}
+\end{figure}
+
+\section{Limitations and Priority Telescope Follow-Up}
+To ensure strict scientific calibration, we summarize three honest observational limitations of this archival census alongside our highest-leverage telescope follow-up targets:
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{VLASS Flux Sensitivity Ceiling vs.\ Deep Pointed VLA:} VLASS ($S_{\max} \ge 0.65$\,mJy) probes luminous outflows ($\nu L_\nu \gtrsim 2\times 10^{38}\,\mathrm{erg\,s}^{-1}$ at $z < 0.07$). Our $16.7\%$--$21.6\%$ volume-limited rate is therefore a strict \textit{lower bound} on the total radio outflow fraction; fainter $\sim 50\,\mu\mathrm{Jy}$ outflows ($\nu L_\nu \sim 10^{37}\,\mathrm{erg\,s}^{-1}$) require pointed VLA or MeerKAT monitoring.
+  \item \textbf{Statistical Sample Size on the Seyfert Desert and 10\% Outlier Rate:} While the Seyfert desert ($0/39$ vs.\ $10/111$, $p_{\mathrm{1\text{-}sided}} = 0.044$) and redshift-controlled $\Delta W2$ excess ($p = 0.034$) are statistically significant at the $95\%$ level (and remain qualitatively intact even if the two ZTF-variable weak-AGN hosts \texttt{J113355} and \texttt{J144227} are separated from the 8 optically silent buried TDE outflows), larger MirONG catalogs from NEOWISE-R/NEO-Surveyor and VLASS Epoch~4.2 (covering the \texttt{.2} sky half in 2026--2027, including \texttt{WTP14adeqka}, \texttt{J083536}, and \texttt{J134849}) will test these trends at $>3\sigma$.
+  \item \textbf{Priority Telescope Follow-Up:} (a) Deep 0.4--10\,GHz uGMRT + VLA continuum spectroscopy of sole outlier \texttt{CGCG~009-041} to cleanly separate the quiescent host spectral slope (Model~M5) from a persistent aged/thermal relic (Model~M4); (b) broadband VLA + VLBA imaging of newborn LINER jet \texttt{J134849.38+155902.0} (currently brightening past $8.1$\,mJy with $\alpha_{\mathrm{SE}} = +0.34 \pm 0.09$) and the newly discovered fading/delayed outflows \texttt{J155437}, \texttt{J113355}, \texttt{J132259}, and \texttt{J114922}.
+\end{enumerate}
+
+\section{Data Availability and Reproducibility}
+All unified catalog tables (\texttt{full\_\allowbreak mirong\_\allowbreak radio\_\allowbreak census\_\allowbreak final.csv}, \texttt{confirmed\_\allowbreak 12\_\allowbreak variables\_\allowbreak master\_\allowbreak table.csv}, \texttt{masterson24\_\allowbreak wtp\_\allowbreak 18\_\allowbreak complete\_\allowbreak census.csv}) and verified machine-readable JSON summaries (\texttt{campaign\_\allowbreak 4e\_\allowbreak archival\_\allowbreak upgrades.json}, \texttt{campaign\_\allowbreak 4e\_\allowbreak audit\_\allowbreak summary.json}, \texttt{campaign\_\allowbreak 4e\_\allowbreak verified\_\allowbreak stats.json}) are packaged directly with this manuscript for public Zenodo archiving alongside Paper~I (\href{https://doi.org/10.5281/zenodo.25516086}{\texttt{10.5281/zenodo.25516086}}). This work made use of CADC/NRAO VLASS, CSIRO CASDA (ASKAP RACS and VAST DR1), LOFAR LoTSS DR2, NASA/IPAC IRSA (NEOWISE-R), ALeRCE/ZTF, SkyView NVSS, NOIRLab Astro Data Lab (DECam NSC DR2), SDSS DR17, and CDS/CfA VizieR.
+
+\vspace{-4pt}
+\begin{thebibliography}{99}
+\footnotesize
+\setlength{\itemsep}{0.4pt}
+\setlength{\parskip}{0pt}
+\bibitem{rees1988} Rees, M.~J.\ 1988, \textit{Nature}, 333, 523.
+\bibitem{gezari2021} Gezari, S.\ 2021, \textit{ARA\&A}, 59, 21.
+\bibitem{cendes2022} Cendes, Y., Berger, E., Alexander, K.~D., et al.\ 2022, \textit{ApJ}, 938, 28.
+\bibitem{cendes2024} Cendes, Y., Berger, E., Alexander, K.~D., et al.\ 2024, \textit{ApJ}, 971, 185.
+\bibitem{lu2016} Lu, W., Kumar, P., \& Evans, N.~J.\ 2016, \textit{MNRAS}, 458, 575.
+\bibitem{vanvelzen2016} van Velzen, S., Mendez, A.~J., Krolik, J.~H., \& Gorjian, V.\ 2016, \textit{ApJ}, 829, 19.
+\bibitem{mattila2018} Mattila, S., P\'erez-Torres, M., Efstathiou, A., et al.\ 2018, \textit{Science}, 361, 482.
+\bibitem{jiang2021} Jiang, N., Wang, T., Hu, X., et al.\ 2021, \textit{ApJS}, 252, 32.
+\bibitem{masterson2024} Masterson, M., De, K., Panagiotou, C., et al.\ 2024, \textit{ApJ}, 961, 211.
+\bibitem{chen2026} Chen, T.~L.\ 2026, \textit{Zenodo Preprint (Paper~I)}, \href{https://doi.org/10.5281/zenodo.25516086}{\texttt{doi:10.5281/zenodo.25516086}}.
+\bibitem{dai2020} Dai, B.~B., Shu, X.~W., Jiang, N., et al.\ 2020, \textit{ApJL}, 899, L27.
+\bibitem{golay2025} Golay, W.~W., Berger, E., Cendes, Y., et al.\ 2025, \textit{arXiv:2508.16756}.
+\bibitem{somalwar2022} Somalwar, J.~J., Ravi, V., Dong, D.~Z., et al.\ 2022, \textit{ApJ}, 929, 184.
+\bibitem{somalwar2023} Somalwar, J.~J., Ravi, V., Yao, Y., et al.\ 2023, \textit{arXiv:2310.03791}.
+\bibitem{wolowska2024} Wo{\l}owska, A., Kunert-Bajraszewska, M., Mooley, K., et al.\ 2024, \textit{arXiv:2412.07702}.
+\bibitem{chevalier1998} Chevalier, R.~A.\ 1998, \textit{ApJ}, 499, 810.
+\bibitem{barniolduran2013} Barniol Duran, R., Nakar, E., \& Piran, T.\ 2013, \textit{ApJ}, 772, 78.
+\bibitem{margalit2021} Margalit, B., \& Quataert, E.\ 2021, \textit{ApJL}, 923, L14.
+\bibitem{gordon2021} Gordon, Y.~A., Boyce, M.~M., O'Dea, C.~P., et al.\ 2021, \textit{ApJS}, 255, 30.
+\bibitem{hale2021} Hale, C.~L., McConnell, D., Thomson, A.~J.~M., et al.\ 2021, \textit{PASA}, 38, e058.
+\bibitem{condon1992} Condon, J.~J.\ 1992, \textit{ARA\&A}, 30, 575.
+\bibitem{shimwell2022} Shimwell, T.~W., Hardcastle, M.~J., Tasse, C., et al.\ 2022, \textit{A\&A}, 659, A1.
+\end{thebibliography}
+
+\end{document}

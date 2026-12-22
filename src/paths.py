@@ -27,6 +27,8 @@ BENCHMARKS_DIR = CAMPAIGNS_DIR / "benchmarks"
 SWEEPS_DIR = CAMPAIGNS_DIR / "exoplanet_sweeps"
 IMMEDIATE_WINS_DIR = CAMPAIGNS_DIR / "immediate_wins"
 COMPACT_OBJECTS_DIR = CAMPAIGNS_DIR / "compact_objects"
+PLANETARY_DEFENSE_DIR = CAMPAIGNS_DIR / "planetary_defense"
+EXTRAGALACTIC_TRANSIENTS_DIR = CAMPAIGNS_DIR / "extragalactic_transients"
 
 # Promoted individual target dossiers & ExoFOP submission batches
 TARGETS_DIR = ROOT / "targets"

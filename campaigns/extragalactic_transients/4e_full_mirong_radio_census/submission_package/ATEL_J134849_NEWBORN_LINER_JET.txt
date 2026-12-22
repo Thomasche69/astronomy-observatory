@@ -1,0 +1,67 @@
+==============================================================================
+THE ASTRONOMER'S TELEGRAM — SUBMISSION DRAFT (READY TO POST)
+==============================================================================
+Title: Ongoing 3 GHz VLASS Brightening (+55%, 5.5-sigma) and +5.9-sigma
+       Spectral Inversion (alpha = -0.60 -> +0.34) in the Massive LINER
+       MIRONG SDSS J134849.38+155902.0: Birth of a Compact Self-Absorbed Jet
+
+Authors: Thomas L. Chen (Independent Archival Astrophysics Observatory)
+Subjects: Radio, Infrared, AGN, Transients
+==============================================================================
+
+During a complete 4-epoch VLA Sky Survey (VLASS) census of all 154 published
+dust-obscured nuclear mid-infrared outbursts (Jiang et al. 2021 MIRONGs,
+Masterson et al. 2024 WTP TDEs, and Track 4B discoveries), we identify an
+actively brightening, spectrally inverting compact 3 GHz radio source in the
+massive LINER galaxy SDSS J134849.38+155902.0 (RA = 207.2057, Dec = +15.9838
+deg J2000; z = 0.18237, d_L = 885 Mpc; log10(M_BH/M_sun) = 8.83).
+
+1. Mid-IR Outburst History (NEOWISE-R):
+Jiang et al. (2021, ApJS, 252, 32) cataloged a large mid-infrared outburst
+(Delta W2 = 1.11 mag) in J134849.38+155902.0. Our single-exposure NEOWISE-R
+light curve pins down the IR flare onset at 2016.75 (MJD 57663.8) and mid-IR
+peak at 2019.02 (MJD 58493.1; W1-W2 reddening from 0.53 to 0.83 mag). The
+galaxy is absent from Milliquas v8, undetected in archival X-ray catalogs
+(eRASS1, 2SXPS, 4XMM-DR13, CSC2, 2RXS), and exhibits only two faint ZTF
+alerts (ZTF19aacysjm, n = 2 detections).
+
+2. Monotonic 3 GHz Brightening and +5.9-sigma Spectral Inversion (VLASS 1.2-3.2):
+Direct CADC SODA cutouts across all three available VLASS Single-Epoch/Quick
+Look epochs show a bright, compact nuclear point source (centroid offset
+0.73", peak-to-ring ratio 16.8) brightening monotonically past 8 mJy:
+
+  - VLASS 1.2 (2019-04-11, +2.5 yr post-IR): 5.21 +/- 0.14 mJy/bm
+    [VLASS-SE in-band 2-4 GHz spectral index: alpha_SE = -0.60 +/- 0.13]
+  - VLASS 2.2 (2021-11-15, +5.1 yr post-IR): 6.58 +/- 0.15 mJy/bm
+  - VLASS 3.2 (2024-06-20, +7.7 yr post-IR): 8.06 +/- 0.16 mJy/bm
+    [VLASS-SE in-band 2-4 GHz spectral index: alpha_SE = +0.34 +/- 0.09]
+
+The +55% flux increase (+2.86 +/- 0.21 mJy/bm) is significant at 13.6-sigma
+statistically and 5.5-sigma including 5% VLASS epoch-to-epoch flux-scale
+systematics, corresponding to a peak 3 GHz luminosity log10(nu*L_nu) =
+40.35 erg/s (nearly an order of magnitude above sub-Hills-mass TDE outflows).
+Crucially, an isolated compact field radio control source just 3.27' away in
+the exact same VLASS subtile (VLASS1QLCIR J134839.34+155648.8) remains
+razor-flat across all three epochs: 4.72 (Ep. 1.2), 4.57 (Ep. 2.2), and
+4.57 mJy/bm (Ep. 3.2; max/min = 1.03x, 1.5% RMS scatter).
+
+Simultaneously, the same-beam 2-4 GHz VLASS-SE Taylor-term spectral index
+inverted by Delta alpha = +0.94 +/- 0.16 (+5.9-sigma), flipping from an
+optically thin pre-existing steep-spectrum component (NVSS 18.8 mJy, FIRST
+17.46 mJy at 1.4 GHz; alpha_1.4->3 ~ -0.84 in 2019) to a strongly
+synchrotron self-absorbed core (alpha_SE = +0.34 +/- 0.09) in June 2024.
+
+3. Physical Interpretation & Urgent Follow-Up Request:
+Because log10(M_BH/M_sun) = 8.83 lies nearly an order of magnitude above the
+10^8 M_sun Hills limit for solar-type tidal disruption (and pre-flare NVSS/FIRST
+confirms a persistent radio-loud host), J134849.38+155902.0 represents the
+rare real-time birth of a new compact self-absorbed AGN jet component
+triggered or accompanied by a major 2016-2019 dust-enshrouded accretion
+episode (cf. young GPS/HFP radio sources and changing-look LINER jet restarts).
+
+Because the source is currently bright (>8 mJy and still rising ahead of
+VLASS Epoch 4.2 in 2026-2027), immediate multi-frequency VLA continuum
+spectroscopy (1-40 GHz, to locate the synchrotron self-absorption turnover
+frequency nu_p) and VLBA milliarcsecond imaging (to resolve the nascent
+sub-parsec jet expansion) are strongly encouraged.
+==============================================================================

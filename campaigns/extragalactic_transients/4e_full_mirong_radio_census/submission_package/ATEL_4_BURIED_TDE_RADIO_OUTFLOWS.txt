@@ -1,0 +1,111 @@
+==============================================================================
+THE ASTRONOMER'S TELEGRAM — SUBMISSION DRAFT (READY TO POST)
+==============================================================================
+Title: Discovery of Four Optically Silent, X-Ray-Quiet 3 GHz VLASS Radio
+       Outflows (and Two Variable Weak-AGN Outflows) in Dust-Obscured Nuclear
+       Mid-Infrared Outbursts (MIRONGs)
+
+Authors: Thomas L. Chen (Independent Archival Astrophysics Observatory)
+Subjects: Radio, Infrared, Tidal Disruption Events, Transients, AGN
+==============================================================================
+
+During a 100%-complete 4-epoch VLA Sky Survey (VLASS 1.1-4.1, 3.0 GHz,
+2017-2025) and multi-frequency radio census (ASKAP RACS, 1995 NVSS 45" forced
+photometry, and LOFAR LoTSS DR2 144 MHz) of all 154 published dust-obscured
+nuclear mid-infrared outbursts (all 137 Jiang et al. 2021 MIRONGs, all 18
+Masterson et al. 2024 WTP TDEs, and Track 4B Paper I discoveries), we report
+six newly proven compact nuclear 3 GHz radio transients verified by
+sub-arcsecond (0.13"-0.77") nuclear astrometry, flat in-tile VLASS field
+controls (5%-11% RMS across the exact same VLASS subtiles), and LOFAR 144 MHz
+self-absorption limits.
+
+All six hosts are absent from Milliquas v8 and undetected in archival X-ray
+catalogs (eRASS1, 2SXPS, 4XMM-DR13, CSC2, 2RXS). Cross-matching against the
+ALeRCE ZTF optical alert stream (2018-2025) separates them cleanly into four
+completely optically silent buried TDE radio outflow candidates (all below the
+10^8 M_sun Hills limit) and two optically variable weak-AGN/LINER outflows:
+
+1. Four Brand-New Optically Silent, X-Ray-Quiet Buried TDE Radio Outflows:
+
+(a) SDSS J155437.26+525526.4 (RA = 238.6552, Dec = +52.9240 deg; z = 0.06644;
+    Composite; log M_BH = 6.89; Delta W2 = 1.32 mag; IR onset <= 2013.8):
+    - VLASS 3 GHz peak flux (nuclear offset 0.14"):
+      2.81+/-0.11 (2017-11-11) -> 1.72+/-0.14 (2020-08-03) ->
+      0.90+/-0.11 (2023-02-09) -> 0.58+/-0.13 mJy/bm (2025-09-12)
+      [4.83x monotonic fade, 9.8-sigma incl. 5% systematics; peak log(nu*L_nu)
+       = 38.96 erg/s; two in-tile controls J1554+5250 & J1554+5302 stay flat
+       at 1.33x/1.21x (10.9%/7.9% RMS)].
+    - Same-beam VLASS-SE 2-4 GHz spectral index transitions smoothly from
+      optically thick SSA (+0.10+/-0.43, Ep. 2.1) to canonical optically thin
+      DSA (-0.62+/-0.62, Ep. 3.1).
+    - LOFAR LoTSS DR2 (144 MHz, 6" beam): Speak = 0.55 mJy/bm, Stot = 1.54 mJy
+      (Maj = 10.7" host disk), placing the 3 GHz quiescent SF floor at
+      0.06 mJy/bm (50x peak transient excess; self-absorbed below 1 GHz).
+    - Zero ZTF alerts; NVSS forced = 0.7+/-0.4 mJy.
+
+(b) SDSS J132259.94+330121.9 (RA = 200.7497, Dec = +33.0227 deg; z = 0.12690;
+    LINER; log M_BH = 7.13; Delta W2 = 0.65 mag; IR onset 2016.71):
+    - VLASS 3 GHz peak flux (nuclear offset 0.13"):
+      0.18+/-0.12 (2017-10-05) -> 1.23+/-0.13 (2020-09-18) ->
+      0.49+/-0.11 (2023-02-05) -> 0.24+/-0.13 mJy/bm (2025-11-21)
+      [6.69x delayed flare peaking ~4.0 yr post-IR onset, 5.5-sigma_sys;
+       peak log(nu*L_nu) = 39.19 erg/s; in-tile control J1322+3252 flat at
+       1.23x (8.8% RMS)].
+    - VLASS-SE Ep. 2.1 peak spectral index: alpha_SE = +0.46+/-0.49 (SSA).
+    - LoTSS DR2: Speak = 1.26 mJy/bm, Stot = 1.61 mJy (Maj = 6.9"; 10x excess
+      above 0.13 mJy/bm SF floor). Zero ZTF alerts; NVSS forced = -0.1+/-0.4 mJy.
+
+(c) SDSS J114922.02+544151.4 (RA = 177.3417, Dec = +54.6976 deg; z = 0.06190;
+    Pure Star-Forming; log M_BH = 6.65; Delta W2 = 1.14 mag; IR onset 2014.64):
+    - VLASS 3 GHz peak flux (nuclear offset 0.77", isolated field):
+      0.18+/-0.12 (2017-09-23) -> 1.12+/-0.18 (2020-08-02) ->
+      0.27+/-0.10 (2023-02-09) -> 0.36+/-0.13 mJy/bm (2025-10-04)
+      [6.11x delayed flare peaking ~6.0 yr post-IR onset, 4.1-sigma_sys;
+       peak log(nu*L_nu) = 38.49 erg/s; two in-tile controls J1149+5450 &
+       J1148+5450 flat at 1.27x/1.21x (9.5%/8.3% RMS)].
+    - VLASS-SE Ep. 2.1: alpha_SE = -0.08+/-0.83.
+    - LoTSS DR2: Speak = 0.75 mJy/bm, Stot = 1.95 mJy (Maj = 10.2"; 14x excess
+      above 0.08 mJy/bm SF floor). Zero ZTF alerts; NVSS forced = 0.3+/-0.4 mJy.
+
+(d) SDSS J083536.49+493542.7 (RA = 128.9020, Dec = +49.5951 deg; z = 0.04238;
+    Composite; log M_BH = 7.23; Delta W2 = 1.38 mag; IR onset <= 2014.6):
+    - VLASS 3 GHz peak flux (nuclear offset 0.40"):
+      1.10+/-0.16 (2019-03-06) -> 0.85+/-0.11 (2021-11-13) ->
+      0.30+/-0.14 mJy/bm (2024-05-25)
+      [3.69x fade to non-detection, 3.7-sigma_sys; peak log(nu*L_nu) =
+       38.14 erg/s; two in-tile controls J0835+4922 & J0835+4923 flat at
+       1.14x/1.19x (5.3%/7.3% RMS)].
+    - VLASS-SE Ep. 2.2: alpha_SE = -0.89+/-0.69 (canonical DSA).
+    - LoTSS DR2: Speak = 0.40 mJy/bm, Stot = 5.49 mJy (Maj = 25.8" disk; 27x
+      excess above 0.04 mJy/bm SF floor). Zero ZTF alerts; NVSS forced = 0.5 mJy.
+
+2. Two Newly Proven VLASS Outflows in Optically Variable Weak-AGN/LINER Hosts:
+
+(e) SDSS J113355.93+670107.0 (RA = 173.4830, Dec = +67.0186 deg; z = 0.03968;
+    LINER; log M_BH = 7.53; ZTF18aasuray, n = 673 alerts):
+    Previously detected at a single 5.5 GHz VLA epoch (4.54 mJy) by Dai et al.
+    (2020, ApJL, 899, L27). Four VLASS epochs now prove a dramatic -74%
+    monotonic fade: 3.42+/-0.12 (2017-10-21) -> 1.83+/-0.14 (2020-09-01) ->
+    1.45+/-0.12 (2023-02-15) -> 0.90+/-0.14 mJy/bm (2025-11-11) [3.80x,
+    9.9-sigma_sys, 0.22" nuclear; in-tile control J1133+6703 flat at 1.20x,
+    6.7% RMS], with inverted VLASS-SE spectral index (+0.54+/-0.35 ->
+    +0.35+/-0.45) and inverted 0.14-3 GHz index (+0.12 vs. LoTSS Speak =
+    1.88 mJy/bm).
+
+(f) SDSS J144227.57+555846.3 (RA = 220.6148, Dec = +55.9795 deg; z = 0.07689;
+    Composite; log M_BH = 7.98; Delta W2 = 1.79; ZTF18aamukfx, n = 598 alerts):
+    Rises and turns over across four VLASS epochs: 0.65+/-0.11 (2017-12-01) ->
+    1.47+/-0.13 (2020-09-01) -> 1.18+/-0.11 (2023-02-10) -> 1.12+/-0.13 mJy/bm
+    (2025-09-10) [2.28x, 4.4-sigma_sys, 0.58" nuclear; in-tile control
+    J1442+5548 flat at 1.35x, 11.3% RMS], with a 2.4-sigma VLASS-SE turnover
+    from optically thick (+0.53+/-0.43) to optically thin (-1.04+/-0.51).
+
+Across all 10 confirmed compact dust-obscured outflows in the full 154-target
+census (including WTP14adeqka, WTP15acbuuv, VT J1548, and CGCG 009-041),
+exact NEOWISE-R IR-to-radio peak delays span Delta t = 1.4-7.2 yr (median
+4.0 yr), and 9/10 obey canonical SSA + Fermi DSA while CGCG 009-041 stands
+alone (1/10) as an ultra-steep outlier. Deep broadband VLA/uGMRT radio
+monitoring and late-time optical/NIR coronal-line spectroscopy are strongly
+encouraged. Full tables and preprint are archived on Zenodo (Paper II,
+following Paper I doi:10.5281/zenodo.25516086).
+==============================================================================

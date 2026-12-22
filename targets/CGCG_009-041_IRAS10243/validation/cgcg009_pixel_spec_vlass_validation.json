@@ -1,0 +1,187 @@
+{
+  "target_name": "CGCG 009-041 (IRAS 10243-0017 / PGC 30703 / SDSS J102654.60-003229.4)",
+  "ra": 156.72749,
+  "dec": -0.5415,
+  "z_spec": 0.03457264602184296,
+  "vel_disp_kms": 113.87663269042969,
+  "sdss_bpt": {
+    "log_oiii_hb": -0.624,
+    "log_nii_ha": -0.418,
+    "ha_hb_decrement": 5.947,
+    "av_balmer_mag_approx": 2.3,
+    "lick_hd_a_A": 3.99,
+    "bptclass": 1
+  },
+  "neowise_pixel_diff_metrics": {
+    "w1": {
+      "peak": {
+        "snr_pixel": 111.33,
+        "delta_mag_pixel": 0.208,
+        "centroid_dra_arcsec": 0.43,
+        "centroid_ddec_arcsec": -0.63,
+        "centroid_sep_arcsec": 0.76
+      },
+      "decay": {
+        "snr_pixel": 38.07,
+        "delta_mag_pixel": 0.079,
+        "centroid_dra_arcsec": 0.87,
+        "centroid_ddec_arcsec": -0.91,
+        "centroid_sep_arcsec": 1.26
+      },
+      "null": {
+        "snr_pixel": 4.51,
+        "delta_mag_pixel": 0.006,
+        "centroid_dra_arcsec": -0.32,
+        "centroid_ddec_arcsec": 1.02,
+        "centroid_sep_arcsec": 1.07
+      }
+    },
+    "w2": {
+      "peak": {
+        "snr_pixel": 79.18,
+        "delta_mag_pixel": 0.418,
+        "centroid_dra_arcsec": 0.02,
+        "centroid_ddec_arcsec": 0.26,
+        "centroid_sep_arcsec": 0.26
+      },
+      "decay": {
+        "snr_pixel": 41.44,
+        "delta_mag_pixel": 0.197,
+        "centroid_dra_arcsec": 0.13,
+        "centroid_ddec_arcsec": 0.42,
+        "centroid_sep_arcsec": 0.44
+      },
+      "null": {
+        "snr_pixel": 5.15,
+        "delta_mag_pixel": 0.024,
+        "centroid_dra_arcsec": -0.27,
+        "centroid_ddec_arcsec": 2.95,
+        "centroid_sep_arcsec": 2.96
+      }
+    }
+  },
+  "vlass_4epoch_radio": [
+    {
+      "epoch": "VLASS1.1",
+      "obs_id": "VLASS1.1.T10t16.J102600-003000",
+      "date_obs": "2018-01-06",
+      "file": "VLASS1.1.ql.T10t16.J102600-003000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+      "bmaj_arcsec": 2.92,
+      "bmin_arcsec": 2.35,
+      "peak_mjy_beam": 2.978,
+      "rms_mjy_beam": 0.143,
+      "snr_peak": 20.89,
+      "int_5as_mjy": 4.169,
+      "int_err_mjy": 0.449,
+      "peak_sep_arcsec": 0.25,
+      "upper_limit_3sig_mjy": 0.428
+    },
+    {
+      "epoch": "VLASS2.1",
+      "obs_id": "VLASS2.1.T10t16.J102600-003000",
+      "date_obs": "2020-09-12",
+      "file": "VLASS2.1.se.T10t16.J102600-003000.06.2048.v1.I.iter3.image.pbcor.tt0.subim.fits",
+      "bmaj_arcsec": 3.04,
+      "bmin_arcsec": 2.27,
+      "peak_mjy_beam": 1.721,
+      "rms_mjy_beam": 0.148,
+      "snr_peak": 11.62,
+      "int_5as_mjy": 3.181,
+      "int_err_mjy": 0.471,
+      "peak_sep_arcsec": 0.17,
+      "upper_limit_3sig_mjy": 0.444
+    },
+    {
+      "epoch": "VLASS3.1",
+      "obs_id": "VLASS3.1.T10t16.J102600-003000",
+      "date_obs": "2023-01-31",
+      "file": "VLASS3.1.ql.T10t16.J102600-003000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+      "bmaj_arcsec": 2.79,
+      "bmin_arcsec": 2.23,
+      "peak_mjy_beam": 1.231,
+      "rms_mjy_beam": 0.143,
+      "snr_peak": 8.6,
+      "int_5as_mjy": 2.477,
+      "int_err_mjy": 0.473,
+      "peak_sep_arcsec": 0.25,
+      "upper_limit_3sig_mjy": 0.429
+    },
+    {
+      "epoch": "VLASS4.1",
+      "obs_id": "VLASS4.1.T10t16.J102600-003000",
+      "date_obs": "2025-11-15",
+      "file": "VLASS4.1.ql.T10t16.J102600-003000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+      "bmaj_arcsec": 2.79,
+      "bmin_arcsec": 2.08,
+      "peak_mjy_beam": 1.199,
+      "rms_mjy_beam": 0.158,
+      "snr_peak": 7.58,
+      "int_5as_mjy": 3.058,
+      "int_err_mjy": 0.541,
+      "peak_sep_arcsec": 0.76,
+      "upper_limit_3sig_mjy": 0.475
+    }
+  ],
+  "sdss_j112306_vlass_4epoch_radio": [
+    {
+      "epoch": "VLASS1.1",
+      "obs_id": "VLASS1.1.T11t18.J112200+023000",
+      "date_obs": "2018-01-12",
+      "file": "VLASS1.1.ql.T11t18.J112200+023000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits",
+      "bmaj_arcsec": 2.52,
+      "bmin_arcsec": 2.03,
+      "peak_mjy_beam": 0.258,
+      "rms_mjy_beam": 0.156,
+      "snr_peak": 1.65,
+      "int_5as_mjy": -0.607,
+      "int_err_mjy": 0.581,
+      "peak_sep_arcsec": 2.64,
+      "upper_limit_3sig_mjy": 0.469
+    },
+    {
+      "epoch": "VLASS2.1",
+      "obs_id": "VLASS2.1.T11t18.J112200+023000",
+      "date_obs": "2020-08-22",
+      "file": "VLASS2.1.ql.T11t18.J112200+023000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+      "bmaj_arcsec": 3.24,
+      "bmin_arcsec": 2.09,
+      "peak_mjy_beam": 0.176,
+      "rms_mjy_beam": 0.206,
+      "snr_peak": 0.86,
+      "int_5as_mjy": -0.954,
+      "int_err_mjy": 0.659,
+      "peak_sep_arcsec": 3.44,
+      "upper_limit_3sig_mjy": 0.617
+    },
+    {
+      "epoch": "VLASS3.1",
+      "obs_id": "VLASS3.1.T11t18.J112200+023000",
+      "date_obs": "2023-02-02",
+      "file": "VLASS3.1.ql.T11t18.J112200+023000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+      "bmaj_arcsec": 3.55,
+      "bmin_arcsec": 2.44,
+      "peak_mjy_beam": 0.235,
+      "rms_mjy_beam": 0.125,
+      "snr_peak": 1.88,
+      "int_5as_mjy": -0.197,
+      "int_err_mjy": 0.352,
+      "peak_sep_arcsec": 2.01,
+      "upper_limit_3sig_mjy": 0.375
+    },
+    {
+      "epoch": "VLASS4.1",
+      "obs_id": "VLASS4.1.T11t18.J112200+023000",
+      "date_obs": "2025-11-10",
+      "file": "VLASS4.1.ql.T11t18.J112200+023000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+      "bmaj_arcsec": 2.66,
+      "bmin_arcsec": 1.9,
+      "peak_mjy_beam": 0.496,
+      "rms_mjy_beam": 0.16,
+      "snr_peak": 3.09,
+      "int_5as_mjy": 0.039,
+      "int_err_mjy": 0.599,
+      "peak_sep_arcsec": 3.42,
+      "upper_limit_3sig_mjy": 0.481
+    }
+  ]
+}

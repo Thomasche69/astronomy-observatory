@@ -1,0 +1,85 @@
+{
+  "target": "2021 GX9",
+  "exposure": "c4d_210326_043621_ooi_i_v1.fits.fz",
+  "ccd": "S27 (HDU 6)",
+  "obs_mid_utc": "2021-Mar-26 04:38:15.616",
+  "jd_mid": 2459299.6932363,
+  "days_before_discovery": 7.3,
+  "exptime_s": 229.0,
+  "fwhm_arcsec": 1.44,
+  "sky_adu": 4515.3,
+  "ephemeris_w84": {
+    "date": "2021-Mar-26 04:38:15.616",
+    "ra_deg": 188.92647,
+    "dec_deg": -12.45241,
+    "dra_arcsec_hr": -33.8368,
+    "ddec_arcsec_hr": 3.797284,
+    "vmag": 23.183,
+    "delta_au": 0.22745731560088,
+    "ra_3sig": 0.371,
+    "dec_3sig": 0.466,
+    "smaa_3sig": 0.466,
+    "smia_3sig": 0.371,
+    "pa_3sig_deg": -89.867
+  },
+  "trail_px": 8.21,
+  "trail_arcsec": 2.16,
+  "calibration": {
+    "n_gaia_ast": 38,
+    "wcs_dra_med_arcsec": 0.033,
+    "wcs_dra_rms_arcsec": 0.029,
+    "wcs_ddec_med_arcsec": 0.0247,
+    "wcs_ddec_rms_arcsec": 0.0157,
+    "n_ps1_zp_stars": 36,
+    "zp_i_mag": 31.173,
+    "zp_i_rms": 0.063
+  },
+  "limiting_mags_i": {
+    "i_5sig_point_source": 23.19,
+    "i_5sig_trailed": 22.96,
+    "i_3sig_trailed": 23.51,
+    "i_5sig_diff_trailed": 22.77
+  },
+  "measurements": {
+    "science_20210326": {
+      "snr_exact": 2.67,
+      "snr_peak": 3.69,
+      "x_peak": 21,
+      "y_peak": 3080,
+      "dra_off_arcsec": -0.483,
+      "ddec_off_arcsec": -0.485,
+      "i_mag_exact": 23.8,
+      "i_mag_peak": 23.31,
+      "p_emp_single_px": 0.0
+    },
+    "static_ref_2019_2021feb": {
+      "snr_exact": 1.27,
+      "snr_peak": 2.3,
+      "x_peak": 21,
+      "y_peak": 3080,
+      "dra_off_arcsec": -0.483,
+      "ddec_off_arcsec": -0.485,
+      "i_mag_exact": 24.9,
+      "i_mag_peak": 24.04,
+      "p_emp_single_px": 0.02614
+    },
+    "difference_sci_minus_ref": {
+      "snr_exact": 1.33,
+      "snr_peak": 1.96,
+      "x_peak": 21,
+      "y_peak": 3084,
+      "dra_off_arcsec": 0.569,
+      "ddec_off_arcsec": -0.488,
+      "i_mag_exact": 24.29,
+      "i_mag_peak": 23.75,
+      "p_emp_single_px": 0.02177
+    }
+  },
+  "other_archives": [
+    {
+      "archive": "ZTF_IRSA_2021Mar22_Apr02",
+      "n_frames_in_2deg_box": 90
+    }
+  ],
+  "scientific_verdict": "CLEAN_NON_DETECTION_UPPER_LIMIT"
+}

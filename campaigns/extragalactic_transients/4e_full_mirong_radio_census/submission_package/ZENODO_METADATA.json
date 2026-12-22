@@ -1,0 +1,46 @@
+{
+  "title": "A Complete 30-Year, 4-Epoch VLASS and ASKAP Radio Outflow Census of 154 Dust-Obscured Tidal Disruption Events and MirONGs: Six New Radio Transients, a Seyfert Outflow Desert, and Population Tests of Fermi Acceleration",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-22",
+  "creators": [
+    {
+      "name": "Chen, Thomas L.",
+      "affiliation": "Independent Archival Astrophysics Observatory",
+      "orcid": "0009-0003-6797-0618"
+    }
+  ],
+  "description": "We present a 100%-complete, resolution-proof 30-year (1993-2025), multi-frequency radio outflow census of all 154 unique dust-obscured nuclear infrared outbursts (all 137 Jiang+21 MIRONGs, all 18 Masterson+24 Gold+Silver WTP TDEs, Track 4B Paper I discoveries led by CGCG 009-041, and optical delayed-TDE benchmark TDE 2018hyz, with 5 catalog overlaps merged). Combining homogeneous 4-epoch VLASS 1.1->4.1 (3 GHz, 2017-2025, 151/151 targets with >=3 epochs and Single-Epoch 2-4 GHz spectral indices), 4-band ASKAP RACS (0.89-1.66 GHz, N=115), 1995 NVSS 45\" forced photometry, ASKAP VAST DR1, LOFAR LoTSS DR2 (144 MHz), 10.5-yr NEOWISE-R IR light curves, 6-catalog X-ray + ALeRCE ZTF audits, and in-tile VLASS field-control verification, we establish: (1) 10 confirmed compact 3 GHz nuclear outflows (>=3.7-sigma including 5% systematics), including 6 newly proven VLASS transients (4 optically silent, X-ray-quiet, sub-Hills-mass buried TDE candidates J155437.26+525526.4, J132259.94+330121.9, J114922.02+544151.4, J083536.49+493542.7; 2 ZTF-variable weak-AGN/LINER outflows J113355.93+670107.0, J144227.57+555846.3) plus a newborn self-absorbed jet in massive LINER J134849.38+155902.0 (log M_BH=8.83, +5.9-sigma spectral inversion -0.60->+0.34, in-tile control flat to 1.5% RMS), with all 10 dusty outflows peaking 1.4-7.2 yr (median 4.0 yr) after IR onset; (2) a 16.7% (8/48) volume-limited (z<0.07) luminous outflow rate (21.6% in non-Seyferts; 2/15 = 13.3% across Masterson+24 VLASS), a Seyfert radio-outflow desert (0/39 vs. 10/111, Fisher p=0.044), a redshift-controlled mid-IR flare amplitude correlation (Delta W2 = 1.35 vs. 0.83 mag at z<0.08, p=0.034), and 8/8 measured compact outflows below the 10^8 M_sun Hills limit; (3) a decisive population test of Fermi diffusive shock acceleration showing 9/10 (90%) outflows obey canonical SSA+DSA (p~2.3-2.6) while CGCG 009-041 stands alone (1/10) as an ultra-steep aged-cutoff / thermal-electron outlier (Delta BIC = -71); and (4) a 94.1% (16/17) extended-disk false-positive rate in naive ASKAP RACS-VLASS cross-matching solved by our 3-tier resolution-proof filter.",
+  "keywords": [
+    "Tidal Disruption Events",
+    "MirONG",
+    "Dust-Obscured Transients",
+    "VLASS",
+    "ASKAP RACS",
+    "LOFAR LoTSS",
+    "NEOWISE-R",
+    "Radio Outflows",
+    "Fermi Shock Acceleration",
+    "Astrophysics - High Energy Astrophysical Phenomena"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25516086",
+      "relation": "continues",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    }
+  ],
+  "files_to_upload": [
+    "mirong_radio_outflow_census_4e.pdf",
+    "arxiv_mirong_radio_outflow_census_4e.tar.gz",
+    "full_mirong_radio_census_final.csv",
+    "confirmed_12_variables_master_table.csv",
+    "masterson24_wtp_18_complete_census.csv",
+    "campaign_4e_archival_upgrades.json",
+    "campaign_4e_audit_summary.json",
+    "campaign_4e_verified_stats.json"
+  ]
+}

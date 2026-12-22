@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "num": "409800",
+    "name": "(409800) 2006 HP29",
+    "sector": 91,
+    "cam_ccd": "2-4",
+    "n_epochs": 1029,
+    "span_hr": 69.0,
+    "v_pred_med": 18.11,
+    "phase_deg_med": 2.07,
+    "med_flux_es": 12.87,
+    "med_snr_per_epoch": 3.5,
+    "stream_s": 74.2,
+    "obj_class": "Mars-Crosser"
+  },
+  "res": {
+    "p_rot_hr": 4.8943,
+    "p_err_hr": 0.0066,
+    "p_half_1term_hr": 2.4478,
+    "amp_mag": 0.542,
+    "amp_err_mag": 0.039,
+    "ab_min_ratio": 1.6,
+    "n_cycles": 14.1,
+    "delta_chi2": 319.8,
+    "delta_chi2_bimodal_asym": 1.0,
+    "fap_1term": 9.62e-42,
+    "p_half1_hr": 4.9192,
+    "p_half2_hr": 4.8777,
+    "split_agree_pct": 0.85,
+    "resid_p_hr": 7.368,
+    "resid_fap": 0.307,
+    "tumbler_or_binary_flag": false,
+    "quality_grade": "U=3 (Secure)"
+  }
+}

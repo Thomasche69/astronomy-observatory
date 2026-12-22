@@ -9,6 +9,8 @@ One job: hold the combined multi-target ExoFOP bulk upload files and harmonized 
 
 ## Batch Files
 
+- [rnaas_toi4296_toi6621_siblings.tex](rnaas_toi4296_toi6621_siblings.tex) & [rnaas_toi4296_toi6621_siblings.pdf](rnaas_toi4296_toi6621_siblings.pdf) — Concise RNAAS-ready Research Note (<1,500 words, 1 table) covering both candidates
+- [ZENODO_METADATA.json](ZENODO_METADATA.json) & [SUBMISSION_CHECKLIST.md](SUBMISSION_CHECKLIST.md) — Zenodo archive metadata & RNAAS/ExoFOP upload sequence
 - [params_planet_20261220_001.txt](params_planet_20261220_001.txt) — ExoFOP pipe-delimited bulk planet parameter upload file
 - [obsnotes-20261220-001.txt](obsnotes-20261220-001.txt) — ExoFOP bulk observing note manifest
 - [joint_mcmc_submission_params.json](joint_mcmc_submission_params.json) — Canonical joint 6-param Mandel-Agol MCMC posteriors
