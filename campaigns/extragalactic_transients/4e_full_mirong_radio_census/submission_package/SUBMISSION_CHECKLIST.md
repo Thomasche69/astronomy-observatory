@@ -1,6 +1,6 @@
 # Submission Checklist — Paper II: Complete 30-Year Radio Outflow Census & Shock-Physics Test of 154 Dust-Obscured TDEs and MirONGs (Campaigns 4C & 4E)
 
-Everything in this folder is 100%-complete across all 154 deduplicated dust-obscured nuclear outbursts (`151/151` VLASS targets with >=3 epochs, `115` ASKAP RACS 4-band targets, `46` NVSS 45" forced-photometry measurements, exact 10.5-yr NEOWISE-R IR-to-radio delays, 6-catalog X-ray + ALeRCE ZTF optical audits, LOFAR LoTSS DR2 144 MHz self-absorption limits, and in-tile VLASS field-control verification), harmonized to 0.01 mJy across prose, tables, CSVs, and JSONs, visually audited page-by-page across all 13 pages, and ready for **Zenodo**, **arXiv (`astro-ph.HE`)**, and **Astronomer's Telegram (ATel)** submission.
+Everything in this folder is 100%-complete across all 154 deduplicated dust-obscured nuclear outbursts (`151/151` VLASS targets with >=3 epochs, `115` ASKAP RACS 4-band targets, `46` NVSS 45" forced-photometry measurements, exact 10.5-yr NEOWISE-R IR-to-radio delays, 6-catalog X-ray + ALeRCE ZTF optical audits, LOFAR LoTSS DR2 144 MHz self-absorption limits, and in-tile VLASS field-control verification), harmonized to 0.01 mJy across prose, tables, CSVs, and JSONs, visually audited page-by-page across all 13 pages, **published live on Zenodo (`https://doi.org/10.5281/zenodo.25534371`, Concept DOI `10.5281/zenodo.25534370`)**, and ready for **arXiv (`astro-ph.HE`)** and **Astronomer's Telegram (ATel)** submission.
 
 ## Included Ready-to-Submit Files
 

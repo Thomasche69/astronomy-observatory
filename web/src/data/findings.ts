@@ -60,6 +60,7 @@ export interface GlossaryTerm {
 }
 
 export const PAPER_I_DOI_URL = "https://doi.org/10.5281/zenodo.25516086";
+export const PAPER_II_DOI_URL = "https://doi.org/10.5281/zenodo.25534371";
 export const ORCID_URL = "https://orcid.org/0009-0003-6797-0618";
 export const GITHUB_REPO_URL = "https://github.com/Thomasche69/astronomy-observatory";
 
@@ -115,7 +116,7 @@ export const BIG_PICTURE_PILLARS: BigPicturePillar[] = [
 export const FLAGSHIP_DISCOVERIES: FlagshipDiscovery[] = [
   {
     id: "paper2-mirong-census",
-    category: "Paper II preprint",
+    category: "Paper II published",
     distanceOrContext: "154 dust-obscured galaxies (1995–2025)",
     title: "Complete 30-year radio census of dust-cloaked black hole flares",
     whatWeFound:
@@ -133,7 +134,7 @@ export const FLAGSHIP_DISCOVERIES: FlagshipDiscovery[] = [
       "Full deduplicated catalog: 137 Jiang+21 MIRONGs + 18 Masterson+24 Gold/Silver WTP TDEs + Track 4B + TDE 2018hyz benchmark (151/151 VLASS targets with >=3 epochs, 115 4-band ASKAP RACS, 46 forced 1995 NVSS, LOFAR LoTSS DR2 144 MHz, 10.5-yr NEOWISE-R, ALeRCE ZTF, and 6 X-ray catalogs).",
       "4 brand-new optically silent, X-ray-quiet, sub-Hills-mass buried TDE radio outflows (10x–50x above quiescent star-formation floor; flat in-tile controls 5%–11% RMS): J155437.26+525526.4 (9.8σ), J132259.94+330121.9 (5.5σ), J114922.02+544151.4 (4.1σ), and J083536.49+493542.7 (3.7σ); plus 2 weak-AGN outflows J113355.93+670107.0 (9.9σ) and J144227.57+555846.3 (4.4σ).",
       "Host dichotomy: Non-Seyfert 10/111 (9.0%) vs Seyfert 0/39 (0.0%), Fisher p = 0.044 (z < 0.07: 8/37 = 21.6% vs 0/11); outflow hosts show larger mid-IR flares (median ΔW2 = 1.35 vs 0.83 mag at z < 0.08, Mann-Whitney p = 0.034). Resolution trap: 16/17 (94.1%) naive steep RACS-VLASS matches are resolved-out star-forming disks.",
-      "Packaged as a 13-page submission-ready manuscript (Paper II) continuing Paper I, with arXiv source bundle, machine-readable catalogs, and two Astronomer's Telegram drafts.",
+      "Published on Zenodo (DOI 10.5281/zenodo.25534371, continuing Paper I 10.5281/zenodo.25516086) as a 13-page manuscript with arXiv source bundle, machine-readable catalogs, and two Astronomer's Telegram drafts.",
     ],
     figures: [
       {
@@ -155,6 +156,10 @@ export const FLAGSHIP_DISCOVERIES: FlagshipDiscovery[] = [
           "Left: Each panel tracks one galaxy's radio brightness from 2017 to 2025 (most fade or rise and fall; top-left J134849 climbs steadily). Center: Radio waves peak 1.4 to 7.2 years after the infrared flash. Right: 9 of 10 galaxies sit inside the blue standard-physics band; only CGCG 009-041 drops sharply below it.",
       },
     ],
+    publicationLink: {
+      label: "Paper II on Zenodo (DOI)",
+      href: PAPER_II_DOI_URL,
+    },
     sourcePath:
       "campaigns/extragalactic_transients/4e_full_mirong_radio_census/CONTEXT.md",
   },
@@ -178,7 +183,7 @@ export const FLAGSHIP_DISCOVERIES: FlagshipDiscovery[] = [
       "Target: SDSS J134849.38+155902.0 (z = 0.18237, d_L = 885 Mpc, log M_BH = 8.83, LINER host, X-ray quiet across 5 catalogs, ΔW2 = 1.11 mag peaking 2019.02).",
       "VLASS 3 GHz monotonic brightening: 5.21 -> 6.58 -> 8.06 mJy/bm (2019-04 to 2024-06; 13.6σ statistical, 5.5σ including 5% epoch systematics; peak log νLν = 40.35 erg/s; 0.73\" nuclear offset).",
       "Same-beam 2–4 GHz spectral index inverted by +5.9σ from optically thin α = -0.60 ± 0.13 (Ep. 1.2) to synchrotron self-absorbed α = +0.34 ± 0.09 (Ep. 3.2), while in-tile control VLASS1QLCIR J134839.34+155648.8 stayed flat (4.72, 4.57, 4.57 mJy/bm).",
-      "Packaged as ATEL_J134849_NEWBORN_LINER_JET.txt recommending immediate 1–40 GHz VLA spectroscopy and VLBA milliarcsecond imaging ahead of VLASS Epoch 4.2 (2026–2027).",
+      "Packaged as ATEL_J134849_NEWBORN_LINER_JET.txt recommending immediate 1–40 GHz VLA spectroscopy and VLBA milliarcsecond imaging ahead of VLASS Epoch 4.2 (2026–2027); full analysis in Paper II (DOI 10.5281/zenodo.25534371).",
     ],
     figures: [
       {
@@ -392,7 +397,7 @@ export const RESEARCH_TRACKS: ResearchTrack[] = [
     label: "Extragalactic",
     headline: "Hidden black hole eruptions & radio shockwaves across 154+ galaxies",
     intro:
-      "From a blind 10.5-year infrared scan of 1,147 quiet galaxies (Paper I, published on Zenodo) to a 100%-complete 30-year radio census of all 154 known dust-cloaked galaxy flares (Paper II), this track uncovers black hole meals that ordinary optical telescopes never see.",
+      "From a blind 10.5-year infrared scan of 1,147 quiet galaxies (Paper I, DOI 10.5281/zenodo.25516086) to a 100%-complete 30-year radio census of all 154 known dust-cloaked galaxy flares (Paper II, DOI 10.5281/zenodo.25534371), this track uncovers black hole meals that ordinary optical telescopes never see.",
     findings: [
       {
         title: "4 brand-new buried TDE radio shockwaves (+2 weak-AGN outflows)",

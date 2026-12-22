@@ -27,6 +27,7 @@ import {
   HERO_STATS,
   ORCID_URL,
   PAPER_I_DOI_URL,
+  PAPER_II_DOI_URL,
   RESEARCH_TRACKS,
   WORKFLOW_STEPS,
   type DiscoveryFigure,
@@ -392,13 +393,23 @@ export default function App() {
                   Why this work matters
                 </a>
                 <a
-                  href={PAPER_I_DOI_URL}
+                  href={PAPER_II_DOI_URL}
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-1.5 rounded-full border border-brand/35 bg-brand/10 px-4 py-2.5 text-sm text-brand backdrop-blur-sm transition hover:border-brand/60 hover:bg-brand/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 >
                   <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>Paper I on Zenodo</span>
+                  <span>Paper II on Zenodo</span>
+                  <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
+                <a
+                  href={PAPER_I_DOI_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-background/40 px-4 py-2.5 text-sm text-foreground/90 backdrop-blur-sm transition hover:border-white/40 hover:bg-background/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>Paper I</span>
                   <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                 </a>
               </div>
@@ -502,9 +513,21 @@ export default function App() {
                   <span className="font-mono text-xs text-brand">
                     {leadDiscovery.distanceOrContext}
                   </span>
-                  <span className="rounded-full border border-brand/35 bg-brand/10 px-2.5 py-0.5 text-xs font-medium text-brand">
-                    {leadDiscovery.category}
-                  </span>
+                  {leadDiscovery.publicationLink ? (
+                    <a
+                      href={leadDiscovery.publicationLink.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1 rounded-full border border-brand/35 bg-brand/10 px-2.5 py-0.5 text-xs font-medium text-brand transition-colors hover:border-brand/60 hover:bg-brand/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                    >
+                      <span>{leadDiscovery.publicationLink.label}</span>
+                      <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                    </a>
+                  ) : (
+                    <span className="rounded-full border border-brand/35 bg-brand/10 px-2.5 py-0.5 text-xs font-medium text-brand">
+                      {leadDiscovery.category}
+                    </span>
+                  )}
                 </div>
 
                 <h3 className="mt-3 max-w-3xl text-2xl font-medium tracking-[-0.02em] text-foreground sm:text-3xl">
@@ -788,18 +811,27 @@ export default function App() {
 
             <div className="border-t border-border pt-4 md:border-t-0 md:border-l md:pt-0 md:pl-6">
               <div className="text-xs font-medium text-telemetry">
-                Submission-ready follow-up packages
+                Published preprint · Paper II
               </div>
               <h3 className="mt-1.5 text-base font-medium text-foreground">
-                Paper II (154-galaxy radio census) &amp; Planetary Defense
-                bundles
+                Paper II: Complete 30-year radio census of 154 dust-obscured
+                TDEs &amp; MirONGs
               </h3>
               <p className="mt-1.5 text-xs leading-relaxed text-muted-foreground">
-                13-page Paper II manuscript with two Astronomer&apos;s Telegram
-                drafts (newborn jet J134849 and four buried TDE outflows), plus
-                compiled manuscripts and official Minor Planet Center / ALCDEF
-                tables for 19 new asteroids and 7 space-based spin periods.
+                13-page manuscript, arXiv source, full 154-target catalogs, and
+                two Astronomer&apos;s Telegram drafts (newborn jet J134849 and
+                four buried TDE outflows), alongside ready-to-submit MPC/ALCDEF
+                and ExoFOP packages.
               </p>
+              <a
+                href={PAPER_II_DOI_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-3 inline-flex items-center gap-1.5 font-mono text-xs text-telemetry underline decoration-telemetry/35 underline-offset-4 transition-colors hover:text-foreground"
+              >
+                <span>doi.org/10.5281/zenodo.25534371</span>
+                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
             </div>
           </div>
         </section>

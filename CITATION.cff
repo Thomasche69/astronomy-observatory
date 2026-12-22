@@ -29,7 +29,18 @@ preferred-citation:
       given-names: Thomas L.
       affiliation: "Independent Archival Astrophysics Observatory"
       orcid: "https://orcid.org/0009-0003-6797-0618"
-  title: "Infrared-First Discovery of Dust-Obscured Nuclear Outbursts Across 12,044 Galaxy-Years of NEOWISE-R: Radio-Fading CGCG 009-041 and Optically Silent 2023 E+A Echo SDSS J112306.14+020254.8"
+  title: "A Complete 30-Year, 4-Epoch VLASS and ASKAP Radio Outflow Census of 154 Dust-Obscured Tidal Disruption Events and MirONGs: Six New Radio Transients, a Seyfert Outflow Desert, and Population Tests of Fermi Acceleration"
   year: 2026
-  doi: "10.5281/zenodo.25516086"
-  url: "https://doi.org/10.5281/zenodo.25516086"
+  doi: "10.5281/zenodo.25534371"
+  url: "https://doi.org/10.5281/zenodo.25534371"
+references:
+  - type: article
+    authors:
+      - family-names: Chen
+        given-names: Thomas L.
+        affiliation: "Independent Archival Astrophysics Observatory"
+        orcid: "https://orcid.org/0009-0003-6797-0618"
+    title: "Infrared-First Discovery of Dust-Obscured Nuclear Outbursts Across 12,044 Galaxy-Years of NEOWISE-R: Radio-Fading CGCG 009-041 and Optically Silent 2023 E+A Echo SDSS J112306.14+020254.8"
+    year: 2026
+    doi: "10.5281/zenodo.25516086"
+    url: "https://doi.org/10.5281/zenodo.25516086"

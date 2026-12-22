@@ -106,6 +106,8 @@ exact NEOWISE-R IR-to-radio peak delays span Delta t = 1.4-7.2 yr (median
 4.0 yr), and 9/10 obey canonical SSA + Fermi DSA while CGCG 009-041 stands
 alone (1/10) as an ultra-steep outlier. Deep broadband VLA/uGMRT radio
 monitoring and late-time optical/NIR coronal-line spectroscopy are strongly
-encouraged. Full tables and preprint are archived on Zenodo (Paper II,
-following Paper I doi:10.5281/zenodo.25516086).
+encouraged. Full tables and preprint are archived on Zenodo: Paper II
+https://doi.org/10.5281/zenodo.25534371 (following Paper I
+https://doi.org/10.5281/zenodo.25516086); reproducible code at
+https://github.com/Thomasche69/astronomy-observatory.
 ==============================================================================

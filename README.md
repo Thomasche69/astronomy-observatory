@@ -4,6 +4,7 @@
 
 - **Live Findings Showcase:** https://thomasche69.github.io/astronomy-observatory/
 - **Paper I (Zenodo DOI):** https://doi.org/10.5281/zenodo.25516086
+- **Paper II (Zenodo DOI):** https://doi.org/10.5281/zenodo.25534371
 
 A local-first archival astrophysics lab powered by public NASA TESS, NEOWISE-R, VLA VLASS, ASKAP RACS/VAST, LOFAR LoTSS, ESA Gaia DR3, NOIRLab DECam, ZTF, SDSS DR17, SIMBAD, VSX, and ExoFOP-TESS archives — running on Apple Silicon (PyTorch MPS + multi-core CPU + direct AWS S3 streaming).
 

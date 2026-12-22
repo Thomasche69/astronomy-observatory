@@ -63,5 +63,7 @@ Because the source is currently bright (>8 mJy and still rising ahead of
 VLASS Epoch 4.2 in 2026-2027), immediate multi-frequency VLA continuum
 spectroscopy (1-40 GHz, to locate the synchrotron self-absorption turnover
 frequency nu_p) and VLBA milliarcsecond imaging (to resolve the nascent
-sub-parsec jet expansion) are strongly encouraged.
+sub-parsec jet expansion) are strongly encouraged. Full tables and Paper II
+preprint are archived at https://doi.org/10.5281/zenodo.25534371 (code:
+https://github.com/Thomasche69/astronomy-observatory).
 ==============================================================================
