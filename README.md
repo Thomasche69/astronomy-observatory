@@ -3,8 +3,11 @@
 **Independent Archival Astrophysics Observatory** — Thomas L. Chen ([ORCID `0009-0003-6797-0618`](https://orcid.org/0009-0003-6797-0618))
 
 - **Live Findings Showcase:** https://thomasche69.github.io/astronomy-observatory/
-- **Paper I (Zenodo DOI):** https://doi.org/10.5281/zenodo.25516086
-- **Paper II (Zenodo DOI):** https://doi.org/10.5281/zenodo.25534371
+- **Paper II — 154-Galaxy TDE/MirONG Radio Census (Zenodo):** https://doi.org/10.5281/zenodo.25534371
+- **Paper I — 12,044 Gal-Yr NEOWISE-R Obscured TDEs (Zenodo):** https://doi.org/10.5281/zenodo.25516086
+- **Planetary Defense `3F` — 19 DECam Multi-Night Asteroids (Zenodo):** https://doi.org/10.5281/zenodo.25535289
+- **Planetary Defense `3E` — 7 TESS Asteroid Spin Periods (Zenodo):** https://doi.org/10.5281/zenodo.25535882
+- **Exoplanets Batch 1 — TOI-4296 & TOI-6621 Inner Siblings (Zenodo):** https://doi.org/10.5281/zenodo.25535028
 
 A local-first archival astrophysics lab powered by public NASA TESS, NEOWISE-R, VLA VLASS, ASKAP RACS/VAST, LOFAR LoTSS, ESA Gaia DR3, NOIRLab DECam, ZTF, SDSS DR17, SIMBAD, VSX, and ExoFOP-TESS archives — running on Apple Silicon (PyTorch MPS + multi-core CPU + direct AWS S3 streaming).
 

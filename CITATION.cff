@@ -44,3 +44,33 @@ references:
     year: 2026
     doi: "10.5281/zenodo.25516086"
     url: "https://doi.org/10.5281/zenodo.25516086"
+  - type: article
+    authors:
+      - family-names: Chen
+        given-names: Thomas L.
+        affiliation: "Independent Archival Astrophysics Observatory"
+        orcid: "https://orcid.org/0009-0003-6797-0618"
+    title: "Blind GPU Shift-and-Stack Discovery, Multi-Night Newtonian Linkage, and 14-Day Multiband Orbit Determination of 19 Uncatalogued Asteroids with CTIO-4m/DECam"
+    year: 2026
+    doi: "10.5281/zenodo.25535289"
+    url: "https://doi.org/10.5281/zenodo.25535289"
+  - type: article
+    authors:
+      - family-names: Chen
+        given-names: Thomas L.
+        affiliation: "Independent Archival Astrophysics Observatory"
+        orcid: "https://orcid.org/0009-0003-6797-0618"
+    title: "First-Time Rotation Periods and Shape Constraints for Seven Asteroids from Continuous NASA TESS Photometry"
+    year: 2026
+    doi: "10.5281/zenodo.25535882"
+    url: "https://doi.org/10.5281/zenodo.25535882"
+  - type: article
+    authors:
+      - family-names: Chen
+        given-names: Thomas L.
+        affiliation: "Independent Archival Astrophysics Observatory"
+        orcid: "https://orcid.org/0009-0003-6797-0618"
+    title: "Two Uncatalogued Short-Period Inner Planet Candidates in Multi-Planet TESS Systems TOI-4296 (TIC 72668830) and TOI-6621 (TIC 374908396)"
+    year: 2026
+    doi: "10.5281/zenodo.25535028"
+    url: "https://doi.org/10.5281/zenodo.25535028"

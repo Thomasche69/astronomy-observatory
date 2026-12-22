@@ -30,6 +30,7 @@ import {
   PAPER_II_DOI_URL,
   RESEARCH_TRACKS,
   WORKFLOW_STEPS,
+  ZENODO_PUBLICATIONS,
   type DiscoveryFigure,
   type FlagshipDiscovery,
 } from "@/data/findings";
@@ -783,55 +784,57 @@ export default function App() {
             ))}
           </ol>
 
-          {/* Publications & manuscripts strip */}
-          <div className="mt-8 grid gap-4 rounded-2xl border border-border bg-card/70 p-6 md:grid-cols-2">
-            <div>
-              <div className="text-xs font-medium text-brand">
-                Published preprint
-              </div>
-              <h3 className="mt-1.5 text-base font-medium text-foreground">
-                Paper I: Dust-obscured nuclear outbursts across 12,044
-                galaxy-years
+          {/* All 5 published Zenodo preprints & archives */}
+          <div className="mt-10">
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 className="text-lg font-medium text-foreground">
+                Published Zenodo Preprints &amp; Open Data Archives (5 DOIs)
               </h3>
-              <p className="mt-1.5 text-xs leading-relaxed text-muted-foreground">
-                Covers CGCG 009-041, SDSS J112306.14+020254.8, and companion
-                transient ZTF25aajznaa with full pixel-subtraction and 4-epoch
-                VLASS proofs.
-              </p>
               <a
-                href={PAPER_I_DOI_URL}
+                href={ORCID_URL}
                 target="_blank"
                 rel="noreferrer"
-                className="mt-3 inline-flex items-center gap-1.5 font-mono text-xs text-brand underline decoration-brand/35 underline-offset-4 transition-colors hover:text-foreground"
+                className="font-mono text-xs text-muted-foreground underline decoration-white/20 underline-offset-4 transition-colors hover:text-brand"
               >
-                <span>doi.org/10.5281/zenodo.25516086</span>
-                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                ORCID 0009-0003-6797-0618
               </a>
             </div>
-
-            <div className="border-t border-border pt-4 md:border-t-0 md:border-l md:pt-0 md:pl-6">
-              <div className="text-xs font-medium text-telemetry">
-                Published preprint · Paper II
-              </div>
-              <h3 className="mt-1.5 text-base font-medium text-foreground">
-                Paper II: Complete 30-year radio census of 154 dust-obscured
-                TDEs &amp; MirONGs
-              </h3>
-              <p className="mt-1.5 text-xs leading-relaxed text-muted-foreground">
-                13-page manuscript, arXiv source, full 154-target catalogs, and
-                two Astronomer&apos;s Telegram drafts (newborn jet J134849 and
-                four buried TDE outflows), alongside ready-to-submit MPC/ALCDEF
-                and ExoFOP packages.
-              </p>
-              <a
-                href={PAPER_II_DOI_URL}
-                target="_blank"
-                rel="noreferrer"
-                className="mt-3 inline-flex items-center gap-1.5 font-mono text-xs text-telemetry underline decoration-telemetry/35 underline-offset-4 transition-colors hover:text-foreground"
-              >
-                <span>doi.org/10.5281/zenodo.25534371</span>
-                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-              </a>
+            <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+              {ZENODO_PUBLICATIONS.map((pub) => (
+                <div
+                  key={pub.doiLabel}
+                  className="flex flex-col justify-between rounded-2xl border border-border bg-card/70 p-5"
+                >
+                  <div>
+                    <div
+                      className={`text-xs font-medium ${
+                        pub.accent === "ice" ? "text-telemetry" : "text-brand"
+                      }`}
+                    >
+                      {pub.tag}
+                    </div>
+                    <h4 className="mt-1.5 text-sm font-medium text-foreground">
+                      {pub.title}
+                    </h4>
+                    <p className="mt-1.5 text-xs leading-relaxed text-muted-foreground">
+                      {pub.summary}
+                    </p>
+                  </div>
+                  <a
+                    href={pub.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    className={`mt-3 inline-flex items-center gap-1.5 font-mono text-xs underline underline-offset-4 transition-colors hover:text-foreground ${
+                      pub.accent === "ice"
+                        ? "text-telemetry decoration-telemetry/35"
+                        : "text-brand decoration-brand/35"
+                    }`}
+                  >
+                    <span>doi.org/{pub.doiLabel}</span>
+                    <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                  </a>
+                </div>
+              ))}
             </div>
           </div>
         </section>

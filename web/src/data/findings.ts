@@ -61,8 +61,59 @@ export interface GlossaryTerm {
 
 export const PAPER_I_DOI_URL = "https://doi.org/10.5281/zenodo.25516086";
 export const PAPER_II_DOI_URL = "https://doi.org/10.5281/zenodo.25534371";
+export const EXOPLANET_DOI_URL = "https://doi.org/10.5281/zenodo.25535028";
+export const DECAM_3F_DOI_URL = "https://doi.org/10.5281/zenodo.25535289";
+export const TESS_3E_DOI_URL = "https://doi.org/10.5281/zenodo.25535882";
 export const ORCID_URL = "https://orcid.org/0009-0003-6797-0618";
 export const GITHUB_REPO_URL = "https://github.com/Thomasche69/astronomy-observatory";
+
+export const ZENODO_PUBLICATIONS = [
+  {
+    tag: "Paper II · Extragalactic",
+    title: "30-year radio census of 154 dust-obscured TDEs & MirONGs",
+    summary:
+      "6 newly proven VLASS outflows, newborn LINER jet J134849, Seyfert desert, 9/10 DSA test, and 94.1% resolution trap.",
+    doiLabel: "10.5281/zenodo.25534371",
+    href: PAPER_II_DOI_URL,
+    accent: "star" as const,
+  },
+  {
+    tag: "Paper I · Extragalactic",
+    title: "12,044 galaxy-year NEOWISE-R obscured nuclear outburst scan",
+    summary:
+      "Pixel-verified discoveries CGCG 009-041 (8.35σ VLASS fade), SDSS J112306 (14.4σ E+A echo), and ZTF25aajznaa.",
+    doiLabel: "10.5281/zenodo.25516086",
+    href: PAPER_I_DOI_URL,
+    accent: "star" as const,
+  },
+  {
+    tag: "Planetary defense · 3F",
+    title: "19 multi-night uncatalogued DECam asteroids & 14-day D25U27",
+    summary:
+      "GPU shift-and-stack Newtonian orbits, Kirkwood gaps, C/B-type g,r,i colors, and 117 Gaia DR3 MPC/ADES records.",
+    doiLabel: "10.5281/zenodo.25535289",
+    href: DECAM_3F_DOI_URL,
+    accent: "star" as const,
+  },
+  {
+    tag: "Planetary defense · 3E",
+    title: "7 first-ever space-based asteroid rotation periods from TESS",
+    summary:
+      "Continuous 5-day TESS photometry calibrated to 0.36 s on (852) Wladilena plus ALCDEF v2.0 lightcurve files.",
+    doiLabel: "10.5281/zenodo.25535882",
+    href: TESS_3E_DOI_URL,
+    accent: "ice" as const,
+  },
+  {
+    tag: "Exoplanets · Batch 1",
+    title: "Inner 2-day sibling candidates in TOI-4296 and TOI-6621",
+    summary:
+      "RNAAS Research Note, 2-page vetting dossiers, canonical Mandel–Agol MCMC, and 5M-draw TRICERATOPS validation.",
+    doiLabel: "10.5281/zenodo.25535028",
+    href: EXOPLANET_DOI_URL,
+    accent: "ice" as const,
+  },
+];
 
 const fig = (filename: string) => `${import.meta.env.BASE_URL}figures/${filename}`;
 
@@ -196,6 +247,10 @@ export const FLAGSHIP_DISCOVERIES: FlagshipDiscovery[] = [
           "Look at the very first box at top-left (J134849): unlike the fading stars below it, its radio brightness climbs relentlessly across every observation, while the right-hand panel shows its radio color flipping positive — the classic signature of a dense baby jet.",
       },
     ],
+    publicationLink: {
+      label: "Paper II on Zenodo (DOI)",
+      href: PAPER_II_DOI_URL,
+    },
     sourcePath:
       "campaigns/extragalactic_transients/4e_full_mirong_radio_census/submission_package/ATEL_J134849_NEWBORN_LINER_JET.txt",
   },
@@ -318,6 +373,10 @@ export const FLAGSHIP_DISCOVERIES: FlagshipDiscovery[] = [
           "Each dot marks one newly discovered asteroid by how far it orbits from the Sun (horizontal) and how tilted its path is (vertical). Notice how the rocks avoid Jupiter's dashed gravitational \"no-go\" lanes (Kirkwood gaps) — an independent sanity check that their computed orbits are real.",
       },
     ],
+    publicationLink: {
+      label: "Preprint on Zenodo (DOI)",
+      href: DECAM_3F_DOI_URL,
+    },
     sourcePath:
       "campaigns/planetary_defense/3f_decam_undiscovered_hunt/CONTEXT.md",
   },
@@ -338,9 +397,9 @@ export const FLAGSHIP_DISCOVERIES: FlagshipDiscovery[] = [
       { label: "Time span", value: "7.3 yrs (26 sec)" },
     ],
     technicalNotes: [
-      "Target: TIC 374908396 (TOI-6621), inner candidate period P = 1.986 d, radius R_p = 2.45 R⊕.",
-      "Recovered independently in all four TESS mission cycles (26 sectors total), locking January 2027 transit mid-times to within ~3 minutes.",
-      "5-million-draw TRICERATOPS validation yields 0.29% raw FPP with zero multiplicity boost; stacked WCS difference image confirms the transit originates on-target.",
+      "Target: TIC 374908396 (TOI-6621), inner candidate period P = 1.986076 d, radius R_p = 2.45 ± 0.23 R⊕; absent from ExoFOP TOI/CTOI (independently noted in multi-sector SPOC TCE s0001-s0096:TCE_2 and Dec 2026 Zenodo preprints by Claybrook 2026 and Doos 2026).",
+      "Recovered independently in all four TESS mission cycles (26 sectors total, 7.3 yr), locking January 2027 transit mid-times to within ±3.0 minutes.",
+      "5-million-draw TRICERATOPS validation with ExoFOP Gemini-South 8m Zorro speckle curves lowers raw FPP to 0.29 ± 0.02% with zero multiplicity boost; stacked WCS difference image confirms the transit originates on-target.",
     ],
     figures: [
       {
@@ -353,6 +412,10 @@ export const FLAGSHIP_DISCOVERIES: FlagshipDiscovery[] = [
           "Top-left shows hundreds of orbits stacked together so the tiny U-shaped dip in starlight stands out cleanly. The pixel-difference stamp checks that the dimming comes directly from the target star rather than a neighbor, and the multi-year panels confirm the dip repeats like clockwork.",
       },
     ],
+    publicationLink: {
+      label: "Research Note on Zenodo (DOI)",
+      href: EXOPLANET_DOI_URL,
+    },
     sourcePath: "targets/TIC_374908396_TOI-6621/CONTEXT.md",
   },
   {
@@ -387,6 +450,10 @@ export const FLAGSHIP_DISCOVERIES: FlagshipDiscovery[] = [
           "Even and odd orbits match in depth (ruling out a twin-star eclipse), the brightness drop stays centered on TOI-4296's exact pixels, and removing any single observing month still leaves a clear 10-sigma planet dip.",
       },
     ],
+    publicationLink: {
+      label: "Research Note on Zenodo (DOI)",
+      href: EXOPLANET_DOI_URL,
+    },
     sourcePath: "targets/TIC_72668830_TOI-4296/CONTEXT.md",
   },
 ];
